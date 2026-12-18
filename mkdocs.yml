@@ -26,11 +26,14 @@ theme:
       toggle:
         icon: material/weather-sunny
         name: Світла тема
+  font:
+    text: Onest
+    code: JetBrains Mono
   icon:
     logo: material/bookshelf
 
 extra_css:
-  - assets/library.css
+  - assets/devbooks.css
 
 nav:
   - Книги: index.md

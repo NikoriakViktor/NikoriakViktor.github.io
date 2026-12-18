@@ -1,69 +1,109 @@
 ---
+title: Nikoriak DevBooks
 hide:
   - navigation
   - toc
 ---
 
-# Nikoriak DevBooks
+<section class="grid grid-cols-1 gap-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.05fr)] items-center mt-4 mb-16">
+  <div class="max-w-xl">
+    <h1 class="font-sans text-4xl sm:text-5xl font-extrabold tracking-tight text-ink leading-[1.02] mb-5">Nikoriak DevBooks</h1>
+    <p class="font-sans text-base leading-relaxed text-ink-soft mb-4">Відкриті технічні книги українською від Viktor Nikoriak. Кожна веде від першого рядка до робочого проєкту з тестами й Docker, а клікабельні схеми потоку даних показують, що відбувається з запитом на кожному кроці.</p>
+    <p class="font-sans text-xs text-ink-soft">Безкоштовно. Текст під <a href="https://creativecommons.org/licenses/by/4.0/deed.uk">CC BY 4.0</a>, код під MIT. <a href="cite/">Як цитувати</a></p>
+  </div>
 
-**Open Technical Books · Viktor Nikoriak**
+  <figure class="w-full max-w-none dot-board rounded-2xl border border-grid p-4 sm:p-6 m-0">
+    <div class="relative">
+    <svg viewBox="0 0 520 360" role="img" aria-labelledby="map-title" class="w-full h-auto font-sans">
+      <title id="map-title">Порядок читання: Python Fundamentals, далі Django Engineering або Data Science, після Django — FastAPI Engineering</title>
+      <defs>
+        <marker id="arw" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a5cf0"/></marker>
+      </defs>
+      <path class="flow-edge" d="M 225 92 C 225 130 130 120 130 156" fill="none" stroke="#8a5cf0" stroke-width="3" marker-end="url(#arw)"/>
+      <path class="flow-edge" d="M 295 92 C 295 130 390 120 390 156" fill="none" stroke="#8a5cf0" stroke-width="3" marker-end="url(#arw)"/>
+      <path class="flow-edge" d="M 130 222 L 130 284" fill="none" stroke="#8a5cf0" stroke-width="3" marker-end="url(#arw)"/>
 
-Незалежна авторська бібліотека з програмної інженерії та Data Science: відкриті книги українською. Кожна книга будує справжній проєкт від першого рядка до
-production, а розділи пояснюють не лише «як», а й «чому так». Інтерактивні схеми потоку даних показують, куди йдуть
-дані на кожному кроці, а приклади відкриваються в Google Colab або запускаються в Docker.
+      <g class="map-node">
+        <rect x="155" y="28" width="210" height="64" rx="14" fill="#e9f1ff" stroke="#2f6df0" stroke-width="2.5"/>
+        <text x="260" y="56" text-anchor="middle" font-size="17" font-weight="800" fill="#1f2430">Python Fundamentals</text>
+        <text x="260" y="77" text-anchor="middle" font-size="12" fill="#54607a">мова і фундамент</text>
+      </a>
+      <g class="map-node">
+        <rect x="25" y="158" width="210" height="64" rx="14" fill="#e6f8ee" stroke="#1f9457" stroke-width="2.5"/>
+        <text x="130" y="186" text-anchor="middle" font-size="17" font-weight="800" fill="#1f2430">Django Engineering</text>
+        <text x="130" y="207" text-anchor="middle" font-size="12" fill="#54607a">вебзастосунок і чат</text>
+      </a>
+      <g class="map-node">
+        <rect x="285" y="158" width="210" height="64" rx="14" fill="#fdf2d2" stroke="#b7791f" stroke-width="2.5"/>
+        <text x="390" y="186" text-anchor="middle" font-size="17" font-weight="800" fill="#1f2430">Data Science</text>
+        <text x="390" y="207" text-anchor="middle" font-size="12" fill="#54607a">від pandas до Dash</text>
+      </a>
+      <g class="map-node">
+        <rect x="25" y="288" width="210" height="64" rx="14" fill="#ecebfe" stroke="#6157d6" stroke-width="2.5"/>
+        <text x="130" y="316" text-anchor="middle" font-size="17" font-weight="800" fill="#1f2430">FastAPI Engineering</text>
+        <text x="130" y="337" text-anchor="middle" font-size="12" fill="#54607a">API до production</text>
+      </g>
+      <text x="290" y="318" font-size="12.5" fill="#54607a">Стрілки показують, з чого</text>
+      <text x="290" y="336" font-size="12.5" fill="#54607a">почати і що читати далі</text>
+    </svg>
+    <a class="map-link" href="/python-fundamentals/" style="left:29.81%;top:7.78%" aria-label="Python Fundamentals"></a>
+    <a class="map-link" href="/notes_chat_app/" style="left:4.81%;top:43.89%" aria-label="Django Engineering"></a>
+    <a class="map-link" href="/data-science-visualization/" style="left:54.81%;top:43.89%" aria-label="Data Science & Visualization"></a>
+    <a class="map-link" href="/news_hub/" style="left:4.81%;top:80%" aria-label="FastAPI Engineering"></a>
+    </div>
+  </figure>
+</section>
 
-Книги безкоштовні. Текст — [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.uk), код — MIT.
+<section class="mb-16" aria-labelledby="books">
+  <h2 id="books" class="font-sans text-xl font-extrabold text-ink mb-6">Книги</h2>
 
-<div class="grid cards" markdown>
+  <div class="grid grid-cols-1 gap-y-10">
+    <article class="grid grid-cols-1 gap-x-8 gap-y-3 md:grid-cols-[12rem_minmax(0,1fr)] border-l-4 border-py pl-5">
+      <header>
+        <h3 class="font-sans text-lg font-extrabold text-ink m-0"><a class="text-ink no-underline hover:underline" href="/python-fundamentals/">Python Fundamentals</a></h3>
+        <p class="font-sans text-xs text-ink-soft mt-1 mb-0">Основи Python</p>
+      </header>
+      <div class="max-w-2xl">
+        <p class="font-sans text-sm leading-relaxed text-ink mt-0 mb-2">Від першої програми до класів, алгоритмів і конкурентності. Кожен розділ є ноутбуком Jupyter, який можна читати на сайті або запускати в Google Colab.</p>
+        <p class="font-sans text-xs leading-relaxed text-ink-soft mt-0 mb-3">Змінні й типи, функції, модулі, ООП і патерни, рекурсія й алгоритми, потоки та asyncio.</p>
+        <p class="font-sans text-xs font-semibold flex [&_a]:no-underline [&_a:hover]:underline flex-wrap gap-x-5 gap-y-1 m-0"><a href="/python-fundamentals/">Читати книгу</a><a href="https://github.com/NikoriakViktor/python-fundamentals">Код на GitHub</a></p>
+      </div>
+    </article>
 
--   :material-language-python:{ .lg } **Python Fundamentals**<br><small>Основи Python · мова та фундаментальні концепції</small>
+    <article class="grid grid-cols-1 gap-x-8 gap-y-3 md:grid-cols-[12rem_minmax(0,1fr)] border-l-4 border-dj pl-5">
+      <header>
+        <h3 class="font-sans text-lg font-extrabold text-ink m-0"><a class="text-ink no-underline hover:underline" href="/notes_chat_app/">Django Engineering</a></h3>
+        <p class="font-sans text-xs text-ink-soft mt-1 mb-0">Notes Chat App, українською та англійською</p>
+      </header>
+      <div class="max-w-2xl">
+        <p class="font-sans text-sm leading-relaxed text-ink mt-0 mb-2">Застосунок нотаток із груповим чатом, від HTTP до production. Розділи пояснюють не лише як, а й чому так, і закінчуються типовими помилками.</p>
+        <p class="font-sans text-xs leading-relaxed text-ink-soft mt-0 mb-3">Моделі й ORM, форми, сервіси й селектори, автентифікація і доступ через групи, REST API на DRF, WebSocket на Channels, Celery, Docker.</p>
+        <p class="font-sans text-xs font-semibold flex [&_a]:no-underline [&_a:hover]:underline flex-wrap gap-x-5 gap-y-1 m-0"><a href="/notes_chat_app/">Читати книгу</a><a href="/notes_chat_app/en/">Read in English</a><a href="https://github.com/NikoriakViktor/notes_chat_app">Код на GitHub</a></p>
+      </div>
+    </article>
 
-    ---
+    <article class="grid grid-cols-1 gap-x-8 gap-y-3 md:grid-cols-[12rem_minmax(0,1fr)] border-l-4 border-fa pl-5">
+      <header>
+        <h3 class="font-sans text-lg font-extrabold text-ink m-0"><a class="text-ink no-underline hover:underline" href="/news_hub/">FastAPI Engineering</a></h3>
+        <p class="font-sans text-xs text-ink-soft mt-1 mb-0">News Hub</p>
+      </header>
+      <div class="max-w-2xl">
+        <p class="font-sans text-sm leading-relaxed text-ink mt-0 mb-2">Новинний агрегатор, зібраний за 12 кроків: від парсера з анотаціями типів до стеку nginx, API, PostgreSQL і Redis у Docker Compose з CI/CD.</p>
+        <p class="font-sans text-xs leading-relaxed text-ink-soft mt-0 mb-3">Pydantic, SQLAlchemy async і Alembic, кеш і rate limit у Redis, тести, LLM з circuit breaker, JWT і захист від SSRF, Telegram-бот.</p>
+        <p class="font-sans text-xs font-semibold flex [&_a]:no-underline [&_a:hover]:underline flex-wrap gap-x-5 gap-y-1 m-0"><a href="/news_hub/">Читати книгу</a><a href="https://github.com/NikoriakViktor/news_hub">Код на GitHub</a></p>
+      </div>
+    </article>
 
-    Від першої програми до класів, алгоритмів і конкурентності. Кожен розділ — ноутбук Jupyter, який
-    відкривається в Google Colab, плюс інтерактивні схеми.
-
-    [Читати книгу :material-arrow-right:](/python-fundamentals/){ .md-button .md-button--primary }
-    [GitHub](https://github.com/NikoriakViktor/python-fundamentals){ .md-button }
-
--   :material-chat-processing:{ .lg } **Django Engineering**<br><small>Notes Chat App · архітектура вебзастосунків</small>
-
-    ---
-
-    Django від HTTP до production-ready застосунку: моделі, форми, сервіси й селектори, автентифікація,
-    REST API, WebSocket-чат на Channels, Celery, Docker. Українською й англійською.
-
-    [Читати книгу :material-arrow-right:](/notes_chat_app/){ .md-button .md-button--primary }
-    [English](/notes_chat_app/en/){ .md-button }
-    [GitHub](https://github.com/NikoriakViktor/notes_chat_app){ .md-button }
-
--   :material-newspaper-variant-multiple:{ .lg } **FastAPI Engineering**<br><small>News Hub · сучасна backend-розробка</small>
-
-    ---
-
-    Новинний агрегатор за 12 кроків: типи й Pydantic, SQLAlchemy, Redis, тести, LLM, безпека,
-    Telegram-бот, Docker Compose і CI/CD.
-
-    [Читати книгу :material-arrow-right:](/news_hub/){ .md-button .md-button--primary }
-    [GitHub](https://github.com/NikoriakViktor/news_hub){ .md-button }
-
--   :material-chart-line:{ .lg } **Data Science & Visualization**<br><small>Data Science і візуалізація · pandas, DuckDB, Dash</small>
-
-    ---
-
-    Від таблиці в pandas через Matplotlib, Seaborn, Plotly і SQL у DuckDB до дашборда на Dash —
-    на реальних відкритих даних про Україну.
-
-    [Читати книгу :material-arrow-right:](/data-science-visualization/){ .md-button .md-button--primary }
-    [GitHub](https://github.com/NikoriakViktor/data-science-visualization){ .md-button }
-
-</div>
-
-## З чого почати
-
-| Ти… | Почни з |
-|---|---|
-| ніколи не програмував | [Python Fundamentals](/python-fundamentals/) |
-| знаєш Python і хочеш працювати з даними | [Data Science & Visualization](/data-science-visualization/) |
-| знаєш Python і хочеш робити вебзастосунки | [Django Engineering](/notes_chat_app/), потім [FastAPI Engineering](/news_hub/) |
-| пишеш API і хочеш довести його до production | [FastAPI Engineering](/news_hub/) |
+    <article class="grid grid-cols-1 gap-x-8 gap-y-3 md:grid-cols-[12rem_minmax(0,1fr)] border-l-4 border-ds pl-5">
+      <header>
+        <h3 class="font-sans text-lg font-extrabold text-ink m-0"><a class="text-ink no-underline hover:underline" href="/data-science-visualization/">Data Science &amp; Visualization</a></h3>
+        <p class="font-sans text-xs text-ink-soft mt-1 mb-0">Data Science і візуалізація</p>
+      </header>
+      <div class="max-w-2xl">
+        <p class="font-sans text-sm leading-relaxed text-ink mt-0 mb-2">Аналіз і візуалізація даних на відкритих датасетах про Україну: ціни, зарплати, курси валют, порти, клімат.</p>
+        <p class="font-sans text-xs leading-relaxed text-ink-soft mt-0 mb-3">pandas, Matplotlib, Seaborn, Plotly, SQL у DuckDB і власний дашборд на Dash.</p>
+        <p class="font-sans text-xs font-semibold flex [&_a]:no-underline [&_a:hover]:underline flex-wrap gap-x-5 gap-y-1 m-0"><a href="/data-science-visualization/">Читати книгу</a><a href="https://github.com/NikoriakViktor/data-science-visualization">Код на GitHub</a></p>
+      </div>
+    </article>
+  </div>
+</section>

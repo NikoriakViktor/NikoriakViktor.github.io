@@ -1,0 +1,37 @@
+/* Tailwind source for the library pages. Build: tools/build_css.sh → docs/assets/devbooks.css
+   Only theme + utilities (no preflight): the Zensical theme keeps its own base styles.
+   `important` because the theme's CSS is unlayered and would otherwise win over layered utilities. */
+@layer theme, utilities;
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities) important;
+@source "../docs";
+
+@theme {
+  --font-sans: "Onest", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --color-paper: #f4f6fb;
+  --color-grid: #dfe4ef;
+  --color-ink: #1f2430;
+  --color-ink-soft: #54607a;
+  --color-req: #2f6df0;
+  --color-resp: #8a5cf0;
+  --color-py: #2f6df0;
+  --color-dj: #1f9457;
+  --color-fa: #6157d6;
+  --color-ds: #b7791f;
+}
+
+/* the board behind the reading map: the same dot grid as the data-flow pages in the books */
+.dot-board { background: radial-gradient(circle at 1px 1px, var(--color-grid) 1px, transparent 0) 0 0 / 22px 22px, var(--color-paper); }
+[data-md-color-scheme="slate"] .dot-board { background: radial-gradient(circle at 1px 1px, #2c3347 1px, transparent 0) 0 0 / 22px 22px, #161a24; }
+
+/* reading-path edges march once the page is open, like an active scenario in the books' flows */
+.flow-edge { stroke-dasharray: 9 7; animation: march 1.2s linear infinite; }
+@keyframes march { to { stroke-dashoffset: -32; } }
+@media (prefers-reduced-motion: reduce) { .flow-edge { animation: none; } }
+
+.map-node rect { transition: stroke-width .15s; }
+/* clickable areas over the SVG boxes (HTML links: the theme rewrites hrefs and can't on SVG <a>) */
+.map-link { position: absolute; width: 40.38%; height: 17.78%; border-radius: 14px; }
+.map-link:hover { box-shadow: 0 0 0 3px rgba(31,36,48,.18); }
+.map-link:focus-visible { outline: 3px solid var(--color-ink); outline-offset: 2px; }

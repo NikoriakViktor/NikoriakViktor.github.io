@@ -18,3 +18,12 @@ zensical build --clean --strict
 ```
 
 Текст — CC BY 4.0, код — MIT.
+
+## Стилі (Tailwind)
+
+Головна сторінка зверстана класами Tailwind CSS v4. Джерело — `tools/devbooks.tw.css`, зібраний файл —
+`docs/assets/devbooks.css` (він у репозиторії, тож CI не потребує Node чи Tailwind). Після зміни класів у `docs/`:
+
+```bash
+TAILWIND=/шлях/до/tailwindcss tools/build_css.sh   # standalone CLI: github.com/tailwindlabs/tailwindcss/releases
+```
