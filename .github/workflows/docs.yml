@@ -1,0 +1,51 @@
+# Build the library site with Zensical (reads mkdocs.yml) and publish it to GitHub Pages (gh-pages branch).
+# Pull requests only build.
+# Material for MkDocs reaches end of life on 2027-05-05: https://zensical.org/docs/compatibility/mkdocs/migration/
+
+name: Docs — Build & Deploy
+
+on:
+  push:
+    branches: [main, master]
+    paths:
+      - 'docs/**'
+      - 'mkdocs.yml'
+      - 'requirements-docs.txt'
+      - '.github/workflows/docs.yml'
+  pull_request:
+    paths:
+      - 'docs/**'
+      - 'mkdocs.yml'
+      - 'requirements-docs.txt'
+      - '.github/workflows/docs.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    name: Build with Zensical (and publish from main)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Zensical
+        run: pip install -r requirements-docs.txt
+
+      - name: Build
+        run: zensical build --clean --strict
+
+      - name: Publish to GitHub Pages
+        if: github.event_name != 'pull_request'
+        run: |
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          pip install ghp-import
+          ghp-import --no-jekyll --push --force --message "Deploy $GITHUB_SHA" site

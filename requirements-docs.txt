@@ -1,0 +1,2 @@
+# The library site is built with Zensical (successor of Material for MkDocs) from mkdocs.yml.
+zensical>=0.1.7
