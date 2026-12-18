@@ -35,3 +35,5 @@
 .map-link { position: absolute; width: 40.38%; height: 17.78%; border-radius: 14px; }
 .map-link:hover { box-shadow: 0 0 0 3px rgba(31,36,48,.18); }
 .map-link:focus-visible { outline: 3px solid var(--color-ink); outline-offset: 2px; }
+[data-md-color-scheme="slate"] .md-typeset article.bg-white { background: #1e2230 !important; }
+[data-md-color-scheme="slate"] .md-typeset article .text-ink { color: #e6e9f2 !important; }
