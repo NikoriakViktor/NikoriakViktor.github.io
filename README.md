@@ -1,4 +1,4 @@
-# Бібліотека Viktor Nikoriak
+# Nikoriak DevBooks
 
 Головна сторінка відкритих книг: https://nikoriakviktor.github.io/
 

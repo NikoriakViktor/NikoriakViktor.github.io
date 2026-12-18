@@ -1,5 +1,5 @@
-site_name: "Бібліотека Viktor Nikoriak"
-site_description: "Відкриті книги українською: Python, Data Science, Django, FastAPI. Текст — CC BY 4.0, код — MIT."
+site_name: "Nikoriak DevBooks"
+site_description: "Nikoriak DevBooks — відкриті технічні книги Viktor Nikoriak: Python, Django, FastAPI, Data Science. Текст — CC BY 4.0, код — MIT."
 site_author: Viktor Nikoriak
 site_url: https://nikoriakviktor.github.io/
 repo_url: https://github.com/NikoriakViktor
@@ -33,7 +33,7 @@ extra_css:
   - assets/library.css
 
 nav:
-  - Бібліотека: index.md
+  - Книги: index.md
   - Про автора: about.md
   - Як цитувати: cite.md
 

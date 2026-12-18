@@ -4,9 +4,11 @@ hide:
   - toc
 ---
 
-# Бібліотека Viktor Nikoriak
+# Nikoriak DevBooks
 
-Відкриті книги українською про Python і веброзробку. Кожна книга будує справжній проєкт від першого рядка до
+**Open Technical Books · Viktor Nikoriak**
+
+Незалежна авторська бібліотека з програмної інженерії та Data Science: відкриті книги українською. Кожна книга будує справжній проєкт від першого рядка до
 production, а розділи пояснюють не лише «як», а й «чому так». Інтерактивні схеми потоку даних показують, куди йдуть
 дані на кожному кроці, а приклади відкриваються в Google Colab або запускаються в Docker.
 
@@ -14,7 +16,7 @@ production, а розділи пояснюють не лише «як», а й �
 
 <div class="grid cards" markdown>
 
--   :material-language-python:{ .lg } **Основи Python**
+-   :material-language-python:{ .lg } **Python Fundamentals**<br><small>Основи Python · мова та фундаментальні концепції</small>
 
     ---
 
@@ -24,17 +26,7 @@ production, а розділи пояснюють не лише «як», а й �
     [Читати книгу :material-arrow-right:](/python-fundamentals/){ .md-button .md-button--primary }
     [GitHub](https://github.com/NikoriakViktor/python-fundamentals){ .md-button }
 
--   :material-chart-line:{ .lg } **Data Science і візуалізація**
-
-    ---
-
-    Від таблиці в pandas через Matplotlib, Seaborn, Plotly і SQL у DuckDB до дашборда на Dash —
-    на реальних відкритих даних про Україну.
-
-    [Читати книгу :material-arrow-right:](/data-science-visualization/){ .md-button .md-button--primary }
-    [GitHub](https://github.com/NikoriakViktor/data-science-visualization){ .md-button }
-
--   :material-chat-processing:{ .lg } **Notes Chat App — книга Django**
+-   :material-chat-processing:{ .lg } **Django Engineering**<br><small>Notes Chat App · архітектура вебзастосунків</small>
 
     ---
 
@@ -45,7 +37,7 @@ production, а розділи пояснюють не лише «як», а й �
     [English](/notes_chat_app/en/){ .md-button }
     [GitHub](https://github.com/NikoriakViktor/notes_chat_app){ .md-button }
 
--   :material-newspaper-variant-multiple:{ .lg } **News Hub — книга про FastAPI**
+-   :material-newspaper-variant-multiple:{ .lg } **FastAPI Engineering**<br><small>News Hub · сучасна backend-розробка</small>
 
     ---
 
@@ -55,13 +47,23 @@ production, а розділи пояснюють не лише «як», а й �
     [Читати книгу :material-arrow-right:](/news_hub/){ .md-button .md-button--primary }
     [GitHub](https://github.com/NikoriakViktor/news_hub){ .md-button }
 
+-   :material-chart-line:{ .lg } **Data Science & Visualization**<br><small>Data Science і візуалізація · pandas, DuckDB, Dash</small>
+
+    ---
+
+    Від таблиці в pandas через Matplotlib, Seaborn, Plotly і SQL у DuckDB до дашборда на Dash —
+    на реальних відкритих даних про Україну.
+
+    [Читати книгу :material-arrow-right:](/data-science-visualization/){ .md-button .md-button--primary }
+    [GitHub](https://github.com/NikoriakViktor/data-science-visualization){ .md-button }
+
 </div>
 
 ## З чого почати
 
 | Ти… | Почни з |
 |---|---|
-| ніколи не програмував | [Основи Python](/python-fundamentals/) |
-| знаєш Python і хочеш працювати з даними | [Data Science і візуалізація](/data-science-visualization/) |
-| знаєш Python і хочеш робити вебзастосунки | [Notes Chat App — книга Django](/notes_chat_app/), потім [News Hub — FastAPI](/news_hub/) |
-| пишеш API і хочеш довести його до production | [News Hub — FastAPI](/news_hub/) |
+| ніколи не програмував | [Python Fundamentals](/python-fundamentals/) |
+| знаєш Python і хочеш працювати з даними | [Data Science & Visualization](/data-science-visualization/) |
+| знаєш Python і хочеш робити вебзастосунки | [Django Engineering](/notes_chat_app/), потім [FastAPI Engineering](/news_hub/) |
+| пишеш API і хочеш довести його до production | [FastAPI Engineering](/news_hub/) |
