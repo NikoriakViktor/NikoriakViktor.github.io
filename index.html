@@ -480,54 +480,54 @@
 
 <section class="mb-16" aria-labelledby="books">
   <h2 id="books" class="font-sans text-xl font-extrabold text-ink mb-6">Книги</h2>
-
-  <div class="grid grid-cols-1 gap-y-10">
-    <article class="grid grid-cols-1 gap-x-8 gap-y-3 md:grid-cols-[12rem_minmax(0,1fr)] border-l-4 border-py pl-5">
-      <header>
-        <h3 class="font-sans text-lg font-extrabold text-ink m-0"><a class="text-ink no-underline hover:underline" href="/python-fundamentals/">Python Fundamentals</a></h3>
-        <p class="font-sans text-xs text-ink-soft mt-1 mb-0">Основи Python</p>
-      </header>
-      <div class="max-w-2xl">
-        <p class="font-sans text-sm leading-relaxed text-ink mt-0 mb-2">Від першої програми до класів, алгоритмів і конкурентності. Кожен розділ є ноутбуком Jupyter, який можна читати на сайті або запускати в Google Colab.</p>
-        <p class="font-sans text-xs leading-relaxed text-ink-soft mt-0 mb-3">Змінні й типи, функції, модулі, ООП і патерни, рекурсія й алгоритми, потоки та asyncio.</p>
-        <p class="font-sans text-xs font-semibold flex [&_a]:no-underline [&_a:hover]:underline flex-wrap gap-x-5 gap-y-1 m-0"><a href="/python-fundamentals/">Читати книгу</a><a href="https://github.com/NikoriakViktor/python-fundamentals">Код на GitHub</a></p>
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+    <article class="flex flex-col overflow-hidden rounded-xl border border-grid bg-white shadow-sm transition hover:-translate-y-0.5 hover:shadow-lg">
+      <div class="h-1.5" style="background:#2f6df0"></div>
+      <div class="flex flex-col gap-2 p-6 flex-1">
+        <span class="self-start rounded-full px-2.5 py-0.5 font-sans text-[0.6rem] font-bold" style="background:#e9f1ff;color:#2f6df0">Основи Python</span>
+        <h3 class="m-0 font-sans text-lg font-extrabold leading-tight"><a class="text-ink no-underline hover:underline" href="/python-fundamentals/">Python Fundamentals</a></h3>
+        <p class="m-0 font-sans text-sm leading-relaxed text-ink-soft">Від першої програми до класів, алгоритмів і конкурентності. Кожен розділ є ноутбуком Jupyter: читайте на сайті або запускайте в Google Colab.</p>
+        <p class="m-0 mt-1 flex flex-wrap gap-1.5"><span class="rounded-md bg-paper px-2 py-0.5 font-sans text-[0.6rem] font-semibold text-ink-soft">Python 3.12</span><span class="rounded-md bg-paper px-2 py-0.5 font-sans text-[0.6rem] font-semibold text-ink-soft">Jupyter</span><span class="rounded-md bg-paper px-2 py-0.5 font-sans text-[0.6rem] font-semibold text-ink-soft">ООП</span><span class="rounded-md bg-paper px-2 py-0.5 font-sans text-[0.6rem] font-semibold text-ink-soft">asyncio</span></p>
       </div>
+      <p class="m-0 flex flex-wrap items-center gap-2 border-t border-grid px-6 py-4 font-sans text-xs font-bold">
+        <a class="rounded-full px-4 py-1.5 text-white no-underline hover:opacity-90" style="background:#2f6df0" href="/python-fundamentals/">Читати книгу</a><a class="rounded-full border border-grid px-4 py-1.5 text-ink no-underline hover:bg-paper" href="https://github.com/NikoriakViktor/python-fundamentals">GitHub</a>
+      </p>
     </article>
-
-    <article class="grid grid-cols-1 gap-x-8 gap-y-3 md:grid-cols-[12rem_minmax(0,1fr)] border-l-4 border-dj pl-5">
-      <header>
-        <h3 class="font-sans text-lg font-extrabold text-ink m-0"><a class="text-ink no-underline hover:underline" href="/notes_chat_app/">Django Engineering</a></h3>
-        <p class="font-sans text-xs text-ink-soft mt-1 mb-0">Notes Chat App, українською та англійською</p>
-      </header>
-      <div class="max-w-2xl">
-        <p class="font-sans text-sm leading-relaxed text-ink mt-0 mb-2">Застосунок нотаток із груповим чатом, від HTTP до production. Розділи пояснюють не лише як, а й чому так, і закінчуються типовими помилками.</p>
-        <p class="font-sans text-xs leading-relaxed text-ink-soft mt-0 mb-3">Моделі й ORM, форми, сервіси й селектори, автентифікація і доступ через групи, REST API на DRF, WebSocket на Channels, Celery, Docker.</p>
-        <p class="font-sans text-xs font-semibold flex [&_a]:no-underline [&_a:hover]:underline flex-wrap gap-x-5 gap-y-1 m-0"><a href="/notes_chat_app/">Читати книгу</a><a href="/notes_chat_app/en/">Read in English</a><a href="https://github.com/NikoriakViktor/notes_chat_app">Код на GitHub</a></p>
+    <article class="flex flex-col overflow-hidden rounded-xl border border-grid bg-white shadow-sm transition hover:-translate-y-0.5 hover:shadow-lg">
+      <div class="h-1.5" style="background:#1f9457"></div>
+      <div class="flex flex-col gap-2 p-6 flex-1">
+        <span class="self-start rounded-full px-2.5 py-0.5 font-sans text-[0.6rem] font-bold" style="background:#e6f8ee;color:#1f9457">Notes Chat App</span>
+        <h3 class="m-0 font-sans text-lg font-extrabold leading-tight"><a class="text-ink no-underline hover:underline" href="/notes_chat_app/">Django Engineering</a></h3>
+        <p class="m-0 font-sans text-sm leading-relaxed text-ink-soft">Застосунок нотаток із груповим чатом, від HTTP до production: ORM, форми, сервіси й селектори, REST API, WebSocket, Celery, Docker.</p>
+        <p class="m-0 mt-1 flex flex-wrap gap-1.5"><span class="rounded-md bg-paper px-2 py-0.5 font-sans text-[0.6rem] font-semibold text-ink-soft">Django 5.2</span><span class="rounded-md bg-paper px-2 py-0.5 font-sans text-[0.6rem] font-semibold text-ink-soft">Channels</span><span class="rounded-md bg-paper px-2 py-0.5 font-sans text-[0.6rem] font-semibold text-ink-soft">DRF</span><span class="rounded-md bg-paper px-2 py-0.5 font-sans text-[0.6rem] font-semibold text-ink-soft">UK + EN</span></p>
       </div>
+      <p class="m-0 flex flex-wrap items-center gap-2 border-t border-grid px-6 py-4 font-sans text-xs font-bold">
+        <a class="rounded-full px-4 py-1.5 text-white no-underline hover:opacity-90" style="background:#1f9457" href="/notes_chat_app/">Читати книгу</a><a class="rounded-full border border-grid px-4 py-1.5 text-ink no-underline hover:bg-paper" href="/notes_chat_app/en/">English</a><a class="rounded-full border border-grid px-4 py-1.5 text-ink no-underline hover:bg-paper" href="https://github.com/NikoriakViktor/notes_chat_app">GitHub</a>
+      </p>
     </article>
-
-    <article class="grid grid-cols-1 gap-x-8 gap-y-3 md:grid-cols-[12rem_minmax(0,1fr)] border-l-4 border-fa pl-5">
-      <header>
-        <h3 class="font-sans text-lg font-extrabold text-ink m-0"><a class="text-ink no-underline hover:underline" href="/news_hub/">FastAPI Engineering</a></h3>
-        <p class="font-sans text-xs text-ink-soft mt-1 mb-0">News Hub</p>
-      </header>
-      <div class="max-w-2xl">
-        <p class="font-sans text-sm leading-relaxed text-ink mt-0 mb-2">Новинний агрегатор, зібраний за 12 кроків: від парсера з анотаціями типів до стеку nginx, API, PostgreSQL і Redis у Docker Compose з CI/CD.</p>
-        <p class="font-sans text-xs leading-relaxed text-ink-soft mt-0 mb-3">Pydantic, SQLAlchemy async і Alembic, кеш і rate limit у Redis, тести, LLM з circuit breaker, JWT і захист від SSRF, Telegram-бот.</p>
-        <p class="font-sans text-xs font-semibold flex [&_a]:no-underline [&_a:hover]:underline flex-wrap gap-x-5 gap-y-1 m-0"><a href="/news_hub/">Читати книгу</a><a href="https://github.com/NikoriakViktor/news_hub">Код на GitHub</a></p>
+    <article class="flex flex-col overflow-hidden rounded-xl border border-grid bg-white shadow-sm transition hover:-translate-y-0.5 hover:shadow-lg">
+      <div class="h-1.5" style="background:#6157d6"></div>
+      <div class="flex flex-col gap-2 p-6 flex-1">
+        <span class="self-start rounded-full px-2.5 py-0.5 font-sans text-[0.6rem] font-bold" style="background:#ecebfe;color:#6157d6">News Hub</span>
+        <h3 class="m-0 font-sans text-lg font-extrabold leading-tight"><a class="text-ink no-underline hover:underline" href="/news_hub/">FastAPI Engineering</a></h3>
+        <p class="m-0 font-sans text-sm leading-relaxed text-ink-soft">Новинний агрегатор за 12 кроків: Pydantic, SQLAlchemy async, кеш і rate limit у Redis, тести, LLM, безпека, Docker Compose і CI/CD.</p>
+        <p class="m-0 mt-1 flex flex-wrap gap-1.5"><span class="rounded-md bg-paper px-2 py-0.5 font-sans text-[0.6rem] font-semibold text-ink-soft">FastAPI</span><span class="rounded-md bg-paper px-2 py-0.5 font-sans text-[0.6rem] font-semibold text-ink-soft">Pydantic 2</span><span class="rounded-md bg-paper px-2 py-0.5 font-sans text-[0.6rem] font-semibold text-ink-soft">PostgreSQL</span><span class="rounded-md bg-paper px-2 py-0.5 font-sans text-[0.6rem] font-semibold text-ink-soft">Redis</span></p>
       </div>
+      <p class="m-0 flex flex-wrap items-center gap-2 border-t border-grid px-6 py-4 font-sans text-xs font-bold">
+        <a class="rounded-full px-4 py-1.5 text-white no-underline hover:opacity-90" style="background:#6157d6" href="/news_hub/">Читати книгу</a><a class="rounded-full border border-grid px-4 py-1.5 text-ink no-underline hover:bg-paper" href="https://github.com/NikoriakViktor/news_hub">GitHub</a>
+      </p>
     </article>
-
-    <article class="grid grid-cols-1 gap-x-8 gap-y-3 md:grid-cols-[12rem_minmax(0,1fr)] border-l-4 border-ds pl-5">
-      <header>
-        <h3 class="font-sans text-lg font-extrabold text-ink m-0"><a class="text-ink no-underline hover:underline" href="/data-science-visualization/">Data Science &amp; Visualization</a></h3>
-        <p class="font-sans text-xs text-ink-soft mt-1 mb-0">Data Science і візуалізація</p>
-      </header>
-      <div class="max-w-2xl">
-        <p class="font-sans text-sm leading-relaxed text-ink mt-0 mb-2">Аналіз і візуалізація даних на відкритих датасетах про Україну: ціни, зарплати, курси валют, порти, клімат.</p>
-        <p class="font-sans text-xs leading-relaxed text-ink-soft mt-0 mb-3">pandas, Matplotlib, Seaborn, Plotly, SQL у DuckDB і власний дашборд на Dash.</p>
-        <p class="font-sans text-xs font-semibold flex [&_a]:no-underline [&_a:hover]:underline flex-wrap gap-x-5 gap-y-1 m-0"><a href="/data-science-visualization/">Читати книгу</a><a href="https://github.com/NikoriakViktor/data-science-visualization">Код на GitHub</a></p>
+    <article class="flex flex-col overflow-hidden rounded-xl border border-grid bg-white shadow-sm transition hover:-translate-y-0.5 hover:shadow-lg">
+      <div class="h-1.5" style="background:#b7791f"></div>
+      <div class="flex flex-col gap-2 p-6 flex-1">
+        <span class="self-start rounded-full px-2.5 py-0.5 font-sans text-[0.6rem] font-bold" style="background:#fdf2d2;color:#b7791f">Data Science і візуалізація</span>
+        <h3 class="m-0 font-sans text-lg font-extrabold leading-tight"><a class="text-ink no-underline hover:underline" href="/data-science-visualization/">Data Science &amp; Visualization</a></h3>
+        <p class="m-0 font-sans text-sm leading-relaxed text-ink-soft">Аналіз і візуалізація відкритих даних про Україну: від таблиці в pandas через Plotly і SQL у DuckDB до власного дашборда на Dash.</p>
+        <p class="m-0 mt-1 flex flex-wrap gap-1.5"><span class="rounded-md bg-paper px-2 py-0.5 font-sans text-[0.6rem] font-semibold text-ink-soft">pandas</span><span class="rounded-md bg-paper px-2 py-0.5 font-sans text-[0.6rem] font-semibold text-ink-soft">DuckDB</span><span class="rounded-md bg-paper px-2 py-0.5 font-sans text-[0.6rem] font-semibold text-ink-soft">Plotly</span><span class="rounded-md bg-paper px-2 py-0.5 font-sans text-[0.6rem] font-semibold text-ink-soft">Dash</span></p>
       </div>
+      <p class="m-0 flex flex-wrap items-center gap-2 border-t border-grid px-6 py-4 font-sans text-xs font-bold">
+        <a class="rounded-full px-4 py-1.5 text-white no-underline hover:opacity-90" style="background:#b7791f" href="/data-science-visualization/">Читати книгу</a><a class="rounded-full border border-grid px-4 py-1.5 text-ink no-underline hover:bg-paper" href="https://github.com/NikoriakViktor/data-science-visualization">GitHub</a>
+      </p>
     </article>
   </div>
 </section>
