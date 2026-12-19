@@ -1,10 +1,16 @@
-site_name: "Nikoriak DevBooks"
-site_description: "Nikoriak DevBooks — відкриті технічні книги Viktor Nikoriak: Python, Django, FastAPI, Data Science. Текст — CC BY 4.0, код — MIT."
+# Ukrainian site at the root (docs/ -> site/). The English site is mkdocs.en.yml (docs_en/ -> site/en/).
+# Build both: python tools/build_site.py  (Zensical, two passes, then the language switch is linked page to page).
+# Fallback without the script (plain MkDocs + Material, same files):
+#   mkdocs build --strict -f mkdocs.yml && mkdocs build --strict -f mkdocs.en.yml
+site_name: "Віктор Нікоряк"
+site_description: "Віктор Нікоряк — Python-розробник і геоінформатик: GeoHydroAI, KlinMind, дослідження повеней за супутниковими даними, відкриті книги з Python, Django, FastAPI і Data Science."
 site_author: Viktor Nikoriak
 site_url: https://nikoriak.dev/
+docs_dir: docs
+site_dir: site
 repo_url: https://github.com/NikoriakViktor
 repo_name: NikoriakViktor
-copyright: '© 2026 Viktor Nikoriak · текст — <a href="https://creativecommons.org/licenses/by/4.0/deed.uk">CC BY 4.0</a>, код — MIT'
+copyright: '© 2026 Віктор Нікоряк · тексти книг — <a href="https://creativecommons.org/licenses/by/4.0/deed.uk">CC BY 4.0</a>, код — MIT'
 
 theme:
   name: material
@@ -12,6 +18,7 @@ theme:
   features:
     - navigation.instant
     - navigation.tabs
+    - navigation.indexes
     - content.code.copy
   palette:
     - scheme: default
@@ -30,20 +37,35 @@ theme:
     text: Onest
     code: JetBrains Mono
   icon:
-    logo: material/bookshelf
+    logo: material/waves
+
+extra:
+  # the language switch; tools/build_site.py points each page at its counterpart in the other language
+  alternate:
+    - name: Українська
+      link: /
+      lang: uk
+    - name: English
+      link: /en/
+      lang: en
 
 extra_css:
   - assets/devbooks.css
 
 nav:
-  - Книги: index.md
-  - Про автора: about.md
-  - Як цитувати: cite.md
+  - Головна: index.md
+  - Проєкти: projects.md
+  - Книги:
+      - books.md
+      - Як цитувати: cite.md
+  - Про мене: about.md
+  - Контакти: contact.md
 
 markdown_extensions:
   - attr_list
   - md_in_html
   - admonition
+  - tables
   - pymdownx.superfences
   - pymdownx.emoji:
       emoji_index: !!python/name:material.extensions.emoji.twemoji

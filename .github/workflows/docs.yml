@@ -1,4 +1,6 @@
-# Build the library site with Zensical (reads mkdocs.yml) and publish it to GitHub Pages (gh-pages branch).
+# Build nikoriak.dev with Zensical in two passes (tools/build_site.py): mkdocs.yml -> site/ (Ukrainian, with CNAME
+# and robots.txt) and mkdocs.en.yml -> site/en/ (English); then publish site/ to GitHub Pages (gh-pages branch).
+# Fallback with plain MkDocs + Material: mkdocs build --strict -f mkdocs.yml && mkdocs build --strict -f mkdocs.en.yml
 # Pull requests only build.
 # Material for MkDocs reaches end of life on 2027-05-05: https://zensical.org/docs/compatibility/mkdocs/migration/
 
@@ -9,13 +11,19 @@ on:
     branches: [main, master]
     paths:
       - 'docs/**'
+      - 'docs_en/**'
       - 'mkdocs.yml'
+      - 'mkdocs.en.yml'
+      - 'tools/build_site.py'
       - 'requirements-docs.txt'
       - '.github/workflows/docs.yml'
   pull_request:
     paths:
       - 'docs/**'
+      - 'docs_en/**'
       - 'mkdocs.yml'
+      - 'mkdocs.en.yml'
+      - 'tools/build_site.py'
       - 'requirements-docs.txt'
       - '.github/workflows/docs.yml'
   workflow_dispatch:
@@ -25,7 +33,7 @@ permissions:
 
 jobs:
   build:
-    name: Build with Zensical (and publish from main)
+    name: Build with Zensical, UK + EN (and publish from main)
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -39,8 +47,8 @@ jobs:
       - name: Install Zensical
         run: pip install -r requirements-docs.txt
 
-      - name: Build
-        run: zensical build --clean --strict
+      - name: Build (UK at /, EN at /en/)
+        run: python tools/build_site.py
 
       - name: Publish to GitHub Pages
         if: github.event_name != 'pull_request'

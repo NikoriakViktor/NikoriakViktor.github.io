@@ -1,0 +1,36 @@
+# English site: docs_en/ -> site/en/ (built after mkdocs.yml, see tools/build_site.py).
+INHERIT: mkdocs.yml
+site_name: "Viktor Nikoriak"
+site_description: "Viktor Nikoriak — Python developer and GIS specialist: GeoHydroAI, KlinMind, flood research from satellite data, open books on Python, Django, FastAPI and Data Science."
+site_url: https://nikoriak.dev/en/
+docs_dir: docs_en
+site_dir: site/en
+# one stylesheet for both languages: the Ukrainian pass publishes it at /assets/
+extra_css:
+  - /assets/devbooks.css
+copyright: '© 2026 Viktor Nikoriak · book texts under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, code under MIT'
+
+theme:
+  language: en
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-night
+        name: Dark mode
+    - scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-sunny
+        name: Light mode
+
+nav:
+  - Home: index.md
+  - Projects: projects.md
+  - Books:
+      - books.md
+      - How to cite: cite.md
+  - About: about.md
+  - Contact: contact.md

@@ -1,10 +1,11 @@
-/* Tailwind source for the library pages. Build: tools/build_css.sh → docs/assets/devbooks.css
+/* Tailwind source for the site pages (UK in docs/, EN in docs_en/). Build: tools/build_css.sh → docs/assets/devbooks.css
    Only theme + utilities (no preflight): the Zensical theme keeps its own base styles.
    `important` because the theme's CSS is unlayered and would otherwise win over layered utilities. */
 @layer theme, utilities;
 @import "tailwindcss/theme.css" layer(theme);
 @import "tailwindcss/utilities.css" layer(utilities) important;
 @source "../docs";
+@source "../docs_en";
 
 @theme {
   --font-sans: "Onest", ui-sans-serif, system-ui, sans-serif;
@@ -44,3 +45,59 @@
 .book-cover:focus-visible { outline: 3px solid var(--color-ink); outline-offset: 4px; }
 [data-md-color-scheme="slate"] .book-cover { box-shadow: inset 10px 0 0 rgba(0,0,0,.25), 4px 4px 0 #2a2f3d, 8px 8px 0 #222633, 0 14px 28px rgba(0,0,0,.5); }
 @media (prefers-reduced-motion: reduce) { .book-cover { transition: none; } }
+
+/* hero: a terrain profile from a DEM (line) with ICESat-2 heights (dots), the comparison GeoHydroAI runs.
+   The one moment of motion on the site: the line draws once, then the dots land left to right. */
+.prof-ground { fill: #e6eaf2; }
+.prof-water { fill: #cfdcfb; }
+.prof-surface { stroke: var(--color-req); stroke-width: 2; }
+.prof-dem { fill: none; stroke: var(--color-ink); stroke-width: 2.5; stroke-linejoin: round;
+  stroke-dasharray: 1; stroke-dashoffset: 1; animation: draw 1.4s ease-out .15s forwards; }
+.prof-dot { fill: var(--color-resp); opacity: 0; transform-box: fill-box;
+  animation: land .3s ease-out forwards; animation-delay: calc(1.1s + var(--i) * 30ms); }
+.prof-label { font-size: 13px; fill: var(--color-ink-soft); }
+@keyframes draw { to { stroke-dashoffset: 0; } }
+@keyframes land { from { opacity: 0; transform: translateY(-12px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) {
+  .prof-dem { animation: none; stroke-dashoffset: 0; }
+  .prof-dot { animation: none; opacity: 1; }
+}
+[data-md-color-scheme="slate"] .prof-ground { fill: #232938; }
+[data-md-color-scheme="slate"] .prof-water { fill: #1d3266; }
+[data-md-color-scheme="slate"] .prof-dem { stroke: #e3e7f0; }
+[data-md-color-scheme="slate"] .prof-label { fill: #a3adc2; }
+
+/* text colours of the custom blocks follow the theme in the dark scheme. Inside the utilities layer: an important
+   layered utility beats any unlayered !important, so the override has to live in the same layer. */
+@layer utilities {
+  [data-md-color-scheme="slate"] .text-ink { color: #e3e7f0 !important; }
+  [data-md-color-scheme="slate"] .text-ink-soft { color: #a3adc2 !important; }
+  [data-md-color-scheme="slate"] .border-grid { border-color: #2c3347 !important; }
+}
+
+/* buttons (hero, contact): visible keyboard focus on top of the theme's link styles */
+.cta { transition: background-color .15s, color .15s; }
+.cta:focus-visible, .ledger a:focus-visible, .contact-link:focus-visible { outline: 3px solid var(--color-req); outline-offset: 3px; }
+.cta-solid { background: var(--color-ink); color: #fff !important; }
+.cta-solid:hover { background: var(--color-req); }
+.cta-line { box-shadow: inset 0 0 0 2px var(--color-ink); color: var(--color-ink) !important; }
+.cta-line:hover { background: var(--color-ink); color: #fff !important; }
+[data-md-color-scheme="slate"] .cta-solid { background: #e3e7f0; color: #161a24 !important; }
+[data-md-color-scheme="slate"] .cta-line { box-shadow: inset 0 0 0 2px #e3e7f0; color: #e3e7f0 !important; }
+[data-md-color-scheme="slate"] .cta-line:hover { background: #e3e7f0; color: #161a24 !important; }
+
+/* contact rows: the whole row is the link */
+.contact-link { color: var(--color-ink) !important; }
+.contact-link:hover .contact-handle { text-decoration: underline; }
+[data-md-color-scheme="slate"] .contact-link { color: var(--md-typeset-color) !important; }
+@media (prefers-reduced-motion: reduce) { .cta { transition: none; } }
+
+/* the stack line under a project on the Projects page */
+.md-typeset .stack { color: var(--md-default-fg-color--light); font-size: .75rem; }
+
+/* the hero legend, in HTML so it stays readable when the drawing shrinks on a phone */
+.key { display: inline-block; vertical-align: middle; margin-right: .4em; }
+.key-dem { width: 1.1em; height: 3px; background: var(--color-ink); border-radius: 2px; }
+.key-dot { width: 7px; height: 7px; background: var(--color-resp); border-radius: 50%; }
+.key-water { width: 1.1em; height: 3px; background: var(--color-req); border-radius: 2px; }
+[data-md-color-scheme="slate"] .key-dem { background: #e3e7f0; }
