@@ -42,13 +42,17 @@ hide:
 >
 > Природа дає істину. Прозорість створює довіру. Штучний інтелект залишається інструментом.
 
-## Наукові інтереси
+## Стек і напрями
 
-| Напрям | Теми й інструменти |
+| Напрям | Інструменти й теми |
 |---|---|
-| Гідрологія, геопросторові науки та спостереження Землі | паводкова небезпека й ризик, HEC-HMS / HEC-RAS, SWAT, Sentinel-1/2, ICESat-2, валідація ЦМР, геопросторова невизначеність |
-| ШІ та наукові обчислення | геопросторове ML, RAG і графи знань, LLM-інфраструктура, Python, PostGIS / DuckDB, Docker, відтворювані конвеєри |
-| Веб і застосунки | Django, FastAPI, Plotly Dash, Deck.gl, Streamlit, Celery, Redis, Nginx |
+| Мови | Python, TypeScript, JavaScript, R, SQL |
+| Гідрологія й моделювання | паводкова небезпека й ризик, HEC-HMS / HEC-RAS (2D), SWAT, валідація ЦМР, геопросторова невизначеність |
+| Спостереження Землі | Sentinel-1/2, SWOT, ICESat-2, SNAP, GDAL, геопросторове ML (U-Net, CatBoost) |
+| LLM і знання | розбір статей (GROBID, Nougat), графи знань (Neo4j), RAG, vLLM, Ollama |
+| MLOps і DevOps | MLflow, Docker / Docker Compose, AWS, Hetzner, Nginx, GitHub Actions |
+| Дані | PostgreSQL / PostGIS, DuckDB, Redis, pandas, Dask |
+| Веб | Django, FastAPI, Celery, React + TypeScript, Deck.gl, MapLibre, Plotly Dash, Streamlit |
 
 ## Вибрані публікації
 

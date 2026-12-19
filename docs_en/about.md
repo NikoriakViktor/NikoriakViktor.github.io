@@ -41,13 +41,17 @@ reality, earn confidence through verification, and only then translate knowledge
 >
 > Nature provides the truth. Transparency creates trust. AI remains the tool.
 
-## Research interests
+## Stack and areas
 
-| Area | Topics and tools |
+| Area | Tools and topics |
 |---|---|
-| Hydrology, geospatial science and Earth observation | flood hazard and risk, HEC-HMS / HEC-RAS, SWAT, Sentinel-1/2, ICESat-2, DEM validation, geospatial uncertainty |
-| AI and scientific computing | geospatial ML, RAG and knowledge graphs, LLM infrastructure, Python, PostGIS / DuckDB, Docker, reproducible pipelines |
-| Web and applications | Django, FastAPI, Plotly Dash, Deck.gl, Streamlit, Celery, Redis, Nginx |
+| Languages | Python, TypeScript, JavaScript, R, SQL |
+| Hydrology and modelling | flood hazard and risk, HEC-HMS / HEC-RAS (2D), SWAT, DEM validation, geospatial uncertainty |
+| Earth observation | Sentinel-1/2, SWOT, ICESat-2, SNAP, GDAL, geospatial ML (U-Net, CatBoost) |
+| LLMs and knowledge | paper parsing (GROBID, Nougat), knowledge graphs (Neo4j), RAG, vLLM, Ollama |
+| MLOps and DevOps | MLflow, Docker / Docker Compose, AWS, Hetzner, Nginx, GitHub Actions |
+| Data | PostgreSQL / PostGIS, DuckDB, Redis, pandas, Dask |
+| Web | Django, FastAPI, Celery, React + TypeScript, Deck.gl, MapLibre, Plotly Dash, Streamlit |
 
 ## Selected publications
 

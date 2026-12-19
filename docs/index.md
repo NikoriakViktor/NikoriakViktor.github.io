@@ -89,9 +89,9 @@ hide:
       <p class="ledger m-0 flex flex-wrap content-start gap-x-4 gap-y-1 font-sans text-sm font-semibold md:flex-col"><a href="https://github.com/NikoriakViktor/SWOT-DNIPRO">SWOT-DNIPRO</a><a href="https://github.com/NikoriakViktor/floodstate-eo">FloodState-EO</a></p>
     </article>
     <article class="grid grid-cols-1 md:grid-cols-[minmax(0,14rem)_minmax(0,1fr)_minmax(0,11rem)] gap-x-8 gap-y-2 border-t border-grid py-5">
-      <div><h3 class="m-0 font-sans text-lg font-extrabold leading-tight text-ink">Model Runtime</h3><p class="m-0 mt-1 font-sans text-xs text-ink-soft">ШІ-інфраструктура</p></div>
-      <div><p class="m-0 font-sans text-sm leading-relaxed text-ink">Відкрита інфраструктура для оркестрації локальних і GPU-моделей мови, оцінки експериментів і керування інференсом.</p><p class="m-0 mt-2 font-sans text-xs text-ink-soft">Python, LLM, GPU</p></div>
-      <p class="ledger m-0 flex flex-wrap content-start gap-x-4 gap-y-1 font-sans text-sm font-semibold md:flex-col"><a href="https://github.com/NikoriakViktor/model-runtime">GitHub</a></p>
+      <div><h3 class="m-0 font-sans text-lg font-extrabold leading-tight text-ink">Наукові знання та LLM</h3><p class="m-0 mt-1 font-sans text-xs text-ink-soft">ШІ для науки</p></div>
+      <div><p class="m-0 font-sans text-sm leading-relaxed text-ink">Статті → GROBID і Nougat → граф знань у Neo4j → пошук і RAG; локальні й GPU-моделі на vLLM, експерименти в MLflow.</p><p class="m-0 mt-2 font-sans text-xs text-ink-soft">GROBID, Nougat, Neo4j, RAG, vLLM, MLflow, Docker</p></div>
+      <p class="ledger m-0 flex flex-wrap content-start gap-x-4 gap-y-1 font-sans text-sm font-semibold md:flex-col"><a href="projects/#scientific-ai">Проєкт</a><a href="https://github.com/NikoriakViktor/model-runtime">GitHub</a></p>
     </article>
     <article class="grid grid-cols-1 md:grid-cols-[minmax(0,14rem)_minmax(0,1fr)_minmax(0,11rem)] gap-x-8 gap-y-2 border-t border-grid py-5">
       <div><h3 class="m-0 font-sans text-lg font-extrabold leading-tight text-ink">KlinMind</h3><p class="m-0 mt-1 font-sans text-xs text-ink-soft">Платформа для психологів і психіатрів</p></div>

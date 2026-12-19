@@ -71,28 +71,24 @@ from water-surface geometry» — як водосховище знову ста�
 Стек: Python, Streamlit, дані SWOT, Sentinel-1 та ICESat-2, U-Net.
 { .stack }
 
-## ШІ для науки { #scientific-ai }
+## Наукові знання та LLM { #scientific-ai }
 
-### Scientific Document Intelligence
+Одна система, яка перетворює наукові статті на перевірені знання, і інфраструктура, на якій працюють її моделі.
 
-Конвеєри для розбору наукової літератури, семантичного пошуку, зв’язків цитувань і графів знань для доказових
-наукових процесів. Спробувати — [бот знань і пошук публікацій](https://geohydroai.org/research?tab=literature) на
-GeoHydroAI.
+- **Розбір статей.** PDF → структурований текст, таблиці й формули: GROBID, Nougat, PyMuPDF.
+- **Граф знань.** Статті, цитування й зв’язки між ними — у Neo4j (Cypher); поверх нього —
+  семантичний пошук і RAG (sentence-transformers, ChromaDB). Так, наприклад, зі статей про картування повеней
+  автоматично збираються метрики точності.
+- **Моделі.** Локальні й GPU-моделі мови через vLLM і Ollama; експерименти й оцінювання — у MLflow; усе в Docker.
 
-### Model Runtime
+Спробувати — [бот знань і пошук публікацій](https://geohydroai.org/research?tab=literature) на GeoHydroAI.
+Код: [Model Runtime](https://github.com/NikoriakViktor/model-runtime) ·
+[RAG для статей про повені](https://github.com/NikoriakViktor/paper_satelit).
 
-Відкрита інфраструктура для оркестрації локальних і GPU-моделей мови, оцінки експериментів і керування інференсом.
-[Репозиторій на GitHub](https://github.com/NikoriakViktor/model-runtime).
-
-### RAG для статей про картування повеней { #flood-paper-rag }
-
-Повністю локальний RAG-конвеєр, який знаходить у наукових статтях про картування повеней метрики точності.
-PyMuPDF, sentence-transformers, ChromaDB.
-
-[Код на GitHub](https://github.com/NikoriakViktor/paper_satelit).
-
-Стек: Python, RAG і графи знань, LLM-інфраструктура, PyMuPDF, sentence-transformers, ChromaDB.
+Стек: Python, GROBID, Nougat, Neo4j, RAG, vLLM, Ollama, MLflow, Docker.
 { .stack }
+
+<span id="flood-paper-rag"></span>
 
 ## KlinMind
 

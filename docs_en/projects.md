@@ -72,28 +72,25 @@ terrain, with uncertainty. Checked against Sentinel-1 and ICESat-2, with U-Net e
 Stack: Python, Streamlit, SWOT, Sentinel-1 and ICESat-2 data, U-Net.
 { .stack }
 
-## AI for science { #scientific-ai }
+## Scientific knowledge and LLMs { #scientific-ai }
 
-### Scientific Document Intelligence
+One system that turns research papers into verified knowledge, and the infrastructure its models run on.
 
-Pipelines for parsing research literature, semantic search, citation relationships and knowledge graphs for
-evidence-based scientific workflows. Try the [knowledge bot and paper search](https://geohydroai.org/research?tab=literature)
-on GeoHydroAI.
+- **Paper parsing.** PDF → structured text, tables and formulas: GROBID, Nougat, PyMuPDF.
+- **Knowledge graph.** Papers, citations and the links between them in Neo4j (Cypher), with semantic
+  search and RAG on top (sentence-transformers, ChromaDB). This is how, for example, accuracy metrics are collected
+  automatically from flood-mapping papers.
+- **Models.** Local and GPU-hosted language models via vLLM and Ollama; experiments and evaluation tracked in MLflow;
+  everything in Docker.
 
-### Model Runtime
+Try the [knowledge bot and paper search](https://geohydroai.org/research?tab=literature) on GeoHydroAI.
+Code: [Model Runtime](https://github.com/NikoriakViktor/model-runtime) ·
+[RAG for flood papers](https://github.com/NikoriakViktor/paper_satelit).
 
-Open-source infrastructure for orchestrating local and GPU-hosted language models, evaluating experiments and managing
-inference workflows. [Repository on GitHub](https://github.com/NikoriakViktor/model-runtime).
-
-### RAG for flood-mapping papers { #flood-paper-rag }
-
-A fully local RAG pipeline that extracts accuracy metrics from flood-mapping papers. PyMuPDF, sentence-transformers,
-ChromaDB.
-
-[The code on GitHub](https://github.com/NikoriakViktor/paper_satelit).
-
-Stack: Python, RAG and knowledge graphs, LLM infrastructure, PyMuPDF, sentence-transformers, ChromaDB.
+Stack: Python, GROBID, Nougat, Neo4j, RAG, vLLM, Ollama, MLflow, Docker.
 { .stack }
+
+<span id="flood-paper-rag"></span>
 
 ## KlinMind
 
