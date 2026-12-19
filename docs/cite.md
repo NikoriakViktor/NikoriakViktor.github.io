@@ -12,3 +12,5 @@
 | News Hub — книга про FastAPI | Nikoriak, V. (2026). *News Hub — книга про FastAPI*. https://nikoriak.dev/news_hub/ |
 
 Для окремого розділу додайте його назву й адресу сторінки.
+
+Англійське видання книги Django: Nikoriak, V. (2026). *Notes Chat App — Django book*. https://nikoriak.dev/notes_chat_app/en/
