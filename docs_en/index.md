@@ -83,12 +83,12 @@ hide:
     <article class="grid grid-cols-1 md:grid-cols-[minmax(0,14rem)_minmax(0,1fr)_minmax(0,11rem)] gap-x-8 gap-y-2 border-t border-grid py-5">
       <div><h3 class="m-0 font-sans text-lg font-extrabold leading-tight text-ink">GeoHydroAI</h3><p class="m-0 mt-1 font-sans text-xs text-ink-soft">Research platform</p></div>
       <div><p class="m-0 font-sans text-sm leading-relaxed text-ink">A geospatial analytics platform connecting satellite observations, DEM validation, flood scenarios, hydrological models and machine learning. Supported by a DBU Environmental Innovation Grant.</p><p class="m-0 mt-2 font-sans text-xs text-ink-soft">FastAPI, Plotly Dash, Deck.gl, PostGIS, Celery, Docker Compose</p></div>
-      <p class="ledger m-0 flex flex-wrap content-start gap-x-4 gap-y-1 font-sans text-sm font-semibold md:flex-col"><a href="https://geohydroai.org/">geohydroai.org</a><a href="https://github.com/NikoriakViktor/GeoHydroAI">GitHub</a></p>
+      <p class="ledger m-0 flex flex-wrap content-start gap-x-4 gap-y-1 font-sans text-sm font-semibold md:flex-col"><a href="https://geohydroai.org/">geohydroai.org</a></p>
     </article>
     <article class="grid grid-cols-1 md:grid-cols-[minmax(0,14rem)_minmax(0,1fr)_minmax(0,11rem)] gap-x-8 gap-y-2 border-t border-grid py-5">
       <div><h3 class="m-0 font-sans text-lg font-extrabold leading-tight text-ink">Kakhovka, 2023</h3><p class="m-0 mt-1 font-sans text-xs text-ink-soft">Research from satellite data</p></div>
       <div><p class="m-0 font-sans text-sm leading-relaxed text-ink">What happened to the Kakhovka Reservoir after the dam was breached: a paper with an interactive app built on SWOT data, and a daily inundation reconstruction checked against Sentinel-1 and ICESat-2.</p><p class="m-0 mt-2 font-sans text-xs text-ink-soft">SWOT, Sentinel-1, ICESat-2, Streamlit</p></div>
-      <p class="ledger m-0 flex flex-wrap content-start gap-x-4 gap-y-1 font-sans text-sm font-semibold md:flex-col"><a href="https://github.com/NikoriakViktor/SWOT-DNIPRO">SWOT-DNIPRO</a><a href="https://github.com/NikoriakViktor/floodstate-eo">FloodState-EO</a></p>
+      <p class="ledger m-0 flex flex-wrap content-start gap-x-4 gap-y-1 font-sans text-sm font-semibold md:flex-col"><a href="https://swot-dnipro.streamlit.app/">SWOT-DNIPRO</a><a href="https://floodstate-eo.streamlit.app/">FloodState-EO</a></p>
     </article>
     <article class="grid grid-cols-1 md:grid-cols-[minmax(0,14rem)_minmax(0,1fr)_minmax(0,11rem)] gap-x-8 gap-y-2 border-t border-grid py-5">
       <div><h3 class="m-0 font-sans text-lg font-extrabold leading-tight text-ink">Scientific knowledge and LLMs</h3><p class="m-0 mt-1 font-sans text-xs text-ink-soft">AI for science</p></div>
