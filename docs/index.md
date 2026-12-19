@@ -1,5 +1,5 @@
 ---
-title: Nikoriak DevBooks
+title: Відкриті книги з Python, Django, FastAPI і Data Science
 hide:
   - navigation
   - toc
