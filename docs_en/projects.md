@@ -2,123 +2,42 @@
 title: Projects
 hide:
   - navigation
+  - toc
 ---
 
-# Projects
+<header class="band band-deep band-top contours pt-14 pb-12 mb-10">
+  <h1 class="font-sans text-[2rem] sm:text-5xl font-extrabold tracking-tight leading-[1.02] text-ink m-0 mb-4">Projects</h1>
+  <p class="font-sans text-lg leading-relaxed text-ink m-0 mb-6 max-w-2xl">Research and engineering projects: geospatial data and floods, AI for science, web platforms in Python, teaching.</p>
+  <nav aria-label="Projects on this page"><ul class="list-none m-0 p-0 flex flex-wrap gap-2"><li class="m-0"><a class="chip chip-link no-underline" href="#geohydroai">GeoHydroAI</a></li><li class="m-0"><a class="chip chip-link no-underline" href="#floods">Floods</a></li><li class="m-0"><a class="chip chip-link no-underline" href="#kakhovka-2023">Kakhovka, 2023</a></li><li class="m-0"><a class="chip chip-link no-underline" href="#scientific-ai">Scientific knowledge and LLMs</a></li><li class="m-0"><a class="chip chip-link no-underline" href="#klinmind">KlinMind</a></li><li class="m-0"><a class="chip chip-link no-underline" href="#teaching">Teaching and books</a></li></ul></nav>
+</header>
 
-Research and engineering projects: geospatial data and floods, AI for science, web platforms in Python, teaching.
+<section id="geohydroai" class="card rounded-3xl border border-grid p-6 sm:p-10 mb-6 feature-shadow grid grid-cols-1 lg:grid-cols-[15rem_minmax(0,1fr)] gap-x-10 gap-y-5 scroll-mt-24">
+  <div><h2 class="font-sans text-2xl sm:text-3xl font-extrabold tracking-tight leading-tight text-ink m-0">GeoHydroAI</h2><p class="m-0 mt-1 mb-4 font-sans text-sm text-ink-soft">Research platform, founder</p><p class="m-0 flex flex-wrap gap-2 font-sans text-xs font-bold"><a class="cta cta-solid rounded-full px-4 py-1.5 no-underline" href="https://geohydroai.org/">geohydroai.org</a><a class="cta cta-line rounded-full px-4 py-1.5 no-underline" href="https://github.com/NikoriakViktor/GeoHydroAI">GitHub</a></p></div>
+  <div><p class="font-sans text-base leading-relaxed text-ink m-0 max-w-3xl">A geospatial analytics platform connecting satellite observations, DEM validation, flood scenarios, hydrological models and machine learning. I founded it to make geospatial research workflows more accessible, transparent and reproducible.</p><dl class="m-0 mt-4 grid grid-cols-1 gap-y-3 max-w-3xl"><div class="grid grid-cols-1 sm:grid-cols-[11rem_minmax(0,1fr)] gap-x-4"><dt class="font-sans text-sm font-bold text-ink">DEM comparison</dt><dd class="m-0 font-sans text-sm leading-relaxed text-ink">Terrain analysis through a FastAPI REST API.</dd></div><div class="grid grid-cols-1 sm:grid-cols-[11rem_minmax(0,1fr)] gap-x-4"><dt class="font-sans text-sm font-bold text-ink">ICESat-2 data</dt><dd class="m-0 font-sans text-sm leading-relaxed text-ink">Comes in through NASA SlideRule, with heights converted to the EGG2015 geoid. This part follows domain-driven design and a hexagonal architecture: the business logic does not depend on the database, the task queue or HTTP.</dd></div><div class="grid grid-cols-1 sm:grid-cols-[11rem_minmax(0,1fr)] gap-x-4"><dt class="font-sans text-sm font-bold text-ink">Interactive maps</dt><dd class="m-0 font-sans text-sm leading-relaxed text-ink">Plotly Dash and Deck.gl; Terracotta serves tiles from Cloud Optimized GeoTIFFs.</dd></div><div class="grid grid-cols-1 sm:grid-cols-[11rem_minmax(0,1fr)] gap-x-4"><dt class="font-sans text-sm font-bold text-ink">Jobs and data</dt><dd class="m-0 font-sans text-sm leading-relaxed text-ink">Celery and Redis; spatial data lives in PostgreSQL with PostGIS.</dd></div></dl><p class="m-0 mt-5 rounded-xl border border-grid px-4 py-3 font-sans text-sm leading-relaxed text-ink max-w-3xl"><strong>DBU Environmental Innovation Grant.</strong> Supported by the German Federal Environmental Foundation (DBU), with the Bavarian Environment Agency (LfU) as project partner.</p><p class="m-0 mt-5 mb-2 font-sans text-sm font-bold text-ink">Open repositories</p><ul class="list-none m-0 p-0 grid grid-cols-1 gap-y-2 max-w-3xl"><li class="m-0 font-sans text-sm leading-relaxed text-ink"><a class="font-bold" href="https://github.com/NikoriakViktor/GeoHydroAI">GeoHydroAI</a>: a dashboard of DEM accuracy against ICESat-2, with filters by land cover (LULC), geomorphons and slope, and RMSE, MAE and bias metrics. Dash, Dask, pandas.</li><li class="m-0 font-sans text-sm leading-relaxed text-ink"><a class="font-bold" href="https://github.com/NikoriakViktor/dem-analysis">dem-analysis</a>: SRTM, ALOS AW3D30, Copernicus GLO-30 and FABDEM, aligned to EGG2015 and validated with ICESat-2 ATL08 over the Bilyi Cheremosh basin in the Ukrainian Carpathians.</li></ul><div class="mt-5"><ul class="list-none m-0 p-0 flex flex-wrap gap-1.5"><li class="chip m-0">FastAPI</li><li class="chip m-0">Plotly Dash</li><li class="chip m-0">Deck.gl</li><li class="chip m-0">PostgreSQL</li><li class="chip m-0">PostGIS</li><li class="chip m-0">Celery</li><li class="chip m-0">Redis</li><li class="chip m-0">Terracotta</li><li class="chip m-0">Nginx</li><li class="chip m-0">Docker Compose</li></ul></div></div>
+</section>
 
-## GeoHydroAI
+<section id="floods" class="border-t border-grid py-12 grid grid-cols-1 lg:grid-cols-[15rem_minmax(0,1fr)] gap-x-10 gap-y-5 scroll-mt-24">
+  <div><h2 class="font-sans text-2xl sm:text-3xl font-extrabold tracking-tight leading-tight text-ink m-0">Floods</h2><p class="m-0 mt-1 mb-4 font-sans text-sm text-ink-soft">Modelling and mapping</p></div>
+  <div><div class="grid grid-cols-1 md:grid-cols-2 gap-4"><article class="card rounded-2xl border border-grid p-6 flex flex-col"><h3 class="m-0 font-sans text-lg font-extrabold tracking-tight text-ink">Prut Basin Flood Research</h3><p class="m-0 mt-2 mb-4 font-sans text-sm leading-relaxed text-ink">Hydrological and 2D hydraulic modelling, flood-hazard assessment and validation of elevation data in a mountainous catchment.</p><div class="mt-auto"><p class="m-0 flex flex-wrap gap-2 font-sans text-xs font-bold"><a class="cta cta-solid rounded-full px-4 py-1.5 no-underline" href="https://geohydroai.org/flood-map">Flood map</a></p></div></article><article class="card rounded-2xl border border-grid p-6 flex flex-col"><h3 class="m-0 font-sans text-lg font-extrabold tracking-tight text-ink">Sentinel-1 Flood Detection</h3><p class="m-0 mt-2 mb-4 font-sans text-sm leading-relaxed text-ink">A radar-based flood mapping workflow with preprocessing, terrain correction and water classification for experimental operational use.</p><div class="mt-auto"><p class="m-0 flex flex-wrap gap-2 font-sans text-xs font-bold"><a class="cta cta-solid rounded-full px-4 py-1.5 no-underline" href="https://github.com/NikoriakViktor">GitHub</a></p></div></article></div><div class="mt-5"><ul class="list-none m-0 p-0 flex flex-wrap gap-1.5"><li class="chip m-0">HEC-HMS</li><li class="chip m-0">HEC-RAS (2D)</li><li class="chip m-0">Sentinel-1</li><li class="chip m-0">SNAP</li><li class="chip m-0">GDAL</li></ul></div></div>
+</section>
 
-[geohydroai.org](https://geohydroai.org/), "GeoHydroAI — Flood Risk & Resilience". A geospatial analytics platform
-connecting satellite observations, DEM validation, flood scenarios, hydrological models and machine learning. I founded
-it to make geospatial research workflows more accessible, transparent and reproducible.
+<section id="kakhovka-2023" class="border-t border-grid py-12 grid grid-cols-1 lg:grid-cols-[15rem_minmax(0,1fr)] gap-x-10 gap-y-5 scroll-mt-24">
+  <div><h2 class="font-sans text-2xl sm:text-3xl font-extrabold tracking-tight leading-tight text-ink m-0">Kakhovka, 2023</h2><p class="m-0 mt-1 mb-4 font-sans text-sm text-ink-soft">Research from satellite data</p></div>
+  <div><p class="font-sans text-base leading-relaxed text-ink m-0 max-w-3xl">What happened to the former Kakhovka Reservoir after the dam was breached in 2023. The work is built on Earth observation data, and the code is open.</p><div class="mt-5 grid grid-cols-1 md:grid-cols-2 gap-4"><article class="card rounded-2xl border border-grid p-6 flex flex-col"><h3 class="m-0 font-sans text-lg font-extrabold tracking-tight text-ink">SWOT-DNIPRO</h3><p class="m-0 mt-2 mb-4 font-sans text-sm leading-relaxed text-ink">The paper “From impounded pool to river”: how the reservoir turned back into a river, measured from the water-surface geometry seen by the SWOT satellite. A reproducible pipeline and a companion app.</p><div class="mt-auto"><p class="m-0 flex flex-wrap gap-2 font-sans text-xs font-bold"><a class="cta cta-solid rounded-full px-4 py-1.5 no-underline" href="https://swot-dnipro.streamlit.app/">Open the app</a><a class="cta cta-line rounded-full px-4 py-1.5 no-underline" href="https://github.com/NikoriakViktor/SWOT-DNIPRO">GitHub</a></p></div></article><article class="card rounded-2xl border border-grid p-6 flex flex-col"><h3 class="m-0 font-sans text-lg font-extrabold tracking-tight text-ink">FloodState-EO</h3><p class="m-0 mt-2 mb-4 font-sans text-sm leading-relaxed text-ink">A daily inundation reconstruction: the water surface from SWOT and river gauges laid over the terrain, with uncertainty. Checked against Sentinel-1 and ICESat-2, with U-Net experiments.</p><div class="mt-auto"><p class="m-0 flex flex-wrap gap-2 font-sans text-xs font-bold"><a class="cta cta-solid rounded-full px-4 py-1.5 no-underline" href="https://floodstate-eo.streamlit.app/">Open the dashboard</a><a class="cta cta-line rounded-full px-4 py-1.5 no-underline" href="https://github.com/NikoriakViktor/floodstate-eo">GitHub</a></p></div></article></div><div class="mt-5"><ul class="list-none m-0 p-0 flex flex-wrap gap-1.5"><li class="chip m-0">Python</li><li class="chip m-0">Streamlit</li><li class="chip m-0">SWOT</li><li class="chip m-0">Sentinel-1</li><li class="chip m-0">ICESat-2</li><li class="chip m-0">U-Net</li></ul></div></div>
+</section>
 
-- **DEM comparison and terrain analysis** through a FastAPI REST API.
-- **ICESat-2 data** comes in through NASA SlideRule, with heights converted to the EGG2015 geoid. This part follows
-  domain-driven design and a hexagonal architecture: the business logic does not depend on the database, the task
-  queue or HTTP.
-- **Interactive maps** with Plotly Dash and Deck.gl; Terracotta serves tiles from Cloud Optimized GeoTIFFs.
-- **Background jobs** run on Celery and Redis; spatial data lives in PostgreSQL with PostGIS.
+<section id="scientific-ai" class="band-deep contours rounded-3xl p-6 sm:p-10 my-6 grid grid-cols-1 lg:grid-cols-[15rem_minmax(0,1fr)] gap-x-10 gap-y-5 scroll-mt-24">
+  <div><h2 class="font-sans text-2xl sm:text-3xl font-extrabold tracking-tight leading-tight text-ink m-0">Scientific knowledge and LLMs</h2><p class="m-0 mt-1 mb-4 font-sans text-sm text-ink-soft">AI for science</p><p class="m-0 flex flex-wrap gap-2 font-sans text-xs font-bold"><a class="cta cta-solid rounded-full px-4 py-1.5 no-underline" href="https://geohydroai.org/research?tab=literature">Knowledge bot</a><a class="cta cta-line rounded-full px-4 py-1.5 no-underline" href="https://github.com/NikoriakViktor/model-runtime">Model Runtime</a><a class="cta cta-line rounded-full px-4 py-1.5 no-underline" href="https://github.com/NikoriakViktor/paper_satelit">Paper RAG</a></p></div>
+  <div><p class="font-sans text-base leading-relaxed text-ink m-0 max-w-3xl">Parsing of research papers, a knowledge graph and a RAG model: one system that turns papers into verified knowledge, and the infrastructure its models run on. This is how, for example, accuracy metrics are collected automatically from flood-mapping papers.</p><ol class="pipe list-none m-0 mt-5 p-0 grid grid-cols-1 sm:grid-cols-5 gap-3"><li class="pipe-step relative m-0 rounded-xl border border-grid px-3 py-3"><p class="m-0 font-sans text-sm font-extrabold text-ink">Papers</p><p class="m-0 mt-0.5 font-sans text-xs leading-snug text-ink-soft">PDF</p></li><li class="pipe-step relative m-0 rounded-xl border border-grid px-3 py-3"><p class="m-0 font-sans text-sm font-extrabold text-ink">Parsing</p><p class="m-0 mt-0.5 font-sans text-xs leading-snug text-ink-soft">GROBID, Nougat, PyMuPDF</p></li><li class="pipe-step relative m-0 rounded-xl border border-grid px-3 py-3"><p class="m-0 font-sans text-sm font-extrabold text-ink">Knowledge graph</p><p class="m-0 mt-0.5 font-sans text-xs leading-snug text-ink-soft">Neo4j (Cypher)</p></li><li class="pipe-step relative m-0 rounded-xl border border-grid px-3 py-3"><p class="m-0 font-sans text-sm font-extrabold text-ink">Vector search and RAG</p><p class="m-0 mt-0.5 font-sans text-xs leading-snug text-ink-soft">pgvector, sentence-transformers</p></li><li class="pipe-step relative m-0 rounded-xl border border-grid px-3 py-3"><p class="m-0 font-sans text-sm font-extrabold text-ink">Models</p><p class="m-0 mt-0.5 font-sans text-xs leading-snug text-ink-soft">vLLM, Ollama; MLflow</p></li></ol><p class="m-0 mt-4 font-sans text-sm leading-relaxed text-ink-soft max-w-3xl">Everything runs in Docker; model experiments and evaluation are tracked in MLflow.</p><span id="flood-paper-rag"></span><div class="mt-5"><ul class="list-none m-0 p-0 flex flex-wrap gap-1.5"><li class="chip m-0">Python</li><li class="chip m-0">GROBID</li><li class="chip m-0">Nougat</li><li class="chip m-0">Neo4j</li><li class="chip m-0">pgvector</li><li class="chip m-0">RAG</li><li class="chip m-0">vLLM</li><li class="chip m-0">Ollama</li><li class="chip m-0">MLflow</li><li class="chip m-0">Docker</li></ul></div></div>
+</section>
 
-Stack: FastAPI, Plotly Dash, Deck.gl, PostgreSQL/PostGIS, Celery, Redis, Terracotta, Nginx, Docker Compose.
-{ .stack }
+<section id="klinmind" class="border-t border-grid py-12 grid grid-cols-1 lg:grid-cols-[15rem_minmax(0,1fr)] gap-x-10 gap-y-5 scroll-mt-24">
+  <div><h2 class="font-sans text-2xl sm:text-3xl font-extrabold tracking-tight leading-tight text-ink m-0">KlinMind</h2><p class="m-0 mt-1 mb-4 font-sans text-sm text-ink-soft">A platform for psychologists and psychiatrists</p><p class="m-0 flex flex-wrap gap-2 font-sans text-xs font-bold"><a class="cta cta-solid rounded-full px-4 py-1.5 no-underline" href="https://klinmind.com/">klinmind.com</a></p></div>
+  <div><p class="font-sans text-base leading-relaxed text-ink m-0 max-w-3xl">The Django platform I develop for online consultations with psychologists and psychiatrists and for professional training (KlinMind Academy).</p><dl class="m-0 mt-4 grid grid-cols-1 gap-y-3 max-w-3xl"><div class="grid grid-cols-1 sm:grid-cols-[11rem_minmax(0,1fr)] gap-x-4"><dt class="font-sans text-sm font-bold text-ink">Booking and payments</dt><dd class="m-0 font-sans text-sm leading-relaxed text-ink">Booking consultations, online payments and Google Calendar sync.</dd></div><div class="grid grid-cols-1 sm:grid-cols-[11rem_minmax(0,1fr)] gap-x-4"><dt class="font-sans text-sm font-bold text-ink">Video</dt><dd class="m-0 font-sans text-sm leading-relaxed text-ink">Video consultations.</dd></div><div class="grid grid-cols-1 sm:grid-cols-[11rem_minmax(0,1fr)] gap-x-4"><dt class="font-sans text-sm font-bold text-ink">Several practices</dt><dd class="m-0 font-sans text-sm leading-relaxed text-ink">Each on its own domain, all on one platform.</dd></div><div class="grid grid-cols-1 sm:grid-cols-[11rem_minmax(0,1fr)] gap-x-4"><dt class="font-sans text-sm font-bold text-ink">Infrastructure</dt><dd class="m-0 font-sans text-sm leading-relaxed text-ink">Self-hosted on Hetzner.</dd></div></dl><div class="mt-5"><ul class="list-none m-0 p-0 flex flex-wrap gap-1.5"><li class="chip m-0">Django</li><li class="chip m-0">Google Calendar</li><li class="chip m-0">Hetzner</li></ul></div></div>
+</section>
 
-The project is supported by a **DBU Environmental Innovation Grant**: "GeoHydroAI — Data-driven Flood Risk and
-Landscape Restoration for Protecting Natural and Cultural Heritage in Post-war Ukraine", by the German Federal
-Environmental Foundation (DBU), with the Bavarian Environment Agency (LfU) as project partner.
+<section id="teaching" class="border-t border-grid py-12 grid grid-cols-1 lg:grid-cols-[15rem_minmax(0,1fr)] gap-x-10 gap-y-5 scroll-mt-24">
+  <div><h2 class="font-sans text-2xl sm:text-3xl font-extrabold tracking-tight leading-tight text-ink m-0">Teaching and books</h2><p class="m-0 mt-1 mb-4 font-sans text-sm text-ink-soft">Python instructor, author</p><p class="m-0 flex flex-wrap gap-2 font-sans text-xs font-bold"><a class="cta cta-solid rounded-full px-4 py-1.5 no-underline" href="/en/books/">All books</a><a class="cta cta-line rounded-full px-4 py-1.5 no-underline" href="/en/cite/">How to cite</a><a class="cta cta-line rounded-full px-4 py-1.5 no-underline" href="https://github.com/NikoriakViktor/notes_chat_app">Example project</a></p></div>
+  <div><p class="font-sans text-base leading-relaxed text-ink m-0 max-w-3xl">I teach Python at Beetroot Academy: practical programming education, student mentoring, debugging and code review. I write open books in Ukrainian; each stands on its own and goes from the first line of code to a working project with tests and Docker. Text under CC BY 4.0, code under MIT.</p><ul class="list-none m-0 mt-5 p-0 grid grid-cols-1 sm:grid-cols-2 gap-3"><li class="m-0"><a class="book-row flex items-center gap-3 rounded-xl border border-grid px-4 py-3 no-underline" href="/python-fundamentals/"><span class="inline-block h-8 w-1.5 shrink-0 rounded-full" style="background:#2f6df0"></span><span class="font-sans text-sm font-bold text-ink">Python Fundamentals (in Ukrainian)</span></a></li><li class="m-0"><a class="book-row flex items-center gap-3 rounded-xl border border-grid px-4 py-3 no-underline" href="/data-science-visualization/"><span class="inline-block h-8 w-1.5 shrink-0 rounded-full" style="background:#c98a26"></span><span class="font-sans text-sm font-bold text-ink">Data Science and Visualization (in Ukrainian)</span></a></li><li class="m-0"><a class="book-row flex items-center gap-3 rounded-xl border border-grid px-4 py-3 no-underline" href="/notes_chat_app/en/"><span class="inline-block h-8 w-1.5 shrink-0 rounded-full" style="background:#1f9457"></span><span class="font-sans text-sm font-bold text-ink">Notes Chat App, a Django book (English)</span></a></li><li class="m-0"><a class="book-row flex items-center gap-3 rounded-xl border border-grid px-4 py-3 no-underline" href="/news_hub/"><span class="inline-block h-8 w-1.5 shrink-0 rounded-full" style="background:#6157d6"></span><span class="font-sans text-sm font-bold text-ink">News Hub, a FastAPI book (in Ukrainian)</span></a></li></ul><div class="mt-5"><ul class="list-none m-0 p-0 flex flex-wrap gap-1.5"><li class="chip m-0">Python</li><li class="chip m-0">Django</li><li class="chip m-0">FastAPI</li><li class="chip m-0">Data Science</li></ul></div></div>
+</section>
 
-Open repositories:
-
-- [GeoHydroAI](https://github.com/NikoriakViktor/GeoHydroAI): a dashboard of DEM accuracy against ICESat-2, with
-  filters by land cover (LULC), geomorphons and slope, and RMSE, MAE and bias metrics. Dash, Dask, pandas.
-- [dem-analysis](https://github.com/NikoriakViktor/dem-analysis): a study of SRTM, ALOS AW3D30, Copernicus GLO-30 and
-  FABDEM, aligned to EGG2015 and validated with ICESat-2 ATL08 over the Bilyi Cheremosh basin in the Ukrainian
-  Carpathians.
-
-## Floods: modelling and mapping { #floods }
-
-### Prut Basin Flood Research
-
-Hydrological and 2D hydraulic modelling, flood-hazard assessment and validation of elevation data in a mountainous
-catchment. The results are on the [GeoHydroAI flood map](https://geohydroai.org/flood-map).
-
-### Sentinel-1 Flood Detection
-
-A radar-based flood mapping workflow with preprocessing, terrain correction and water classification for experimental
-operational use. Code on [GitHub](https://github.com/NikoriakViktor).
-
-
-## Kakhovka, 2023: research from satellite data { #kakhovka-2023 }
-
-What happened to the former Kakhovka Reservoir after the dam was breached in 2023. The work is built on Earth
-observation data, and the code is open on GitHub.
-
-### SWOT-DNIPRO
-
-The paper "From impounded pool to river: quantifying the post-breach reorganisation of the former Kakhovka Reservoir
-from water-surface geometry": how the reservoir turned back into a river, measured from the water-surface geometry
-seen by the SWOT satellite. A reproducible processing pipeline and an interactive companion app for the paper.
-
-[Open the app](https://swot-dnipro.streamlit.app/) or read [the code on GitHub](https://github.com/NikoriakViktor/SWOT-DNIPRO).
-
-### FloodState-EO
-
-A daily inundation reconstruction for Kakhovka 2023: the water surface from SWOT and river gauges laid over the
-terrain, with uncertainty. Checked against Sentinel-1 and ICESat-2, with U-Net experiments.
-
-[Open the dashboard](https://floodstate-eo.streamlit.app/) or read [the code on GitHub](https://github.com/NikoriakViktor/floodstate-eo).
-
-Stack: Python, Streamlit, SWOT, Sentinel-1 and ICESat-2 data, U-Net.
-{ .stack }
-
-## AI for science { #scientific-ai }
-
-### Scientific Document Intelligence
-
-Pipelines for parsing research literature, semantic search, citation relationships and knowledge graphs for
-evidence-based scientific workflows. Try the [knowledge bot and paper search](https://geohydroai.org/research?tab=literature)
-on GeoHydroAI.
-
-### Model Runtime
-
-Open-source infrastructure for orchestrating local and GPU-hosted language models, evaluating experiments and managing
-inference workflows. [Repository on GitHub](https://github.com/NikoriakViktor/model-runtime).
-
-### RAG for flood-mapping papers { #flood-paper-rag }
-
-A fully local RAG pipeline that extracts accuracy metrics from flood-mapping papers. PyMuPDF, sentence-transformers,
-ChromaDB.
-
-[The code on GitHub](https://github.com/NikoriakViktor/paper_satelit).
-
-Stack: Python, RAG and knowledge graphs, LLM infrastructure, PyMuPDF, sentence-transformers, ChromaDB.
-{ .stack }
-
-## KlinMind
-
-[klinmind.com](https://klinmind.com/), "KlinMind Academy". The Django platform I develop for online consultations
-with psychologists and psychiatrists and for professional training.
-
-- Booking consultations, online payments and Google Calendar sync.
-- Video consultations.
-- Several practices on their own domains run on one platform.
-- Self-hosted on Hetzner.
-
-Stack: Django, Google Calendar, self-hosted on Hetzner.
-{ .stack }
-
-## Teaching and books { #teaching }
-
-I teach Python at Beetroot Academy: practical programming education, student mentoring, debugging and code review.
-An example teaching project: [Notes Chat App](https://github.com/NikoriakViktor/notes_chat_app).
-
-I write open books in Ukrainian. Each book stands on its own and goes from the first line of code to
-a working project with tests and Docker. Text under CC BY 4.0, code under MIT.
-
-- [Python Fundamentals](/python-fundamentals/) (in Ukrainian)
-- [Data Science and Visualization](/data-science-visualization/) (in Ukrainian)
-- [Notes Chat App, a Django book](/notes_chat_app/en/) (English edition)
-- [News Hub, a FastAPI book](/news_hub/) (in Ukrainian)
-
-Covers, a reading order and citations are on the [Books](books.md) page.

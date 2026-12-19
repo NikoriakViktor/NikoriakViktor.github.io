@@ -2,105 +2,60 @@
 title: Про мене
 hide:
   - navigation
+  - toc
 ---
 
-# Про мене
-
-<div class="grid grid-cols-1 md:grid-cols-[15rem_minmax(0,1fr)] gap-8 items-start mb-10" markdown>
-<picture><source type="image/webp" srcset="/assets/img/viktor-portrait-480.webp 480w, /assets/img/viktor-portrait-960.webp 960w, /assets/img/viktor-portrait-1440.webp 1440w" sizes="(min-width: 768px) 240px, 60vw"><img src="/assets/img/viktor-portrait-960.jpg" width="1401" height="2000" alt="Віктор Нікоряк" decoding="async" class="block h-auto w-full max-w-[15rem] rounded-xl"></picture>
-<div markdown>
-
-**Віктор Нікоряк**: Python-розробник і геоінформатик, інженер-дослідник, гідролог, засновник GeoHydroAI.
-Чернівці, Україна.
-
-Я український гідролог, інженер-дослідник і аспірант Українського гідрометеорологічного інституту. Мій професійний
-шлях почався з безпосередніх вимірювань на річках: витрати води, рівні, поперечні профілі та оперативні
-гідрометеорологічні спостереження.
-
-Сьогодні я поєдную цей польовий досвід із супутниковими спостереженнями Землі, гідрологічними та гідравлічними
-моделями, інженерією просторових даних і машинним навчанням, щоб досліджувати паводкові процеси та невизначеність
-довкіллєвих даних.
-
-Я заснував [GeoHydroAI](projects.md#geohydroai), щоб зробити геопросторові дослідження доступнішими, прозорішими та
-відтворюваними. Окрім картування паводків і валідації цифрових моделей рельєфу, розробляю інфраструктуру для запуску
-ШІ-моделей і пошуку в науковій літературі. Також викладаю Python, з наголосом на розумінні понять, налагодженні коду
-й зв’язку програмування з реальними задачами, і пишу [відкриті книги](books.md).
-
-</div>
+<div class="band band-deep band-top contours pt-14 pb-10">
+<header class="mt-0 mb-12 grid grid-cols-1 md:grid-cols-[minmax(0,1fr)_16rem] gap-8 md:gap-12 items-start">
+  <div>
+    <h1 class="font-sans text-[2rem] sm:text-5xl font-extrabold tracking-tight leading-[1.02] text-ink m-0 mb-5">Від спостережень за річками — до наукових систем</h1>
+    <p class="font-sans text-lg font-semibold leading-snug text-ink m-0 mb-5">Віктор Нікоряк: Python-розробник і геоінформатик, інженер-дослідник, гідролог, засновник GeoHydroAI. Чернівці, Україна.</p>
+    <p class="font-sans text-base leading-relaxed text-ink m-0 mb-4 max-w-3xl">Я український гідролог, інженер-дослідник і аспірант Українського гідрометеорологічного інституту. Мій професійний шлях почався з безпосередніх вимірювань на річках: витрати води, рівні, поперечні профілі та оперативні гідрометеорологічні спостереження.</p>
+    <p class="font-sans text-base leading-relaxed text-ink m-0 mb-4 max-w-3xl">Сьогодні я поєдную цей польовий досвід із супутниковими спостереженнями Землі, гідрологічними та гідравлічними моделями, інженерією просторових даних і машинним навчанням, щоб досліджувати паводкові процеси та невизначеність довкіллєвих даних.</p>
+    <p class="font-sans text-base leading-relaxed text-ink m-0 mb-4 max-w-3xl">Я заснував <a href="/projects/#geohydroai">GeoHydroAI</a>, щоб зробити геопросторові дослідження доступнішими, прозорішими та відтворюваними. Розробляю інфраструктуру для запуску ШІ-моделей і пошуку в науковій літературі. Також викладаю Python, з наголосом на розумінні понять, налагодженні коду й зв’язку програмування з реальними задачами, і пишу <a href="/books/">відкриті книги</a>.</p>
+  </div>
+  <picture><source type="image/webp" srcset="/assets/img/viktor-portrait-480.webp 480w, /assets/img/viktor-portrait-960.webp 960w, /assets/img/viktor-portrait-1440.webp 1440w" sizes="(min-width: 768px) 256px, 60vw"><img src="/assets/img/viktor-portrait-960.jpg" width="1401" height="2000" alt="Віктор Нікоряк" decoding="async" class="portrait-ring block h-auto w-48 md:w-full rounded-2xl"></picture>
+</header>
+<dl class="m-0 grid grid-cols-2 lg:grid-cols-4 gap-x-6 gap-y-5 border-t border-grid pt-6"><div><dt class="font-sans text-xl sm:text-2xl font-extrabold tracking-tight text-silt">20+ років</dt><dd class="m-0 mt-0.5 font-sans text-sm text-ink-soft">у гідрології</dd></div><div><dt class="font-sans text-xl sm:text-2xl font-extrabold tracking-tight text-silt">УкрГМІ</dt><dd class="m-0 mt-0.5 font-sans text-sm text-ink-soft">аспірант, молодший науковий співробітник</dd></div><div><dt class="font-sans text-xl sm:text-2xl font-extrabold tracking-tight text-silt">GeoHydroAI</dt><dd class="m-0 mt-0.5 font-sans text-sm text-ink-soft">засновник</dd></div><div><dt class="font-sans text-xl sm:text-2xl font-extrabold tracking-tight text-silt">Beetroot Academy</dt><dd class="m-0 mt-0.5 font-sans text-sm text-ink-soft">викладач Python</dd></div></dl>
 </div>
 
-## Принцип 3T
+<section class="band band-foam py-16" aria-labelledby="t3">
+<h2 id="t3" class="font-sans text-2xl sm:text-3xl font-extrabold tracking-tight text-ink m-0 mb-3">Принцип 3T</h2>
+<p class="font-sans text-sm leading-relaxed text-ink-soft m-0 mb-4 max-w-3xl">Як, на мою думку, слід будувати наукові технології, яким можна довіряти: починати з фізичної реальності, заслуговувати довіру перевіркою і лише потім перетворювати знання на інструменти.</p>
+<ol class="list-none m-0 p-0 mt-6 grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-10"><li class="t3-step card relative m-0 rounded-2xl border border-grid p-6"><p class="m-0 font-sans text-2xl font-extrabold tracking-tight text-ink">Truth <span class="font-semibold text-base text-ink-soft">Істина</span></p><p class="m-0 mt-2 font-sans text-sm leading-relaxed text-ink">Спирати моделі на спостереження, фізичні процеси та чітко сформульовані припущення.</p></li><li class="t3-step card relative m-0 rounded-2xl border border-grid p-6"><p class="m-0 font-sans text-2xl font-extrabold tracking-tight text-ink">Trust <span class="font-semibold text-base text-ink-soft">Довіра</span></p><p class="m-0 mt-2 font-sans text-sm leading-relaxed text-ink">Заслуговувати довіру валідацією, оцінкою невизначеності, прозорістю й відтворюваністю.</p></li><li class="t3-step card relative m-0 rounded-2xl border border-grid p-6"><p class="m-0 font-sans text-2xl font-extrabold tracking-tight text-ink">Tool <span class="font-semibold text-base text-ink-soft">Інструмент</span></p><p class="m-0 mt-2 font-sans text-sm leading-relaxed text-ink">Перетворювати перевірені докази на корисні методи й системи, що підтримують рішення людей.</p></li></ol>
+<blockquote class="m-0 mt-6 border-l-4 border-grid pl-4 font-sans text-sm leading-relaxed text-ink-soft max-w-3xl"><p class="m-0">Істина без довіри — міф. Довіра без інструмента — мертвий вантаж. Інструмент без істини — небезпека.</p><p class="m-0 mt-1">Природа дає істину. Прозорість створює довіру. Штучний інтелект залишається інструментом.</p></blockquote>
+</section>
 
-Мій принцип 3T описує, як, на мою думку, слід будувати наукові технології, яким можна довіряти: починати з фізичної
-реальності, заслуговувати довіру перевіркою і лише потім перетворювати знання на інструменти.
+<section class="band band-deep contours py-16" aria-labelledby="stack">
+<h2 id="stack" class="font-sans text-2xl sm:text-3xl font-extrabold tracking-tight text-ink m-0 mb-3">Стек і напрями</h2>
+<div class="mt-5 border-b border-grid"><div class="grid grid-cols-1 sm:grid-cols-[12rem_minmax(0,1fr)] gap-x-6 gap-y-2 border-t border-grid py-4"><p class="m-0 font-sans text-sm font-bold text-ink">Мови</p><ul class="list-none m-0 p-0 flex flex-wrap gap-1.5"><li class="chip m-0">Python</li><li class="chip m-0">TypeScript</li><li class="chip m-0">JavaScript</li><li class="chip m-0">R</li><li class="chip m-0">SQL</li></ul></div><div class="grid grid-cols-1 sm:grid-cols-[12rem_minmax(0,1fr)] gap-x-6 gap-y-2 border-t border-grid py-4"><p class="m-0 font-sans text-sm font-bold text-ink">Гідрологія й моделювання</p><ul class="list-none m-0 p-0 flex flex-wrap gap-1.5"><li class="chip m-0">паводкова небезпека й ризик</li><li class="chip m-0">HEC-HMS</li><li class="chip m-0">HEC-RAS (2D)</li><li class="chip m-0">SWAT</li><li class="chip m-0">валідація ЦМР</li><li class="chip m-0">геопросторова невизначеність</li></ul></div><div class="grid grid-cols-1 sm:grid-cols-[12rem_minmax(0,1fr)] gap-x-6 gap-y-2 border-t border-grid py-4"><p class="m-0 font-sans text-sm font-bold text-ink">Спостереження Землі</p><ul class="list-none m-0 p-0 flex flex-wrap gap-1.5"><li class="chip m-0">Sentinel-1/2</li><li class="chip m-0">SWOT</li><li class="chip m-0">ICESat-2</li><li class="chip m-0">SNAP</li><li class="chip m-0">GDAL</li><li class="chip m-0">U-Net</li><li class="chip m-0">CatBoost</li></ul></div><div class="grid grid-cols-1 sm:grid-cols-[12rem_minmax(0,1fr)] gap-x-6 gap-y-2 border-t border-grid py-4"><p class="m-0 font-sans text-sm font-bold text-ink">LLM і знання</p><ul class="list-none m-0 p-0 flex flex-wrap gap-1.5"><li class="chip m-0">GROBID</li><li class="chip m-0">Nougat</li><li class="chip m-0">графи знань (Neo4j)</li><li class="chip m-0">pgvector</li><li class="chip m-0">RAG</li><li class="chip m-0">vLLM</li><li class="chip m-0">Ollama</li></ul></div><div class="grid grid-cols-1 sm:grid-cols-[12rem_minmax(0,1fr)] gap-x-6 gap-y-2 border-t border-grid py-4"><p class="m-0 font-sans text-sm font-bold text-ink">MLOps і DevOps</p><ul class="list-none m-0 p-0 flex flex-wrap gap-1.5"><li class="chip m-0">MLflow</li><li class="chip m-0">Docker</li><li class="chip m-0">Docker Compose</li><li class="chip m-0">AWS</li><li class="chip m-0">Hetzner</li><li class="chip m-0">Nginx</li><li class="chip m-0">GitHub Actions</li></ul></div><div class="grid grid-cols-1 sm:grid-cols-[12rem_minmax(0,1fr)] gap-x-6 gap-y-2 border-t border-grid py-4"><p class="m-0 font-sans text-sm font-bold text-ink">Дані</p><ul class="list-none m-0 p-0 flex flex-wrap gap-1.5"><li class="chip m-0">PostgreSQL</li><li class="chip m-0">PostGIS</li><li class="chip m-0">pgvector</li><li class="chip m-0">DuckDB</li><li class="chip m-0">Redis</li><li class="chip m-0">pandas</li><li class="chip m-0">Dask</li></ul></div><div class="grid grid-cols-1 sm:grid-cols-[12rem_minmax(0,1fr)] gap-x-6 gap-y-2 border-t border-grid py-4"><p class="m-0 font-sans text-sm font-bold text-ink">Веб</p><ul class="list-none m-0 p-0 flex flex-wrap gap-1.5"><li class="chip m-0">Django</li><li class="chip m-0">FastAPI</li><li class="chip m-0">Celery</li><li class="chip m-0">React</li><li class="chip m-0">TypeScript</li><li class="chip m-0">Deck.gl</li><li class="chip m-0">MapLibre</li><li class="chip m-0">Plotly Dash</li><li class="chip m-0">Streamlit</li></ul></div></div>
+</section>
 
-- **Truth.** Спирати моделі на спостереження, фізичні процеси та чітко сформульовані припущення.
-- **Trust.** Заслуговувати довіру валідацією, оцінкою невизначеності, прозорістю й відтворюваністю.
-- **Tool.** Перетворювати перевірені докази на корисні методи й системи, що підтримують рішення людей.
+<section class="py-16" aria-labelledby="journey">
+<h2 id="journey" class="font-sans text-2xl sm:text-3xl font-extrabold tracking-tight text-ink m-0 mb-3">Досвід та освіта</h2>
+<p class="font-sans text-sm leading-relaxed text-ink-soft m-0 mb-4 max-w-3xl">Шкала — як водомірна рейка, з якої все почалося. Чорна позначка — робота, фіолетова — освіта.</p>
+<ol class="gauge list-none m-0 mt-6 p-0 pl-12"><li class="gauge-work relative m-0 pb-8"><p class="m-0 font-sans text-sm font-bold tabular-nums text-silt">2026 — дотепер</p><p class="m-0 mt-1 font-sans text-lg font-extrabold leading-snug tracking-tight text-ink">Викладач Python</p><p class="m-0 font-sans text-sm font-semibold text-ink-soft">Beetroot Academy</p><p class="m-0 mt-2 font-sans text-sm leading-relaxed text-ink max-w-2xl">Практичне навчання програмування, менторство, налагодження коду та code review.</p></li><li class="gauge-edu relative m-0 pb-8"><p class="m-0 font-sans text-sm font-bold tabular-nums text-silt">2023 — дотепер</p><p class="m-0 mt-1 font-sans text-lg font-extrabold leading-snug tracking-tight text-ink">Аспірантура: гідрологія та водні ресурси</p><p class="m-0 font-sans text-sm font-semibold text-ink-soft">Український гідрометеорологічний інститут</p></li><li class="gauge-work relative m-0 pb-8"><p class="m-0 font-sans text-sm font-bold tabular-nums text-silt">2022 — дотепер</p><p class="m-0 mt-1 font-sans text-lg font-extrabold leading-snug tracking-tight text-ink">Молодший науковий співробітник, аспірант (з 2023)</p><p class="m-0 font-sans text-sm font-semibold text-ink-soft">Український гідрометеорологічний інститут</p><p class="m-0 mt-2 font-sans text-sm leading-relaxed text-ink max-w-2xl">Наукове програмування, моделювання паводків, обробка супутникових даних і оцінка точності цифрових моделей рельєфу.</p></li><li class="gauge-work relative m-0 pb-8"><p class="m-0 font-sans text-sm font-bold tabular-nums text-silt">2006 — 2022</p><p class="m-0 mt-1 font-sans text-lg font-extrabold leading-snug tracking-tight text-ink">Гідролог</p><p class="m-0 font-sans text-sm font-semibold text-ink-soft">Чернівецький обласний центр з гідрометеорології</p><p class="m-0 mt-2 font-sans text-sm leading-relaxed text-ink max-w-2xl">Вимірювання витрат води, зйомки ADCP і GNSS, оперативні спостереження та польова підтримка проєктів протипаводкового захисту.</p></li><li class="gauge-edu relative m-0 pb-8"><p class="m-0 font-sans text-sm font-bold tabular-nums text-silt">1999 — 2004</p><p class="m-0 mt-1 font-sans text-lg font-extrabold leading-snug tracking-tight text-ink">Магістр: екологія та охорона навколишнього середовища</p><p class="m-0 font-sans text-sm font-semibold text-ink-soft">Чернівецький національний університет</p></li></ol>
+<p class="m-0 font-sans text-sm text-ink-soft">Також: курс Data Science у Sigma Software University (сертифікат).</p>
+</section>
 
-> Істина без довіри — міф. Довіра без інструмента — мертвий вантаж. Інструмент без істини — небезпека.
->
-> Природа дає істину. Прозорість створює довіру. Штучний інтелект залишається інструментом.
+<section class="band band-foam py-16" aria-labelledby="pubs">
+<h2 id="pubs" class="font-sans text-2xl sm:text-3xl font-extrabold tracking-tight text-ink m-0 mb-3">Вибрані публікації</h2>
+<div class="mt-5 border-b border-grid"><article class="grid grid-cols-1 sm:grid-cols-[5rem_minmax(0,1fr)] gap-x-6 gap-y-1 border-t border-grid py-5"><p class="m-0 font-sans text-2xl font-extrabold tabular-nums tracking-tight text-silt">2026</p><div><p class="m-0 font-sans text-base font-bold leading-snug text-ink">Validation of global elevation models using ICESat-2 LiDAR data for floodplain modeling in the Ukrainian Carpathians</p><p class="m-0 mt-1 font-sans text-sm text-ink-soft">Nikoriak V. V., Osypov V. V., Osadcha N. M.</p><p class="m-0 mt-1 font-sans text-sm italic text-ink-soft">Geofizicheskiy Zhurnal, 48(2)</p><p class="m-0 mt-2 font-sans text-sm">DOI <a href="https://doi.org/10.24028/gj.v48i2.346831">10.24028/gj.v48i2.346831</a></p></div></article><article class="grid grid-cols-1 sm:grid-cols-[5rem_minmax(0,1fr)] gap-x-6 gap-y-1 border-t border-grid py-5"><p class="m-0 font-sans text-2xl font-extrabold tabular-nums tracking-tight text-silt">2025</p><div><p class="m-0 font-sans text-base font-bold leading-snug text-ink">A High-Resolution Hydrological Dataset for Ukrainian River Basins With an Interactive Web Interface</p><p class="m-0 mt-1 font-sans text-sm italic text-ink-soft">Geoscience Data Journal</p><p class="m-0 mt-2 font-sans text-sm">DOI <a href="https://doi.org/10.1002/gdj3.70027">10.1002/gdj3.70027</a></p></div></article></div>
+<p class="m-0 mt-4 font-sans text-sm text-ink-soft">Ідентифікатори та інші публікації: <a href="https://orcid.org/0009-0007-9934-4151">ORCID</a>, <a href="https://scholar.google.com/citations?user=oPSQ_5wAAAAJ">Google Scholar</a>.</p>
+</section>
 
-## Наукові інтереси
+<section class="my-16 card rounded-3xl border border-grid p-6 sm:p-10 grid grid-cols-1 md:grid-cols-[minmax(0,1fr)_minmax(0,22rem)] gap-8 items-center" aria-labelledby="grant">
+  <div>
+    <h2 id="grant" class="font-sans text-2xl sm:text-3xl font-extrabold tracking-tight text-ink m-0 mb-3">Грант DBU на екологічні інновації</h2>
+    <p class="font-sans text-base font-semibold leading-relaxed text-ink m-0 mb-3">GeoHydroAI — паводковий ризик на основі даних і відновлення ландшафтів для захисту природної та культурної спадщини у повоєнній Україні.</p>
+    <p class="font-sans text-sm leading-relaxed text-ink-soft m-0">За підтримки Німецького федерального екологічного фонду (DBU); партнер проєкту — Баварське земельне агентство з охорони довкілля (LfU). Проєкт поєднує спостереження Землі, аналіз рельєфу, машинне навчання та гідравлічне моделювання.</p>
+  </div>
+  <figure class="m-0 max-w-none"><picture><source type="image/webp" srcset="/assets/img/viktor-flood-2020-480.webp 480w, /assets/img/viktor-flood-2020-960.webp 960w, /assets/img/viktor-flood-2020-1440.webp 1440w" sizes="(min-width: 768px) 380px, 92vw"><img src="/assets/img/viktor-flood-2020-960.jpg" width="1440" height="1411" alt="Віктор Нікоряк у рятувальному жилеті на мосту над каламутною річкою під час паводку" loading="lazy" decoding="async" class="block h-auto w-full rounded-xl"></picture><figcaption class="m-0 mt-2 max-w-none text-left not-italic font-sans text-xs text-ink-soft">Червневий паводок 2020 року</figcaption></figure>
+</section>
 
-| Напрям | Теми й інструменти |
-|---|---|
-| Гідрологія, геопросторові науки та спостереження Землі | паводкова небезпека й ризик, HEC-HMS / HEC-RAS, SWAT, Sentinel-1/2, ICESat-2, валідація ЦМР, геопросторова невизначеність |
-| ШІ та наукові обчислення | геопросторове ML, RAG і графи знань, LLM-інфраструктура, Python, PostGIS / DuckDB, Docker, відтворювані конвеєри |
-| Веб і застосунки | Django, FastAPI, Plotly Dash, Deck.gl, Streamlit, Celery, Redis, Nginx |
-
-## Вибрані публікації
-
-- Nikoriak V. V., Osypov V. V., Osadcha N. M. **Validation of global elevation models using ICESat-2 LiDAR data for
-  floodplain modeling in the Ukrainian Carpathians.** *Geofizicheskiy Zhurnal*, 48(2), 2026.
-  DOI: [10.24028/gj.v48i2.346831](https://doi.org/10.24028/gj.v48i2.346831)
-- **A High-Resolution Hydrological Dataset for Ukrainian River Basins With an Interactive Web Interface.**
-  *Geoscience Data Journal*, 2025. DOI: [10.1002/gdj3.70027](https://doi.org/10.1002/gdj3.70027)
-
-Ідентифікатори та інші публікації — в [ORCID](https://orcid.org/0009-0007-9934-4151) і
-[Google Scholar](https://scholar.google.com/citations?user=oPSQ_5wAAAAJ).
-
-## Досвід та освіта
-
-### Робота
-
-| Роки | Де | Що |
-|---|---|---|
-| 2026 — дотепер | Beetroot Academy | Викладач Python: практичне навчання програмування, менторство, налагодження коду та code review. |
-| 2022 — дотепер | Український гідрометеорологічний інститут | Молодший науковий співробітник, аспірант (з 2023): наукове програмування, моделювання паводків, обробка супутникових даних і оцінка точності цифрових моделей рельєфу. |
-| 2006 — 2022 | Чернівецький обласний центр з гідрометеорології | Гідролог: вимірювання витрат води, зйомки ADCP і GNSS, оперативні спостереження та польова підтримка проєктів протипаводкового захисту. |
-
-### Освіта
-
-| Роки | Де | Що |
-|---|---|---|
-| 2023 — дотепер | Український гідрометеорологічний інститут | Аспірантура: гідрологія та водні ресурси. |
-| 1999 — 2004 | Чернівецький національний університет | Магістр: екологія та охорона навколишнього середовища. |
-
-Також: курс Data Science у Sigma Software University (сертифікат).
-
-## Співпраця та підтримка
-
-<div class="grid grid-cols-1 md:grid-cols-[minmax(0,1fr)_minmax(0,22rem)] gap-8 items-start" markdown>
-<div markdown>
-
-**Грант DBU на екологічні інновації.** GeoHydroAI — паводковий ризик на основі даних і відновлення ландшафтів для
-захисту природної та культурної спадщини у повоєнній Україні.
-
-За підтримки Німецького федерального екологічного фонду (DBU); партнер проєкту — Баварське земельне агентство з
-охорони довкілля (LfU). Проєкт поєднує спостереження Землі, аналіз рельєфу, машинне навчання та гідравлічне
-моделювання.
-
-</div>
-<figure class="m-0 max-w-none">
-<picture><source type="image/webp" srcset="/assets/img/viktor-flood-2020-480.webp 480w, /assets/img/viktor-flood-2020-960.webp 960w, /assets/img/viktor-flood-2020-1440.webp 1440w" sizes="(min-width: 768px) 420px, 92vw"><img src="/assets/img/viktor-flood-2020-960.jpg" width="1440" height="1411" alt="Віктор Нікоряк у рятувальному жилеті на мосту над каламутною річкою під час паводку" loading="lazy" decoding="async" class="block h-auto w-full rounded-xl"></picture>
-<figcaption class="m-0 mt-2 max-w-none text-left not-italic font-sans text-xs text-ink-soft">Червневий паводок 2020 року</figcaption>
-</figure>
-</div>
-
-## Зв’язатися
-
-[Пошта](mailto:nikoriakviktor@gmail.com), [LinkedIn](https://www.linkedin.com/in/viktor-nikoriak-328404203/),
-[GitHub](https://github.com/NikoriakViktor); усі контакти — на сторінці [Контакти](contact.md). Повна сторінка
-«Про мене» з фотогалереєю — на [geohydroai.org](https://www.geohydroai.org/about/viktor-nikoriak).
+<section class="band band-deep contours py-16 -mb-12" aria-labelledby="touch">
+  <h2 id="touch" class="font-sans text-2xl sm:text-3xl font-extrabold tracking-tight text-ink m-0 mb-3">Зв’язатися</h2>
+  <p class="font-sans text-sm leading-relaxed text-ink-soft m-0 mb-4 max-w-3xl">Охоче обговорю гідрологію, GeoAI, відтворювані дослідження, наукове програмне забезпечення, освіту та спільні проєкти.</p>
+  <p class="m-0 flex flex-wrap gap-3 font-sans text-sm font-bold"><a class="cta cta-solid rounded-full px-5 py-2 no-underline" href="mailto:nikoriakviktor@gmail.com">Написати мені</a><a class="cta cta-line rounded-full px-5 py-2 no-underline" href="https://www.linkedin.com/in/viktor-nikoriak-328404203/">LinkedIn</a><a class="cta cta-line rounded-full px-5 py-2 no-underline" href="https://github.com/NikoriakViktor">GitHub</a><a class="cta cta-line rounded-full px-5 py-2 no-underline" href="/contact/">Усі контакти</a></p>
+  <p class="m-0 mt-5 font-sans text-sm text-ink-soft">Повна сторінка «Про мене» з фотогалереєю — <a href="https://www.geohydroai.org/about/viktor-nikoriak">на geohydroai.org</a>.</p>
+</section>

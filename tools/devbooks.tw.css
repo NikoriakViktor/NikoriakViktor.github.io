@@ -101,3 +101,87 @@
 .key-dot { width: 7px; height: 7px; background: var(--color-resp); border-radius: 50%; }
 .key-water { width: 1.1em; height: 3px; background: var(--color-req); border-radius: 2px; }
 [data-md-color-scheme="slate"] .key-dem { background: #e3e7f0; }
+
+/* ---- About / Projects ---------------------------------------------------------------------------- */
+/* a tool or topic: wraps on a phone instead of stretching a table */
+.chip { display: inline-block; padding: .2rem .65rem; border-radius: 999px; border: 1px solid var(--color-grid);
+  background: #fff; color: var(--color-ink); font-family: var(--font-sans); font-size: .75rem; line-height: 1.35rem; }
+.chip-link { font-weight: 700; color: var(--color-ink) !important; transition: border-color .15s, background-color .15s; }
+.chip-link:hover { border-color: var(--color-ink); }
+.chip-link:focus-visible, .book-row:focus-visible { outline: 3px solid var(--color-req); outline-offset: 2px; }
+[data-md-color-scheme="slate"] .chip { background: #1b2030; border-color: #2c3347; color: #e3e7f0 !important; }
+
+/* 3T and the knowledge pipeline are sequences: an arrow leads to the next step */
+.t3-step:not(:last-child)::after, .pipe-step:not(:last-child)::after {
+  content: "→"; position: absolute; font-family: var(--font-sans); font-weight: 800; color: var(--color-ink-soft); }
+.t3-step:not(:last-child)::after { right: -1.75rem; top: 50%; transform: translateY(-50%); font-size: 1.25rem; }
+.pipe-step:not(:last-child)::after { right: -.6rem; top: 50%; transform: translate(50%, -50%); font-size: .9rem; }
+@media (max-width: 767px) { .t3-step:not(:last-child)::after { content: "↓"; right: auto; left: 50%; top: auto; bottom: -1.3rem; transform: translateX(-50%); } }
+@media (max-width: 639px) { .pipe-step:not(:last-child)::after { content: "↓"; right: auto; left: 50%; top: auto; bottom: -.85rem; transform: translateX(-50%); } }
+
+/* the journey as a river staff gauge: a striped rail, a mark for each entry (work black, education violet) */
+.gauge { position: relative; }
+.gauge::before { content: ""; position: absolute; left: .5rem; top: .25rem; bottom: 1.5rem; width: 10px; border-radius: 2px;
+  border: 1.5px solid var(--color-req);
+  background: repeating-linear-gradient(to bottom, var(--color-req) 0 10px, #fff 10px 20px); }
+.gauge > li::before { content: ""; position: absolute; left: -2.5rem; top: .55rem; width: 1.9rem; height: 3px; border-radius: 2px;
+  background: var(--color-ink); }
+.gauge > li.gauge-edu::before { background: var(--color-resp); }
+[data-md-color-scheme="slate"] .gauge::before { background: repeating-linear-gradient(to bottom, var(--color-req) 0 10px, #161a24 10px 20px); }
+[data-md-color-scheme="slate"] .gauge > li::before { background: #e3e7f0; }
+[data-md-color-scheme="slate"] .gauge > li.gauge-edu::before { background: var(--color-resp); }
+
+.book-row { transition: border-color .15s; }
+.book-row:hover { border-color: var(--color-ink) !important; }
+@media (prefers-reduced-motion: reduce) { .chip-link, .book-row { transition: none; } }
+
+/* ---- Deep water: full-bleed bands ---------------------------------------------------------------- */
+/* a band spans the window; its padding brings the content back to the column (padding % = column width) */
+html, body { overflow-x: clip; }
+.band { margin-left: calc(50% - 50vw); margin-right: calc(50% - 50vw);
+  padding-left: calc(50vw - 50%); padding-right: calc(50vw - 50%); }
+.band-top { margin-top: -2.6rem; }
+.band-deep { background: #0b1f3a; color: #f3f7ff; }
+.band-foam { background: #eaf1fb; }
+[data-md-color-scheme="slate"] .band-foam { background: #141b2b; }
+[data-md-color-scheme="slate"] .band-deep { background: #081629; }
+/* the contours of a DEM behind the hero, the field the author works in */
+.contours { background-image: url("img/contours.svg"), radial-gradient(ellipse at 80% 20%, #17407a 0%, rgba(11,31,58,0) 60%);
+  background-size: cover, cover; background-position: center, center; }
+
+/* the header and tabs belong to the same water as the hero */
+.md-header, .md-tabs { background: #0b1f3a !important; color: #f3f7ff !important; box-shadow: none !important; }
+.md-tabs__link, .md-header__topic, .md-header__button, .md-source { color: #f3f7ff !important; }
+.md-tabs__link { opacity: .72; }
+.md-tabs__link--active, .md-tabs__link:hover { opacity: 1; }
+.md-search__form { background: rgba(255,255,255,.1) !important; }
+.md-search__input, .md-search__input::placeholder, .md-search__icon { color: #f3f7ff !important; }
+
+@layer utilities {
+  .band-deep .text-ink { color: #f3f7ff !important; }
+  .band-deep .text-ink-soft { color: #a9bddb !important; }
+  .band-deep .border-grid { border-color: rgba(150,185,240,.22) !important; }
+  .band-deep a:not(.cta):not(.chip-link) { color: #9cc2ff !important; }
+  .text-silt { color: #e0a346 !important; }
+}
+.band-deep .cta-solid { background: #f3f7ff; color: #0b1f3a !important; }
+.band-deep .cta-solid:hover { background: #9cc2ff; }
+.band-deep .cta-line { box-shadow: inset 0 0 0 2px rgba(243,247,255,.75); color: #f3f7ff !important; }
+.band-deep .cta-line:hover { background: #f3f7ff; color: #0b1f3a !important; }
+.band-deep .chip { background: rgba(255,255,255,.06); border-color: rgba(150,185,240,.3); color: #e6eefc !important; }
+.band-deep .chip-link:hover { border-color: #f3f7ff; background: rgba(255,255,255,.12); }
+.band-deep .dot-board { background: radial-gradient(circle at 1px 1px, rgba(150,185,240,.22) 1px, transparent 0) 0 0 / 22px 22px, rgba(255,255,255,.04); }
+.band-deep .prof-ground { fill: rgba(150,185,240,.16); }
+.band-deep .prof-water { fill: rgba(47,109,240,.55); }
+.band-deep .prof-dem { stroke: #f3f7ff; }
+.band-deep .prof-dot { fill: #c4a7ff; }
+.band-deep .key-dem { background: #f3f7ff; }
+.band-deep .key-dot { background: #c4a7ff; }
+.band-deep .t3-step, .band-deep .pipe-step { background: rgba(255,255,255,.05); }
+.card { background: #fff; }
+[data-md-color-scheme="slate"] .card { background: #1b2030; }
+.portrait-ring { box-shadow: 0 0 0 6px rgba(47,109,240,.35), 0 24px 48px rgba(0,0,0,.35); }
+.feature-shadow { box-shadow: 0 30px 60px -30px rgba(11,31,58,.35); }
+.md-search__button { color: #f3f7ff !important; background: rgba(255,255,255,.1) !important; }
+.md-search__button kbd, .md-search__button * { color: #f3f7ff !important; }
+.md-search__button kbd { background: rgba(255,255,255,.14) !important; box-shadow: none !important; }

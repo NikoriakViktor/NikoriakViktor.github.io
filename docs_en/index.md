@@ -5,7 +5,8 @@ hide:
   - toc
 ---
 
-<section class="mt-2 mb-20 grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.05fr)] gap-10 lg:gap-14 items-center" aria-labelledby="name">
+<div class="band band-deep band-top contours pt-14 pb-16 mb-16">
+<section class="m-0 grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.05fr)] gap-10 lg:gap-14 items-center" aria-labelledby="name">
   <div>
     <h1 id="name" class="font-sans text-[2.15rem] sm:text-6xl font-extrabold tracking-tight text-ink leading-[0.95] m-0 mb-4">Viktor Nikoriak</h1>
     <p class="font-sans text-lg sm:text-2xl font-semibold leading-snug text-ink m-0 mb-1">Python developer and GIS specialist</p>
@@ -71,6 +72,7 @@ hide:
     </figcaption>
   </figure>
 </section>
+</div>
 
 <section class="mb-20" aria-labelledby="projects">
   <div class="mb-5 flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1">
@@ -89,9 +91,9 @@ hide:
       <p class="ledger m-0 flex flex-wrap content-start gap-x-4 gap-y-1 font-sans text-sm font-semibold md:flex-col"><a href="https://github.com/NikoriakViktor/SWOT-DNIPRO">SWOT-DNIPRO</a><a href="https://github.com/NikoriakViktor/floodstate-eo">FloodState-EO</a></p>
     </article>
     <article class="grid grid-cols-1 md:grid-cols-[minmax(0,14rem)_minmax(0,1fr)_minmax(0,11rem)] gap-x-8 gap-y-2 border-t border-grid py-5">
-      <div><h3 class="m-0 font-sans text-lg font-extrabold leading-tight text-ink">Model Runtime</h3><p class="m-0 mt-1 font-sans text-xs text-ink-soft">AI infrastructure</p></div>
-      <div><p class="m-0 font-sans text-sm leading-relaxed text-ink">Open-source infrastructure for orchestrating local and GPU-hosted language models, evaluating experiments and managing inference workflows.</p><p class="m-0 mt-2 font-sans text-xs text-ink-soft">Python, LLMs, GPU</p></div>
-      <p class="ledger m-0 flex flex-wrap content-start gap-x-4 gap-y-1 font-sans text-sm font-semibold md:flex-col"><a href="https://github.com/NikoriakViktor/model-runtime">GitHub</a></p>
+      <div><h3 class="m-0 font-sans text-lg font-extrabold leading-tight text-ink">Scientific knowledge and LLMs</h3><p class="m-0 mt-1 font-sans text-xs text-ink-soft">AI for science</p></div>
+      <div><p class="m-0 font-sans text-sm leading-relaxed text-ink">Papers → GROBID and Nougat → a Neo4j knowledge graph → vector search in pgvector and RAG; local and GPU-hosted models on vLLM, experiments in MLflow.</p><p class="m-0 mt-2 font-sans text-xs text-ink-soft">GROBID, Nougat, Neo4j, pgvector, RAG, vLLM, MLflow, Docker</p></div>
+      <p class="ledger m-0 flex flex-wrap content-start gap-x-4 gap-y-1 font-sans text-sm font-semibold md:flex-col"><a href="projects/#scientific-ai">Project</a><a href="https://github.com/NikoriakViktor/model-runtime">GitHub</a></p>
     </article>
     <article class="grid grid-cols-1 md:grid-cols-[minmax(0,14rem)_minmax(0,1fr)_minmax(0,11rem)] gap-x-8 gap-y-2 border-t border-grid py-5">
       <div><h3 class="m-0 font-sans text-lg font-extrabold leading-tight text-ink">KlinMind</h3><p class="m-0 mt-1 font-sans text-xs text-ink-soft">A platform for psychologists and psychiatrists</p></div>
@@ -156,7 +158,7 @@ hide:
 </section>
 
 <section class="mb-12 grid grid-cols-1 lg:grid-cols-[minmax(0,1.25fr)_minmax(0,1fr)] gap-6 lg:gap-8">
-  <div class="grid grid-cols-1 sm:grid-cols-[9rem_minmax(0,1fr)] gap-6 rounded-2xl border border-grid p-6 sm:p-8" aria-labelledby="about">
+  <div class="grid grid-cols-1 sm:grid-cols-[9rem_minmax(0,1fr)] gap-6 rounded-3xl border border-grid p-6 sm:p-8 card" aria-labelledby="about">
     <picture><source type="image/webp" srcset="/assets/img/viktor-portrait-480.webp 480w, /assets/img/viktor-portrait-960.webp 960w, /assets/img/viktor-portrait-1440.webp 1440w" sizes="(min-width: 640px) 144px, 128px"><img src="/assets/img/viktor-portrait-960.jpg" width="1401" height="2000" alt="Viktor Nikoriak" loading="lazy" decoding="async" class="block h-auto w-32 sm:w-36 rounded-xl"></picture>
     <div>
       <h2 id="about" class="font-sans text-2xl font-extrabold tracking-tight text-ink m-0 mb-3">About</h2>
@@ -165,7 +167,7 @@ hide:
       <a class="font-sans text-sm font-bold" href="about/">More about me</a>
     </div>
   </div>
-  <div class="dot-board rounded-2xl border border-grid p-6 sm:p-8" aria-labelledby="contact">
+  <div class="band-deep contours rounded-3xl p-6 sm:p-8" aria-labelledby="contact">
     <h2 id="contact" class="font-sans text-2xl font-extrabold tracking-tight text-ink m-0 mb-3">Get in touch</h2>
     <p class="font-sans text-sm leading-relaxed text-ink-soft m-0 mb-5">I welcome conversations about hydrology, GeoAI, reproducible research, scientific software, education and collaborative projects.</p>
     <p class="m-0 flex flex-wrap gap-3 font-sans text-sm font-bold"><a class="cta cta-solid rounded-full px-5 py-2 no-underline" href="mailto:nikoriakviktor@gmail.com">Email me</a><a class="cta cta-line rounded-full px-5 py-2 no-underline" href="https://www.linkedin.com/in/viktor-nikoriak-328404203/">LinkedIn</a><a class="cta cta-line rounded-full px-5 py-2 no-underline" href="https://github.com/NikoriakViktor">GitHub</a></p>
