@@ -2,107 +2,58 @@
 title: About
 hide:
   - navigation
+  - toc
 ---
 
-# About
+<header class="mt-2 mb-12 grid grid-cols-1 md:grid-cols-[minmax(0,1fr)_16rem] gap-8 md:gap-12 items-start">
+  <div>
+    <h1 class="font-sans text-[2rem] sm:text-5xl font-extrabold tracking-tight leading-[1.02] text-ink m-0 mb-5">From observing rivers to building scientific systems</h1>
+    <p class="font-sans text-lg font-semibold leading-snug text-ink m-0 mb-5">Viktor Nikoriak: Python developer and GIS specialist, research engineer, hydrologist, founder of GeoHydroAI. Based in Chernivtsi, Ukraine.</p>
+    <p class="font-sans text-base leading-relaxed text-ink m-0 mb-4 max-w-3xl">I am a Ukrainian hydrologist, research engineer and PhD researcher at the Ukrainian Hydrometeorological Institute. My professional path began with direct measurements of rivers: discharge, water levels, cross-sections and operational hydrometeorological observations.</p>
+    <p class="font-sans text-base leading-relaxed text-ink m-0 mb-4 max-w-3xl">Today, I combine that field perspective with satellite Earth observation, hydrological and hydraulic models, spatial data engineering and machine learning to study flood processes and uncertainty in environmental data.</p>
+    <p class="font-sans text-base leading-relaxed text-ink m-0 mb-4 max-w-3xl">I founded <a href="/en/projects/#geohydroai">GeoHydroAI</a> to make geospatial research workflows more accessible, transparent and reproducible. I develop infrastructure for AI model execution and scientific literature retrieval. I also teach Python, with an emphasis on understanding concepts, debugging and connecting code to real problems, and write <a href="/en/books/">open books</a>.</p>
+  </div>
+  <picture><source type="image/webp" srcset="/assets/img/viktor-portrait-480.webp 480w, /assets/img/viktor-portrait-960.webp 960w, /assets/img/viktor-portrait-1440.webp 1440w" sizes="(min-width: 768px) 256px, 60vw"><img src="/assets/img/viktor-portrait-960.jpg" width="1401" height="2000" alt="Viktor Nikoriak" decoding="async" class="block h-auto w-48 md:w-full rounded-2xl"></picture>
+</header>
+<dl class="m-0 mb-16 grid grid-cols-2 lg:grid-cols-4 gap-x-6 gap-y-5 border-y border-grid py-6"><div><dt class="font-sans text-lg sm:text-xl font-extrabold tracking-tight text-ink">20+ years</dt><dd class="m-0 mt-0.5 font-sans text-sm text-ink-soft">in hydrology</dd></div><div><dt class="font-sans text-lg sm:text-xl font-extrabold tracking-tight text-ink">UHMI</dt><dd class="m-0 mt-0.5 font-sans text-sm text-ink-soft">PhD researcher, junior researcher</dd></div><div><dt class="font-sans text-lg sm:text-xl font-extrabold tracking-tight text-ink">GeoHydroAI</dt><dd class="m-0 mt-0.5 font-sans text-sm text-ink-soft">founder</dd></div><div><dt class="font-sans text-lg sm:text-xl font-extrabold tracking-tight text-ink">Beetroot Academy</dt><dd class="m-0 mt-0.5 font-sans text-sm text-ink-soft">Python instructor</dd></div></dl>
 
-<div class="grid grid-cols-1 md:grid-cols-[15rem_minmax(0,1fr)] gap-8 items-start mb-10" markdown>
-<picture><source type="image/webp" srcset="/assets/img/viktor-portrait-480.webp 480w, /assets/img/viktor-portrait-960.webp 960w, /assets/img/viktor-portrait-1440.webp 1440w" sizes="(min-width: 768px) 240px, 60vw"><img src="/assets/img/viktor-portrait-960.jpg" width="1401" height="2000" alt="Viktor Nikoriak" decoding="async" class="block h-auto w-full max-w-[15rem] rounded-xl"></picture>
-<div markdown>
+<section class="mb-16" aria-labelledby="t3">
+<h2 id="t3" class="font-sans text-2xl sm:text-3xl font-extrabold tracking-tight text-ink m-0 mb-3">The 3T principle</h2>
+<p class="font-sans text-sm leading-relaxed text-ink-soft m-0 mb-4 max-w-3xl">How I believe trustworthy scientific technology should be built: start with physical reality, earn confidence through verification, and only then translate knowledge into tools.</p>
+<ol class="list-none m-0 p-0 mt-6 grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-10"><li class="t3-step relative m-0 rounded-2xl border border-grid p-5"><p class="m-0 font-sans text-2xl font-extrabold tracking-tight text-ink">Truth</p><p class="m-0 mt-2 font-sans text-sm leading-relaxed text-ink">Ground models in observations, physical processes and clearly stated assumptions.</p></li><li class="t3-step relative m-0 rounded-2xl border border-grid p-5"><p class="m-0 font-sans text-2xl font-extrabold tracking-tight text-ink">Trust</p><p class="m-0 mt-2 font-sans text-sm leading-relaxed text-ink">Earn confidence through validation, uncertainty assessment, transparency and reproducibility.</p></li><li class="t3-step relative m-0 rounded-2xl border border-grid p-5"><p class="m-0 font-sans text-2xl font-extrabold tracking-tight text-ink">Tool</p><p class="m-0 mt-2 font-sans text-sm leading-relaxed text-ink">Turn tested evidence into useful methods and systems that support human decisions.</p></li></ol>
+<blockquote class="m-0 mt-6 border-l-4 border-grid pl-4 font-sans text-sm leading-relaxed text-ink-soft max-w-3xl"><p class="m-0">Truth without Trust is a myth. Trust without Tool is dead weight. Tool without Truth is danger.</p><p class="m-0 mt-1">Nature provides the truth. Transparency creates trust. AI remains the tool.</p></blockquote>
+</section>
 
-**Viktor Nikoriak**: Python developer and GIS specialist, research engineer, hydrologist, founder of GeoHydroAI.
-Based in Chernivtsi, Ukraine.
+<section class="mb-16" aria-labelledby="stack">
+<h2 id="stack" class="font-sans text-2xl sm:text-3xl font-extrabold tracking-tight text-ink m-0 mb-3">Stack and areas</h2>
+<div class="mt-5 border-b border-grid"><div class="grid grid-cols-1 sm:grid-cols-[12rem_minmax(0,1fr)] gap-x-6 gap-y-2 border-t border-grid py-4"><p class="m-0 font-sans text-sm font-bold text-ink">Languages</p><ul class="list-none m-0 p-0 flex flex-wrap gap-1.5"><li class="chip m-0">Python</li><li class="chip m-0">TypeScript</li><li class="chip m-0">JavaScript</li><li class="chip m-0">R</li><li class="chip m-0">SQL</li></ul></div><div class="grid grid-cols-1 sm:grid-cols-[12rem_minmax(0,1fr)] gap-x-6 gap-y-2 border-t border-grid py-4"><p class="m-0 font-sans text-sm font-bold text-ink">Hydrology and modelling</p><ul class="list-none m-0 p-0 flex flex-wrap gap-1.5"><li class="chip m-0">flood hazard and risk</li><li class="chip m-0">HEC-HMS</li><li class="chip m-0">HEC-RAS (2D)</li><li class="chip m-0">SWAT</li><li class="chip m-0">DEM validation</li><li class="chip m-0">geospatial uncertainty</li></ul></div><div class="grid grid-cols-1 sm:grid-cols-[12rem_minmax(0,1fr)] gap-x-6 gap-y-2 border-t border-grid py-4"><p class="m-0 font-sans text-sm font-bold text-ink">Earth observation</p><ul class="list-none m-0 p-0 flex flex-wrap gap-1.5"><li class="chip m-0">Sentinel-1/2</li><li class="chip m-0">SWOT</li><li class="chip m-0">ICESat-2</li><li class="chip m-0">SNAP</li><li class="chip m-0">GDAL</li><li class="chip m-0">U-Net</li><li class="chip m-0">CatBoost</li></ul></div><div class="grid grid-cols-1 sm:grid-cols-[12rem_minmax(0,1fr)] gap-x-6 gap-y-2 border-t border-grid py-4"><p class="m-0 font-sans text-sm font-bold text-ink">LLMs and knowledge</p><ul class="list-none m-0 p-0 flex flex-wrap gap-1.5"><li class="chip m-0">GROBID</li><li class="chip m-0">Nougat</li><li class="chip m-0">knowledge graphs (Neo4j)</li><li class="chip m-0">pgvector</li><li class="chip m-0">RAG</li><li class="chip m-0">vLLM</li><li class="chip m-0">Ollama</li></ul></div><div class="grid grid-cols-1 sm:grid-cols-[12rem_minmax(0,1fr)] gap-x-6 gap-y-2 border-t border-grid py-4"><p class="m-0 font-sans text-sm font-bold text-ink">MLOps and DevOps</p><ul class="list-none m-0 p-0 flex flex-wrap gap-1.5"><li class="chip m-0">MLflow</li><li class="chip m-0">Docker</li><li class="chip m-0">Docker Compose</li><li class="chip m-0">AWS</li><li class="chip m-0">Hetzner</li><li class="chip m-0">Nginx</li><li class="chip m-0">GitHub Actions</li></ul></div><div class="grid grid-cols-1 sm:grid-cols-[12rem_minmax(0,1fr)] gap-x-6 gap-y-2 border-t border-grid py-4"><p class="m-0 font-sans text-sm font-bold text-ink">Data</p><ul class="list-none m-0 p-0 flex flex-wrap gap-1.5"><li class="chip m-0">PostgreSQL</li><li class="chip m-0">PostGIS</li><li class="chip m-0">pgvector</li><li class="chip m-0">DuckDB</li><li class="chip m-0">Redis</li><li class="chip m-0">pandas</li><li class="chip m-0">Dask</li></ul></div><div class="grid grid-cols-1 sm:grid-cols-[12rem_minmax(0,1fr)] gap-x-6 gap-y-2 border-t border-grid py-4"><p class="m-0 font-sans text-sm font-bold text-ink">Web</p><ul class="list-none m-0 p-0 flex flex-wrap gap-1.5"><li class="chip m-0">Django</li><li class="chip m-0">FastAPI</li><li class="chip m-0">Celery</li><li class="chip m-0">React</li><li class="chip m-0">TypeScript</li><li class="chip m-0">Deck.gl</li><li class="chip m-0">MapLibre</li><li class="chip m-0">Plotly Dash</li><li class="chip m-0">Streamlit</li></ul></div></div>
+</section>
 
-I am a Ukrainian hydrologist, research engineer and PhD researcher at the Ukrainian Hydrometeorological Institute.
-My professional path began with direct measurements of rivers: discharge, water levels, cross-sections and
-operational hydrometeorological observations.
+<section class="mb-16" aria-labelledby="journey">
+<h2 id="journey" class="font-sans text-2xl sm:text-3xl font-extrabold tracking-tight text-ink m-0 mb-3">Experience and education</h2>
+<p class="font-sans text-sm leading-relaxed text-ink-soft m-0 mb-4 max-w-3xl">The scale is drawn like the river staff gauge where it all started. A black mark is work, a violet one is education.</p>
+<ol class="gauge list-none m-0 mt-6 p-0 pl-12"><li class="gauge-work relative m-0 pb-8"><p class="m-0 font-sans text-sm font-bold tabular-nums text-ink-soft">2026 — present</p><p class="m-0 mt-1 font-sans text-lg font-extrabold leading-snug tracking-tight text-ink">Python Instructor</p><p class="m-0 font-sans text-sm font-semibold text-ink-soft">Beetroot Academy</p><p class="m-0 mt-2 font-sans text-sm leading-relaxed text-ink max-w-2xl">Practical programming education, student mentoring, debugging and code review.</p></li><li class="gauge-edu relative m-0 pb-8"><p class="m-0 font-sans text-sm font-bold tabular-nums text-ink-soft">2023 — present</p><p class="m-0 mt-1 font-sans text-lg font-extrabold leading-snug tracking-tight text-ink">PhD studies: Hydrology and Water Resources</p><p class="m-0 font-sans text-sm font-semibold text-ink-soft">Ukrainian Hydrometeorological Institute</p></li><li class="gauge-work relative m-0 pb-8"><p class="m-0 font-sans text-sm font-bold tabular-nums text-ink-soft">2022 — present</p><p class="m-0 mt-1 font-sans text-lg font-extrabold leading-snug tracking-tight text-ink">Junior Researcher, PhD researcher (since 2023)</p><p class="m-0 font-sans text-sm font-semibold text-ink-soft">Ukrainian Hydrometeorological Institute</p><p class="m-0 mt-2 font-sans text-sm leading-relaxed text-ink max-w-2xl">Scientific programming, flood modelling, satellite data workflows and assessment of digital elevation model accuracy.</p></li><li class="gauge-work relative m-0 pb-8"><p class="m-0 font-sans text-sm font-bold tabular-nums text-ink-soft">2006 — 2022</p><p class="m-0 mt-1 font-sans text-lg font-extrabold leading-snug tracking-tight text-ink">Hydrologist</p><p class="m-0 font-sans text-sm font-semibold text-ink-soft">Chernivtsi Regional Hydrometeorological Center</p><p class="m-0 mt-2 font-sans text-sm leading-relaxed text-ink max-w-2xl">River discharge measurements, ADCP and GNSS surveys, operational observations and field support for flood-protection projects.</p></li><li class="gauge-edu relative m-0 pb-8"><p class="m-0 font-sans text-sm font-bold tabular-nums text-ink-soft">1999 — 2004</p><p class="m-0 mt-1 font-sans text-lg font-extrabold leading-snug tracking-tight text-ink">MSc: Ecology and Environmental Protection</p><p class="m-0 font-sans text-sm font-semibold text-ink-soft">Chernivtsi National University</p></li></ol>
+<p class="m-0 font-sans text-sm text-ink-soft">Also: Data Science course at Sigma Software University (certificate).</p>
+</section>
 
-Today, I combine that field perspective with satellite Earth observation, hydrological and hydraulic models, spatial
-data engineering and machine learning to study flood processes and uncertainty in environmental data.
+<section class="mb-16" aria-labelledby="pubs">
+<h2 id="pubs" class="font-sans text-2xl sm:text-3xl font-extrabold tracking-tight text-ink m-0 mb-3">Selected publications</h2>
+<div class="mt-5 border-b border-grid"><article class="grid grid-cols-1 sm:grid-cols-[5rem_minmax(0,1fr)] gap-x-6 gap-y-1 border-t border-grid py-5"><p class="m-0 font-sans text-2xl font-extrabold tabular-nums tracking-tight text-ink-soft">2026</p><div><p class="m-0 font-sans text-base font-bold leading-snug text-ink">Validation of global elevation models using ICESat-2 LiDAR data for floodplain modeling in the Ukrainian Carpathians</p><p class="m-0 mt-1 font-sans text-sm text-ink-soft">Nikoriak V. V., Osypov V. V., Osadcha N. M.</p><p class="m-0 mt-1 font-sans text-sm italic text-ink-soft">Geofizicheskiy Zhurnal, 48(2)</p><p class="m-0 mt-2 font-sans text-sm">DOI <a href="https://doi.org/10.24028/gj.v48i2.346831">10.24028/gj.v48i2.346831</a></p></div></article><article class="grid grid-cols-1 sm:grid-cols-[5rem_minmax(0,1fr)] gap-x-6 gap-y-1 border-t border-grid py-5"><p class="m-0 font-sans text-2xl font-extrabold tabular-nums tracking-tight text-ink-soft">2025</p><div><p class="m-0 font-sans text-base font-bold leading-snug text-ink">A High-Resolution Hydrological Dataset for Ukrainian River Basins With an Interactive Web Interface</p><p class="m-0 mt-1 font-sans text-sm italic text-ink-soft">Geoscience Data Journal</p><p class="m-0 mt-2 font-sans text-sm">DOI <a href="https://doi.org/10.1002/gdj3.70027">10.1002/gdj3.70027</a></p></div></article></div>
+<p class="m-0 mt-4 font-sans text-sm text-ink-soft">Research identifiers and further publications: <a href="https://orcid.org/0009-0007-9934-4151">ORCID</a>, <a href="https://scholar.google.com/citations?user=oPSQ_5wAAAAJ">Google Scholar</a>.</p>
+</section>
 
-I founded [GeoHydroAI](projects.md#geohydroai) to make geospatial research workflows more accessible, transparent and
-reproducible. Alongside flood mapping and terrain-model validation, I develop infrastructure for AI model execution
-and scientific literature retrieval. I also teach Python, with an emphasis on understanding concepts, debugging and
-connecting code to real problems, and write [open books](books.md).
+<section class="mb-16 dot-board rounded-2xl border border-grid p-6 sm:p-8 grid grid-cols-1 md:grid-cols-[minmax(0,1fr)_minmax(0,22rem)] gap-8 items-center" aria-labelledby="grant">
+  <div>
+    <h2 id="grant" class="font-sans text-2xl sm:text-3xl font-extrabold tracking-tight text-ink m-0 mb-3">DBU Environmental Innovation Grant</h2>
+    <p class="font-sans text-base font-semibold leading-relaxed text-ink m-0 mb-3">GeoHydroAI — Data-driven Flood Risk and Landscape Restoration for Protecting Natural and Cultural Heritage in Post-war Ukraine.</p>
+    <p class="font-sans text-sm leading-relaxed text-ink-soft m-0">Supported by the German Federal Environmental Foundation (DBU), with the Bavarian Environment Agency (LfU) as project partner. The project integrates Earth observation, terrain analysis, machine learning and hydraulic modelling.</p>
+  </div>
+  <figure class="m-0 max-w-none"><picture><source type="image/webp" srcset="/assets/img/viktor-flood-2020-480.webp 480w, /assets/img/viktor-flood-2020-960.webp 960w, /assets/img/viktor-flood-2020-1440.webp 1440w" sizes="(min-width: 768px) 380px, 92vw"><img src="/assets/img/viktor-flood-2020-960.jpg" width="1440" height="1411" alt="Viktor Nikoriak in a life jacket on a bridge over a muddy, swollen river" loading="lazy" decoding="async" class="block h-auto w-full rounded-xl"></picture><figcaption class="m-0 mt-2 max-w-none text-left not-italic font-sans text-xs text-ink-soft">The June 2020 flood</figcaption></figure>
+</section>
 
-</div>
-</div>
-
-## The 3T principle
-
-My 3T principle describes how I believe trustworthy scientific technology should be built: start with physical
-reality, earn confidence through verification, and only then translate knowledge into tools.
-
-- **Truth.** Ground models in observations, physical processes and clearly stated assumptions.
-- **Trust.** Earn confidence through validation, uncertainty assessment, transparency and reproducibility.
-- **Tool.** Turn tested evidence into useful methods and systems that support human decisions.
-
-> Truth without Trust is a myth. Trust without Tool is dead weight. Tool without Truth is danger.
->
-> Nature provides the truth. Transparency creates trust. AI remains the tool.
-
-## Stack and areas
-
-| Area | Tools and topics |
-|---|---|
-| Languages | Python, TypeScript, JavaScript, R, SQL |
-| Hydrology and modelling | flood hazard and risk, HEC-HMS / HEC-RAS (2D), SWAT, DEM validation, geospatial uncertainty |
-| Earth observation | Sentinel-1/2, SWOT, ICESat-2, SNAP, GDAL, geospatial ML (U-Net, CatBoost) |
-| LLMs and knowledge | paper parsing (GROBID, Nougat), knowledge graphs (Neo4j), RAG, vLLM, Ollama |
-| MLOps and DevOps | MLflow, Docker / Docker Compose, AWS, Hetzner, Nginx, GitHub Actions |
-| Data | PostgreSQL / PostGIS, DuckDB, Redis, pandas, Dask |
-| Web | Django, FastAPI, Celery, React + TypeScript, Deck.gl, MapLibre, Plotly Dash, Streamlit |
-
-## Selected publications
-
-- Nikoriak V. V., Osypov V. V., Osadcha N. M. **Validation of global elevation models using ICESat-2 LiDAR data for
-  floodplain modeling in the Ukrainian Carpathians.** *Geofizicheskiy Zhurnal*, 48(2), 2026.
-  DOI: [10.24028/gj.v48i2.346831](https://doi.org/10.24028/gj.v48i2.346831)
-- **A High-Resolution Hydrological Dataset for Ukrainian River Basins With an Interactive Web Interface.**
-  *Geoscience Data Journal*, 2025. DOI: [10.1002/gdj3.70027](https://doi.org/10.1002/gdj3.70027)
-
-For research identifiers and further publications, see [ORCID](https://orcid.org/0009-0007-9934-4151) and
-[Google Scholar](https://scholar.google.com/citations?user=oPSQ_5wAAAAJ).
-
-## Experience and education
-
-### Work
-
-| Years | Where | What |
-|---|---|---|
-| 2026 — present | Beetroot Academy | Python Instructor: practical programming education, student mentoring, debugging and code review. |
-| 2022 — present | Ukrainian Hydrometeorological Institute | Junior Researcher, PhD researcher (since 2023): scientific programming, flood modelling, satellite data workflows and assessment of digital elevation model accuracy. |
-| 2006 — 2022 | Chernivtsi Regional Hydrometeorological Center | Hydrologist: river discharge measurements, ADCP and GNSS surveys, operational observations and field support for flood-protection projects. |
-
-### Education
-
-| Years | Where | What |
-|---|---|---|
-| 2023 — present | Ukrainian Hydrometeorological Institute | PhD studies: Hydrology and Water Resources. |
-| 1999 — 2004 | Chernivtsi National University | MSc: Ecology and Environmental Protection. |
-
-Also: Data Science course at Sigma Software University (certificate).
-
-## Collaboration and support
-
-<div class="grid grid-cols-1 md:grid-cols-[minmax(0,1fr)_minmax(0,22rem)] gap-8 items-start" markdown>
-<div markdown>
-
-**DBU Environmental Innovation Grant.** GeoHydroAI — Data-driven Flood Risk and Landscape Restoration for Protecting
-Natural and Cultural Heritage in Post-war Ukraine.
-
-Supported by the German Federal Environmental Foundation (DBU), with the Bavarian Environment Agency (LfU) as project
-partner. The project integrates Earth observation, terrain analysis, machine learning and hydraulic modelling.
-
-</div>
-<figure class="m-0 max-w-none">
-<picture><source type="image/webp" srcset="/assets/img/viktor-flood-2020-480.webp 480w, /assets/img/viktor-flood-2020-960.webp 960w, /assets/img/viktor-flood-2020-1440.webp 1440w" sizes="(min-width: 768px) 420px, 92vw"><img src="/assets/img/viktor-flood-2020-960.jpg" width="1440" height="1411" alt="Viktor Nikoriak in a life jacket on a bridge over a muddy, swollen river" loading="lazy" decoding="async" class="block h-auto w-full rounded-xl"></picture>
-<figcaption class="m-0 mt-2 max-w-none text-left not-italic font-sans text-xs text-ink-soft">The June 2020 flood</figcaption>
-</figure>
-</div>
-
-## Get in touch
-
-[Email](mailto:nikoriakviktor@gmail.com), [LinkedIn](https://www.linkedin.com/in/viktor-nikoriak-328404203/),
-[GitHub](https://github.com/NikoriakViktor); all contacts are on the [Contact](contact.md) page. The full About page
-with a photo gallery is on [geohydroai.org](https://www.geohydroai.org/about/viktor-nikoriak).
+<section class="mb-10" aria-labelledby="touch">
+  <h2 id="touch" class="font-sans text-2xl sm:text-3xl font-extrabold tracking-tight text-ink m-0 mb-3">Get in touch</h2>
+  <p class="font-sans text-sm leading-relaxed text-ink-soft m-0 mb-4 max-w-3xl">I welcome conversations about hydrology, GeoAI, reproducible research, scientific software, education and collaborative projects.</p>
+  <p class="m-0 flex flex-wrap gap-3 font-sans text-sm font-bold"><a class="cta cta-solid rounded-full px-5 py-2 no-underline" href="mailto:nikoriakviktor@gmail.com">Email me</a><a class="cta cta-line rounded-full px-5 py-2 no-underline" href="https://www.linkedin.com/in/viktor-nikoriak-328404203/">LinkedIn</a><a class="cta cta-line rounded-full px-5 py-2 no-underline" href="https://github.com/NikoriakViktor">GitHub</a><a class="cta cta-line rounded-full px-5 py-2 no-underline" href="/en/contact/">All contacts</a></p>
+  <p class="m-0 mt-5 font-sans text-sm text-ink-soft">The full About page with a photo gallery is <a href="https://www.geohydroai.org/about/viktor-nikoriak">on geohydroai.org</a>.</p>
+</section>

@@ -101,3 +101,36 @@
 .key-dot { width: 7px; height: 7px; background: var(--color-resp); border-radius: 50%; }
 .key-water { width: 1.1em; height: 3px; background: var(--color-req); border-radius: 2px; }
 [data-md-color-scheme="slate"] .key-dem { background: #e3e7f0; }
+
+/* ---- About / Projects ---------------------------------------------------------------------------- */
+/* a tool or topic: wraps on a phone instead of stretching a table */
+.chip { display: inline-block; padding: .2rem .65rem; border-radius: 999px; border: 1px solid var(--color-grid);
+  background: #fff; color: var(--color-ink); font-family: var(--font-sans); font-size: .75rem; line-height: 1.35rem; }
+.chip-link { font-weight: 700; color: var(--color-ink) !important; transition: border-color .15s, background-color .15s; }
+.chip-link:hover { border-color: var(--color-ink); }
+.chip-link:focus-visible, .book-row:focus-visible { outline: 3px solid var(--color-req); outline-offset: 2px; }
+[data-md-color-scheme="slate"] .chip { background: #1b2030; border-color: #2c3347; color: #e3e7f0 !important; }
+
+/* 3T and the knowledge pipeline are sequences: an arrow leads to the next step */
+.t3-step:not(:last-child)::after, .pipe-step:not(:last-child)::after {
+  content: "→"; position: absolute; font-family: var(--font-sans); font-weight: 800; color: var(--color-ink-soft); }
+.t3-step:not(:last-child)::after { right: -1.75rem; top: 50%; transform: translateY(-50%); font-size: 1.25rem; }
+.pipe-step:not(:last-child)::after { right: -.6rem; top: 50%; transform: translate(50%, -50%); font-size: .9rem; }
+@media (max-width: 767px) { .t3-step:not(:last-child)::after { content: "↓"; right: auto; left: 50%; top: auto; bottom: -1.3rem; transform: translateX(-50%); } }
+@media (max-width: 639px) { .pipe-step:not(:last-child)::after { content: "↓"; right: auto; left: 50%; top: auto; bottom: -.85rem; transform: translateX(-50%); } }
+
+/* the journey as a river staff gauge: a striped rail, a mark for each entry (work black, education violet) */
+.gauge { position: relative; }
+.gauge::before { content: ""; position: absolute; left: .5rem; top: .25rem; bottom: 1.5rem; width: 10px; border-radius: 2px;
+  border: 1.5px solid var(--color-req);
+  background: repeating-linear-gradient(to bottom, var(--color-req) 0 10px, #fff 10px 20px); }
+.gauge > li::before { content: ""; position: absolute; left: -2.5rem; top: .55rem; width: 1.9rem; height: 3px; border-radius: 2px;
+  background: var(--color-ink); }
+.gauge > li.gauge-edu::before { background: var(--color-resp); }
+[data-md-color-scheme="slate"] .gauge::before { background: repeating-linear-gradient(to bottom, var(--color-req) 0 10px, #161a24 10px 20px); }
+[data-md-color-scheme="slate"] .gauge > li::before { background: #e3e7f0; }
+[data-md-color-scheme="slate"] .gauge > li.gauge-edu::before { background: var(--color-resp); }
+
+.book-row { transition: border-color .15s; }
+.book-row:hover { border-color: var(--color-ink) !important; }
+@media (prefers-reduced-motion: reduce) { .chip-link, .book-row { transition: none; } }
