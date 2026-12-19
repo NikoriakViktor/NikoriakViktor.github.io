@@ -1,13 +1,13 @@
 # Nikoriak DevBooks
 
-Головна сторінка відкритих книг: https://nikoriakviktor.github.io/
+Головна сторінка відкритих книг: https://nikoriak.dev/
 
 | Книга | Сайт | Репозиторій |
 |---|---|---|
-| Основи Python | [/python-fundamentals/](https://nikoriakviktor.github.io/python-fundamentals/) | [python-fundamentals](https://github.com/NikoriakViktor/python-fundamentals) |
-| Data Science і візуалізація | [/data-science-visualization/](https://nikoriakviktor.github.io/data-science-visualization/) | [data-science-visualization](https://github.com/NikoriakViktor/data-science-visualization) |
-| Notes Chat App — книга Django | [/notes_chat_app/](https://nikoriakviktor.github.io/notes_chat_app/) | [notes_chat_app](https://github.com/NikoriakViktor/notes_chat_app) |
-| News Hub — книга про FastAPI | [/news_hub/](https://nikoriakviktor.github.io/news_hub/) | [news_hub](https://github.com/NikoriakViktor/news_hub) |
+| Основи Python | [/python-fundamentals/](https://nikoriak.dev/python-fundamentals/) | [python-fundamentals](https://github.com/NikoriakViktor/python-fundamentals) |
+| Data Science і візуалізація | [/data-science-visualization/](https://nikoriak.dev/data-science-visualization/) | [data-science-visualization](https://github.com/NikoriakViktor/data-science-visualization) |
+| Notes Chat App — книга Django | [/notes_chat_app/](https://nikoriak.dev/notes_chat_app/) | [notes_chat_app](https://github.com/NikoriakViktor/notes_chat_app) |
+| News Hub — книга про FastAPI | [/news_hub/](https://nikoriak.dev/news_hub/) | [news_hub](https://github.com/NikoriakViktor/news_hub) |
 
 Збірка локально:
 

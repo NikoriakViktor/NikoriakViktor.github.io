@@ -6,9 +6,9 @@
 
 | Книга | Як цитувати |
 |---|---|
-| Основи Python | Nikoriak, V. (2026). *Основи Python*. https://nikoriakviktor.github.io/python-fundamentals/ |
-| Data Science і візуалізація | Nikoriak, V. (2026). *Data Science і візуалізація: від pandas до дашборда на Dash*. https://nikoriakviktor.github.io/data-science-visualization/ |
-| Notes Chat App — книга Django | Nikoriak, V. (2026). *Notes Chat App — книга Django*. https://nikoriakviktor.github.io/notes_chat_app/ |
-| News Hub — книга про FastAPI | Nikoriak, V. (2026). *News Hub — книга про FastAPI*. https://nikoriakviktor.github.io/news_hub/ |
+| Основи Python | Nikoriak, V. (2026). *Основи Python*. https://nikoriak.dev/python-fundamentals/ |
+| Data Science і візуалізація | Nikoriak, V. (2026). *Data Science і візуалізація: від pandas до дашборда на Dash*. https://nikoriak.dev/data-science-visualization/ |
+| Notes Chat App — книга Django | Nikoriak, V. (2026). *Notes Chat App — книга Django*. https://nikoriak.dev/notes_chat_app/ |
+| News Hub — книга про FastAPI | Nikoriak, V. (2026). *News Hub — книга про FastAPI*. https://nikoriak.dev/news_hub/ |
 
 Для окремого розділу додайте його назву й адресу сторінки.

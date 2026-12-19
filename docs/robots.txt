@@ -1,8 +1,8 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://nikoriakviktor.github.io/sitemap.xml
-Sitemap: https://nikoriakviktor.github.io/python-fundamentals/sitemap.xml
-Sitemap: https://nikoriakviktor.github.io/notes_chat_app/sitemap.xml
-Sitemap: https://nikoriakviktor.github.io/news_hub/sitemap.xml
-Sitemap: https://nikoriakviktor.github.io/data-science-visualization/sitemap.xml
+Sitemap: https://nikoriak.dev/sitemap.xml
+Sitemap: https://nikoriak.dev/python-fundamentals/sitemap.xml
+Sitemap: https://nikoriak.dev/notes_chat_app/sitemap.xml
+Sitemap: https://nikoriak.dev/news_hub/sitemap.xml
+Sitemap: https://nikoriak.dev/data-science-visualization/sitemap.xml

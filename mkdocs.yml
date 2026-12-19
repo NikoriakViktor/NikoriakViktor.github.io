@@ -1,7 +1,7 @@
 site_name: "Nikoriak DevBooks"
 site_description: "Nikoriak DevBooks — відкриті технічні книги Viktor Nikoriak: Python, Django, FastAPI, Data Science. Текст — CC BY 4.0, код — MIT."
 site_author: Viktor Nikoriak
-site_url: https://nikoriakviktor.github.io/
+site_url: https://nikoriak.dev/
 repo_url: https://github.com/NikoriakViktor
 repo_name: NikoriakViktor
 copyright: '© 2026 Viktor Nikoriak · текст — <a href="https://creativecommons.org/licenses/by/4.0/deed.uk">CC BY 4.0</a>, код — MIT'
