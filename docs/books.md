@@ -1,4 +1,5 @@
 ---
+description: "Nikoriak DevBooks — відкриті технічні книги українською: основи Python, Django, FastAPI, Data Science. Від першого рядка до проєкту з тестами й Docker, з клікабельними схемами."
 title: Книги
 hide:
   - navigation

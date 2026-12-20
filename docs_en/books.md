@@ -1,4 +1,5 @@
 ---
+description: "Nikoriak DevBooks — open technical books: Python basics, Django, FastAPI, Data Science. From the first line to a project with tests and Docker, with clickable flow diagrams."
 title: Books
 hide:
   - navigation

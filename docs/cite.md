@@ -1,3 +1,7 @@
+---
+description: "Як цитувати відкриті книги Віктора Нікоряка: готові посилання на «Основи Python», «Data Science і візуалізація», книгу Django і книгу FastAPI."
+---
+
 # Як цитувати
 
 Текст книг поширюється за ліцензією [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.uk):

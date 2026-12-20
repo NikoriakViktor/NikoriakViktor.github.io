@@ -1,4 +1,5 @@
 ---
+description: "Як зв'язатися з Віктором Нікоряком: email, LinkedIn, GitHub, ORCID і Google Scholar. Гідрологія, GeoAI, відтворювані дослідження, наукове ПЗ, освіта і спільні проєкти."
 title: Контакти
 hide:
   - navigation
