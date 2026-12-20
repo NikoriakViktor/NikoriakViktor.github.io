@@ -1,3 +1,7 @@
+---
+description: "How to cite Viktor Nikoriak's open books: ready references for Python basics, Data Science and visualisation, the Django book and the FastAPI book."
+---
+
 # How to cite
 
 The text of the books is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): you may copy,

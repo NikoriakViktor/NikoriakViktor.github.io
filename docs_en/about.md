@@ -1,4 +1,5 @@
 ---
+description: "Viktor Nikoriak: hydrologist, research engineer at UHMI and Python developer. Twenty years of river observations, satellite data, flood models, GeoHydroAI and the 3T principle."
 title: About
 hide:
   - navigation

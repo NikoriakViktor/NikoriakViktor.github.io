@@ -1,4 +1,5 @@
 ---
+description: "How to reach Viktor Nikoriak: email, LinkedIn, GitHub, ORCID and Google Scholar. Hydrology, GeoAI, reproducible research, scientific software, teaching and joint projects."
 title: Contact
 hide:
   - navigation

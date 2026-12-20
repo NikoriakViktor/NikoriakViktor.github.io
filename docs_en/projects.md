@@ -1,4 +1,5 @@
 ---
+description: "Projects by Viktor Nikoriak: the GeoHydroAI platform, Prut basin flood modelling, Kakhovka after 2023, a knowledge graph and RAG for scientific papers, KlinMind, open books."
 title: Projects
 hide:
   - navigation

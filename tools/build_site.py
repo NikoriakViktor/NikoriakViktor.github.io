@@ -4,8 +4,9 @@ Zensical does not run mkdocs-static-i18n, so the two languages are two plain pro
 
 1. mkdocs.yml     docs/    -> site/     (Ukrainian; also publishes CNAME, robots.txt and assets/devbooks.css)
 2. mkdocs.en.yml  docs_en/ -> site/en/  (English; inherits mkdocs.yml, uses the stylesheet at /assets/)
-3. Language switch: on every page the "Українська" / "English" items of the header menu point at the
-   same page in the other language (or at that language's home page when there is no counterpart).
+3. Language switch: on every page the "Українська" / "English" items of the header menu and the
+   <link rel="alternate" hreflang> tags in <head> point at the same page in each language (or at that
+   language's home page when there is no counterpart), so search engines pair the right translations.
 
 Both passes run with --strict. Usage (from anywhere):  python tools/build_site.py
 Fallback without Zensical: mkdocs build --strict -f mkdocs.yml && mkdocs build --strict -f mkdocs.en.yml
@@ -42,6 +43,8 @@ def build(config: str) -> None:
 
 
 SELECT_LINK = re.compile(r'<a href="[^"]*" hreflang="(uk|en)" class="md-select__link">')
+ALTERNATE = re.compile(r'<link rel="alternate" href="[^"]*" hreflang="(uk|en)">')
+SITE_URL = "https://nikoriak.dev/"
 
 
 def url_of(page: str) -> str:
@@ -59,13 +62,19 @@ def link_languages() -> None:
             continue
         text = html.read_text(encoding="utf-8")
 
+        def target(language: str) -> str:
+            counterpart = bases[language] + inner
+            return url_of(counterpart) if (SITE / counterpart).exists() else bases[language]
+
         def menu(match: re.Match) -> str:
             other = match.group(1)
-            counterpart = bases[other] + inner
-            target = url_of(counterpart) if (SITE / counterpart).exists() else bases[other]
-            return f'<a href="/{target}" hreflang="{other}" class="md-select__link">'
+            return f'<a href="/{target(other)}" hreflang="{other}" class="md-select__link">'
 
-        new = SELECT_LINK.sub(menu, text)
+        def alternate(match: re.Match) -> str:  # absolute URLs, as Google recommends for hreflang
+            language = match.group(1)
+            return f'<link rel="alternate" href="{SITE_URL}{target(language)}" hreflang="{language}">'
+
+        new = ALTERNATE.sub(alternate, SELECT_LINK.sub(menu, text))
         if new != text:
             html.write_text(new, encoding="utf-8")
 
