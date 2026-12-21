@@ -83,7 +83,7 @@ hide:
     <article class="grid grid-cols-1 md:grid-cols-[minmax(0,14rem)_minmax(0,1fr)_minmax(0,11rem)] gap-x-8 gap-y-2 border-t border-grid py-5">
       <div><h3 class="m-0 font-sans text-lg font-extrabold leading-tight text-ink">GeoHydroAI</h3><p class="m-0 mt-1 font-sans text-xs text-ink-soft">Дослідницька платформа</p></div>
       <div><p class="m-0 font-sans text-sm leading-relaxed text-ink">Платформа геопросторової аналітики, що поєднує супутникові спостереження, валідацію цифрових моделей рельєфу, сценарії паводків, гідрологічні моделі та машинне навчання. Проєкт підтримано грантом DBU на екологічні інновації.</p><p class="m-0 mt-2 font-sans text-xs text-ink-soft">React, TypeScript, deck.gl, Django REST, FastAPI, Celery, Redis, PostGIS, Neo4j, R, HEC-RAS, HEC-HMS, GDAL, WhiteboxTools, xDEM, Terracotta, Martin, GeoParquet, DuckDB, Streamlit</p></div>
-      <p class="ledger m-0 flex flex-wrap content-start gap-x-4 gap-y-1 font-sans text-sm font-semibold md:flex-col"><a href="https://geohydroai.org/">geohydroai.org</a></p>
+      <p class="ledger m-0 flex flex-wrap content-start gap-x-4 gap-y-1 font-sans text-sm font-semibold md:flex-col"><a href="https://geohydroai.org/">geohydroai.org</a><a href="https://geohydroai.org/research/cases">Дослідницькі кейси</a><a href="https://geohydroai.org/about/viktor-nikoriak#work">Роботи засновника на GeoHydroAI</a></p>
     </article>
     <article class="grid grid-cols-1 md:grid-cols-[minmax(0,14rem)_minmax(0,1fr)_minmax(0,11rem)] gap-x-8 gap-y-2 border-t border-grid py-5">
       <div><h3 class="m-0 font-sans text-lg font-extrabold leading-tight text-ink">Каховка, 2023</h3><p class="m-0 mt-1 font-sans text-xs text-ink-soft">Дослідження за супутниковими даними</p></div>

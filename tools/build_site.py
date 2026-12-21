@@ -15,7 +15,9 @@ Fallback without Zensical: mkdocs build --strict -f mkdocs.yml && mkdocs build -
 
 from __future__ import annotations
 
+import json
 import re
+from html.parser import HTMLParser
 import shutil
 import subprocess
 import sys
@@ -79,11 +81,76 @@ def link_languages() -> None:
             html.write_text(new, encoding="utf-8")
 
 
+PERSON_ID = "https://nikoriak.dev/about/#person"
+GEO = "https://geohydroai.org"
+CASES = (
+    "dem-accuracy-ukraine", "hand-yablunytsia", "hand-ukraine",
+    "ffpi-ukraine", "urban-heat-chernivtsi", "weather-europe",
+)
+
+
+class PublicPage(HTMLParser):
+    def __init__(self, html: str) -> None:
+        super().__init__()
+        self.links: set[str] = set()
+        self.graph: list[dict] = []
+        self.in_json = False
+        self.json_parts: list[str] = []
+        self.feed(html)
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        if tag == "a" and "href" in attrs:
+            self.links.add(attrs["href"])
+        if tag == "script" and attrs.get("type") == "application/ld+json":
+            self.in_json = True
+            self.json_parts = []
+
+    def handle_data(self, data):
+        if self.in_json:
+            self.json_parts.append(data)
+
+    def handle_endtag(self, tag):
+        if tag == "script" and self.in_json:
+            data = json.loads("".join(self.json_parts))
+            self.graph.extend(data.get("@graph", [data]) if isinstance(data, dict) else data)
+            self.in_json = False
+
+
+def verify_public_brand() -> None:
+    """Check the actual built HTML in both languages, not just Markdown sources."""
+    for lang, base in (("uk", SITE), ("en", SITE / EN)):
+        suffix = "/en" if lang == "en" else ""
+        work = GEO + "/about/viktor-nikoriak" + ("?lang=en" if lang == "en" else "") + "#work"
+        catalogue = GEO + "/research/cases" + suffix
+        for path in ("index.html", "about/index.html", "projects/index.html"):
+            page = PublicPage((base / path).read_text(encoding="utf-8"))
+            required = {work, catalogue}
+            if path.startswith("projects/"):
+                required.update(GEO + "/research/" + slug + suffix for slug in CASES)
+            if not required <= page.links:
+                raise RuntimeError(f"{lang}/{path}: missing public links {required - page.links}")
+            if path.startswith("projects/"):
+                continue
+            person = next((node for node in page.graph if node.get("@id") == PERSON_ID), {})
+            org = next((node for node in page.graph if node.get("@id") == GEO + "/#organization"), {})
+            if (person.get("@type") != "Person" or
+                GEO + "/about/viktor-nikoriak" not in person.get("sameAs", []) or
+                org.get("founder") != {"@id": PERSON_ID}):
+                raise RuntimeError(f"{lang}/{path}: inconsistent public identity graph")
+            if path.startswith("about/") and not any(
+                node.get("@type") == "ProfilePage" and node.get("mainEntity") == {"@id": PERSON_ID}
+                for node in page.graph
+            ):
+                raise RuntimeError(f"{lang}/{path}: missing ProfilePage entity")
+
+
 def main() -> None:
     shutil.rmtree(SITE, ignore_errors=True)
     for config in PASSES:
         build(config)
     link_languages()
+    verify_public_brand()
     missing = [name for name in REQUIRED if not (SITE / name).exists()]
     if missing:
         sys.exit(f"missing in site/: {', '.join(missing)}")
