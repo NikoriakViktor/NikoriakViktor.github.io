@@ -1,5 +1,5 @@
 ---
-description: "Nikoriak DevBooks — open technical books: Python basics, Django, FastAPI, Data Science. From the first line to a project with tests and Docker, with clickable flow diagrams."
+description: "Nikoriak DevBooks — open technical books: Python, Django, FastAPI, Pandas, DuckDB, Matplotlib, Streamlit and Dash. Open technical books with practical projects."
 title: Books
 hide:
   - navigation
@@ -51,9 +51,40 @@ hide:
         <span class="flex flex-col gap-0.5"><span class="font-sans text-[0.65rem] font-semibold">Viktor Nikoriak</span><span class="font-sans text-[0.55rem] opacity-75">Nikoriak DevBooks</span></span>
       </a>
       <p class="m-0 font-sans text-xs font-semibold text-ink-soft">Data Science and visualization, in Ukrainian</p>
-      <p class="m-0 mt-1 mb-3 font-sans text-sm leading-relaxed text-ink">Open data about Ukraine: pandas, Plotly, SQL in DuckDB and your own Dash dashboard.</p>
+      <p class="m-0 mt-1 mb-3 font-sans text-sm leading-relaxed text-ink">Open data about Ukraine: Pandas, Matplotlib, Seaborn, Plotly, DuckDB, Streamlit and Dash.</p>
       <p class="m-0 mt-auto flex flex-wrap items-center gap-4 font-sans text-xs font-bold"><a class="rounded-full px-4 py-1.5 text-white no-underline hover:opacity-90" style="background:#c98a26" href="/data-science-visualization/">Read</a><a class="text-ink-soft no-underline hover:underline" href="https://github.com/NikoriakViktor/data-science-visualization">GitHub</a></p>
     </article>
+  </div>
+</section>
+
+<section class="mb-14" aria-labelledby="data-science-topics">
+  <h2 id="data-science-topics" class="font-sans text-xl font-extrabold text-ink mt-0 mb-3">Data Science topics</h2>
+  <p class="font-sans text-sm text-ink-soft m-0 mb-5">Each link opens an existing chapter of the Ukrainian-language book.</p>
+  <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+    <div class="rounded-2xl border border-grid p-4">
+      <h3 class="font-sans text-base font-extrabold text-ink m-0 mb-2"><a class="text-ink no-underline hover:underline" href="/data-science-visualization/01_pandas_foundation/">Pandas</a></h3>
+      <p class="font-sans text-sm leading-relaxed text-ink-soft m-0">Series, DataFrame, CSV, groupby and joins.</p>
+    </div>
+    <div class="rounded-2xl border border-grid p-4">
+      <h3 class="font-sans text-base font-extrabold text-ink m-0 mb-2"><a class="text-ink no-underline hover:underline" href="/data-science-visualization/intro_duckdb/">DuckDB</a></h3>
+      <p class="font-sans text-sm leading-relaxed text-ink-soft m-0">Analytical SQL, Parquet and Data Lake architecture.</p>
+    </div>
+    <div class="rounded-2xl border border-grid p-4">
+      <h3 class="font-sans text-base font-extrabold text-ink m-0 mb-2"><a class="text-ink no-underline hover:underline" href="/data-science-visualization/02_matplotlib/">Matplotlib</a></h3>
+      <p class="font-sans text-sm leading-relaxed text-ink-soft m-0">Figure, Axes, plots, histograms and subplots.</p>
+    </div>
+    <div class="rounded-2xl border border-grid p-4">
+      <h3 class="font-sans text-base font-extrabold text-ink m-0 mb-2"><a class="text-ink no-underline hover:underline" href="/data-science-visualization/03_seaborn_plotly/">Seaborn and Plotly</a></h3>
+      <p class="font-sans text-sm leading-relaxed text-ink-soft m-0">Correlations, distributions and interactive visualization.</p>
+    </div>
+    <div class="rounded-2xl border border-grid p-4">
+      <h3 class="font-sans text-base font-extrabold text-ink m-0 mb-2"><a class="text-ink no-underline hover:underline" href="/data-science-visualization/dashboards/streamlit/">Streamlit</a></h3>
+      <p class="font-sans text-sm leading-relaxed text-ink-soft m-0">Build a dashboard with filters, state, caching and deployment.</p>
+    </div>
+    <div class="rounded-2xl border border-grid p-4">
+      <h3 class="font-sans text-base font-extrabold text-ink m-0 mb-2"><a class="text-ink no-underline hover:underline" href="/data-science-visualization/dashboards/dash/">Dash</a></h3>
+      <p class="font-sans text-sm leading-relaxed text-ink-soft m-0">Plotly, layout, callbacks, tests and deployment.</p>
+    </div>
   </div>
 </section>
 
@@ -114,3 +145,4 @@ hide:
   as long as you credit the author. Ready-made references are on the [How to cite](cite.md) page.
 
 Found a mistake or have an idea? Open an issue in the book's GitHub repository.
+

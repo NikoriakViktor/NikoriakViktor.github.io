@@ -1,5 +1,5 @@
 ---
-description: "Nikoriak DevBooks — відкриті технічні книги українською: основи Python, Django, FastAPI, Data Science. Від першого рядка до проєкту з тестами й Docker, з клікабельними схемами."
+description: "Nikoriak DevBooks — відкриті технічні книги українською: Python, Django, FastAPI, Pandas, DuckDB, Matplotlib, Streamlit і Dash. Книги з практикою, схемами та проєктами."
 title: Книги
 hide:
   - navigation
@@ -51,9 +51,40 @@ hide:
         <span class="flex flex-col gap-0.5"><span class="font-sans text-[0.65rem] font-semibold">Viktor Nikoriak</span><span class="font-sans text-[0.55rem] opacity-75">Nikoriak DevBooks</span></span>
       </a>
       <p class="m-0 font-sans text-xs font-semibold text-ink-soft">Data Science і візуалізація</p>
-      <p class="m-0 mt-1 mb-3 font-sans text-sm leading-relaxed text-ink">Відкриті дані про Україну: pandas, Plotly, SQL у DuckDB і власний дашборд на Dash.</p>
+      <p class="m-0 mt-1 mb-3 font-sans text-sm leading-relaxed text-ink">Аналіз відкритих даних: Pandas, Matplotlib, Seaborn, Plotly, DuckDB, Streamlit і Dash.</p>
       <p class="m-0 mt-auto flex flex-wrap items-center gap-4 font-sans text-xs font-bold"><a class="rounded-full px-4 py-1.5 text-white no-underline hover:opacity-90" style="background:#c98a26" href="/data-science-visualization/">Читати</a><a class="text-ink-soft no-underline hover:underline" href="https://github.com/NikoriakViktor/data-science-visualization">GitHub</a></p>
     </article>
+  </div>
+</section>
+
+<section class="mb-14" aria-labelledby="data-science-topics">
+  <h2 id="data-science-topics" class="font-sans text-xl font-extrabold text-ink mt-0 mb-3">Data Science: навчальні напрями</h2>
+  <p class="font-sans text-sm text-ink-soft m-0 mb-5">Відкрий потрібну технологію безпосередньо в українськомовній книзі.</p>
+  <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+    <div class="rounded-2xl border border-grid p-4">
+      <h3 class="font-sans text-base font-extrabold text-ink m-0 mb-2"><a class="text-ink no-underline hover:underline" href="/data-science-visualization/01_pandas_foundation/">Pandas</a></h3>
+      <p class="font-sans text-sm leading-relaxed text-ink-soft m-0">Series, DataFrame, CSV, groupby та об’єднання таблиць.</p>
+    </div>
+    <div class="rounded-2xl border border-grid p-4">
+      <h3 class="font-sans text-base font-extrabold text-ink m-0 mb-2"><a class="text-ink no-underline hover:underline" href="/data-science-visualization/intro_duckdb/">DuckDB</a></h3>
+      <p class="font-sans text-sm leading-relaxed text-ink-soft m-0">SQL для аналітики, Parquet та архітектура Data Lake.</p>
+    </div>
+    <div class="rounded-2xl border border-grid p-4">
+      <h3 class="font-sans text-base font-extrabold text-ink m-0 mb-2"><a class="text-ink no-underline hover:underline" href="/data-science-visualization/02_matplotlib/">Matplotlib</a></h3>
+      <p class="font-sans text-sm leading-relaxed text-ink-soft m-0">Figure, Axes, графіки, гістограми та subplots.</p>
+    </div>
+    <div class="rounded-2xl border border-grid p-4">
+      <h3 class="font-sans text-base font-extrabold text-ink m-0 mb-2"><a class="text-ink no-underline hover:underline" href="/data-science-visualization/03_seaborn_plotly/">Seaborn і Plotly</a></h3>
+      <p class="font-sans text-sm leading-relaxed text-ink-soft m-0">Кореляції, розподіли й інтерактивна візуалізація.</p>
+    </div>
+    <div class="rounded-2xl border border-grid p-4">
+      <h3 class="font-sans text-base font-extrabold text-ink m-0 mb-2"><a class="text-ink no-underline hover:underline" href="/data-science-visualization/dashboards/streamlit/">Streamlit</a></h3>
+      <p class="font-sans text-sm leading-relaxed text-ink-soft m-0">Дашборд з нуля: фільтри, стан, кешування й деплой.</p>
+    </div>
+    <div class="rounded-2xl border border-grid p-4">
+      <h3 class="font-sans text-base font-extrabold text-ink m-0 mb-2"><a class="text-ink no-underline hover:underline" href="/data-science-visualization/dashboards/dash/">Dash</a></h3>
+      <p class="font-sans text-sm leading-relaxed text-ink-soft m-0">Plotly, layout, callbacks, тести та розгортання.</p>
+    </div>
   </div>
 </section>
 
@@ -114,3 +145,4 @@ hide:
   в навчанні, зазначивши автора. Готові посилання для цитування — на сторінці [Як цитувати](cite.md).
 
 Знайшли помилку чи маєте ідею — відкрийте issue в репозиторії книги на GitHub.
+
