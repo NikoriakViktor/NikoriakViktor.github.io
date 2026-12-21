@@ -8,6 +8,10 @@ site_dir: site/en
 # one stylesheet for both languages: the Ukrainian pass publishes it at /assets/
 extra_css:
   - /assets/devbooks.css
+  - /stylesheets/share.css
+
+extra_javascript:
+  - /javascripts/share.js
 copyright: '© 2026 Viktor Nikoriak · book texts under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, code under MIT'
 
 theme:
