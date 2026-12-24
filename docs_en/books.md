@@ -8,21 +8,21 @@ hide:
 
 <section class="mt-2 mb-14 max-w-2xl">
   <h1 class="font-sans text-4xl sm:text-5xl font-extrabold tracking-tight text-ink leading-[1.02] m-0 mb-5">Nikoriak DevBooks</h1>
-  <p class="font-sans text-base leading-relaxed text-ink-soft m-0 mb-4">Open technical books, written in Ukrainian; the Django book also has an English edition. Each one goes from the first line of code to a working project with tests and Docker, and clickable data-flow diagrams show what happens to a request at every step.</p>
+  <p class="font-sans text-base leading-relaxed text-ink-soft m-0 mb-4">Open technical books, written in Ukrainian; the Python and Django books also have English editions. Each one goes from the first line of code to a working project with tests and Docker, and clickable data-flow diagrams show what happens to a request at every step.</p>
   <p class="font-sans text-xs text-ink-soft m-0">Free. Text under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, code under MIT. <a href="cite/">How to cite</a></p>
 </section>
 
 <section class="mb-16" aria-label="Books">
   <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-8 gap-y-12">
     <article class="flex flex-col items-start">
-      <a href="/python-fundamentals/" class="book-cover relative mb-5 flex aspect-[3/4] w-full max-w-[15rem] flex-col justify-between overflow-hidden rounded-r-lg rounded-l-sm p-5 pl-7 text-white no-underline" style="background:linear-gradient(160deg,#2f6df0,#1f4fb8)">
+      <a href="/python-fundamentals/en/" class="book-cover relative mb-5 flex aspect-[3/4] w-full max-w-[15rem] flex-col justify-between overflow-hidden rounded-r-lg rounded-l-sm p-5 pl-7 text-white no-underline" style="background:linear-gradient(160deg,#2f6df0,#1f4fb8)">
         <span class="font-mono text-[0.6rem] opacity-70">>>> print()</span>
         <span class="font-sans text-xl font-extrabold leading-[1.1] tracking-tight">Python<br>Fundamentals</span>
         <span class="flex flex-col gap-0.5"><span class="font-sans text-[0.65rem] font-semibold">Viktor Nikoriak</span><span class="font-sans text-[0.55rem] opacity-75">Nikoriak DevBooks</span></span>
       </a>
-      <p class="m-0 font-sans text-xs font-semibold text-ink-soft"><span lang="uk">Основи Python</span><br>Python fundamentals, in Ukrainian</p>
+      <p class="m-0 font-sans text-xs font-semibold text-ink-soft">Python Fundamentals<br><span lang="uk">Основи Python</span></p>
       <p class="m-0 mt-1 mb-3 font-sans text-sm leading-relaxed text-ink">From the first program to classes, algorithms and concurrency. Every chapter is a Jupyter notebook that opens in Colab.</p>
-      <p class="m-0 mt-auto flex flex-wrap items-center gap-4 font-sans text-xs font-bold"><a class="rounded-full px-4 py-1.5 text-white no-underline hover:opacity-90" style="background:#2f6df0" href="/python-fundamentals/">Read</a><a class="text-ink-soft no-underline hover:underline" href="https://github.com/NikoriakViktor/python-fundamentals">GitHub</a></p>
+      <p class="m-0 mt-auto flex flex-wrap items-center gap-4 font-sans text-xs font-bold"><a class="rounded-full px-4 py-1.5 text-white no-underline hover:opacity-90" style="background:#2f6df0" href="/python-fundamentals/en/">Read</a><a class="text-ink-soft no-underline hover:underline" href="/python-fundamentals/">Ukrainian</a><a class="text-ink-soft no-underline hover:underline" href="https://github.com/NikoriakViktor/python-fundamentals">GitHub</a></p>
     </article>
     <article class="flex flex-col items-start">
       <a href="/notes_chat_app/en/" class="book-cover relative mb-5 flex aspect-[3/4] w-full max-w-[15rem] flex-col justify-between overflow-hidden rounded-r-lg rounded-l-sm p-5 pl-7 text-white no-underline" style="background:linear-gradient(160deg,#1f9457,#0d5c38)">
@@ -127,7 +127,7 @@ hide:
       <text x="290" y="318" font-size="12.5" fill="#54607a">The arrows show where</text>
       <text x="290" y="336" font-size="12.5" fill="#54607a">to start and what comes next</text>
     </svg>
-    <a class="map-link" href="/python-fundamentals/" style="left:29.81%;top:7.78%" aria-label="Python Fundamentals"></a>
+    <a class="map-link" href="/python-fundamentals/en/" style="left:29.81%;top:7.78%" aria-label="Python Fundamentals"></a>
     <a class="map-link" href="/notes_chat_app/en/" style="left:4.81%;top:43.89%" aria-label="Django Engineering"></a>
     <a class="map-link" href="/data-science-visualization/" style="left:54.81%;top:43.89%" aria-label="Data Science & Visualization"></a>
     <a class="map-link" href="/news_hub/" style="left:4.81%;top:80%" aria-label="FastAPI Engineering"></a>

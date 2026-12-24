@@ -217,6 +217,11 @@
       "title": "Основи Python"
     },
     {
+      "id": "https://nikoriak.dev/python-fundamentals/en/#book",
+      "url": "https://nikoriak.dev/python-fundamentals/en/",
+      "title": "Python Fundamentals"
+    },
+    {
       "id": "https://nikoriak.dev/data-science-visualization/#book",
       "url": "https://nikoriak.dev/data-science-visualization/",
       "title": "Data Science і візуалізація: від pandas до дашборда на Dash"

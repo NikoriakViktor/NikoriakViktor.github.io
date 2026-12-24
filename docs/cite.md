@@ -17,4 +17,7 @@ description: "Як цитувати відкриті книги Віктора �
 
 Для окремого розділу додайте його назву й адресу сторінки.
 
-Англійське видання книги Django: Nikoriak, V. (2026). *Notes Chat App — Django book*. https://nikoriak.dev/notes_chat_app/en/
+Англійські видання:
+
+- Nikoriak, V. (2026). *Python Fundamentals*. https://nikoriak.dev/python-fundamentals/en/
+- Nikoriak, V. (2026). *Notes Chat App — Django book*. https://nikoriak.dev/notes_chat_app/en/
