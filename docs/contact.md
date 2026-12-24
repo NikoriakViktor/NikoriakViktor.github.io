@@ -19,4 +19,4 @@ hide:
   <a class="contact-link flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1 border-t border-grid py-5 no-underline" href="https://scholar.google.com/citations?user=oPSQ_5wAAAAJ"><span class="font-sans text-2xl font-extrabold tracking-tight">Google Scholar</span><span class="contact-handle font-sans text-sm text-ink-soft">Віктор Нікоряк</span></a>
 </div>
 
-<p class="font-sans text-sm text-ink-soft max-w-2xl">Публікації й ідентифікатори дослідника — в ORCID і Google Scholar. Повна сторінка «Про мене» з галереєю — на <a href="https://www.geohydroai.org/about/viktor-nikoriak">geohydroai.org</a>.</p>
+<p class="font-sans text-sm text-ink-soft max-w-2xl">Публікації й ідентифікатори дослідника — в ORCID і Google Scholar. Сторінка засновника з фотогалереєю — на <a href="https://geohydroai.org/about/viktor-nikoriak">geohydroai.org</a>.</p>

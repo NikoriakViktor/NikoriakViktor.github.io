@@ -1,0 +1,240 @@
+{
+  "person": {
+    "id": "https://nikoriak.dev/about/#person",
+    "url": "https://nikoriak.dev/about/",
+    "name": {
+      "uk": "Віктор Нікоряк",
+      "en": "Viktor Nikoriak"
+    },
+    "sameAs": [
+      "https://geohydroai.org/about/viktor-nikoriak",
+      "https://orcid.org/0009-0007-9934-4151",
+      "https://scholar.google.com/citations?user=oPSQ_5wAAAAJ",
+      "https://github.com/NikoriakViktor",
+      "https://www.linkedin.com/in/viktor-nikoriak-328404203/"
+    ]
+  },
+  "organization": {
+    "id": "https://geohydroai.org/#organization",
+    "name": "GeoHydroAI",
+    "url": "https://geohydroai.org/"
+  },
+  "platform": {
+    "id": "https://geohydroai.org/#platform",
+    "name": "GeoHydroAI",
+    "url": "https://geohydroai.org/"
+  },
+  "websites": [
+    "https://geohydroai.org/#website",
+    "https://nikoriak.dev/#website"
+  ],
+  "topicSet": "https://geohydroai.org/research/cases#topics",
+  "topics": [
+    {
+      "key": "flood-zones",
+      "id": "https://geohydroai.org/research/cases#topic-flood-zones",
+      "name": {
+        "uk": "Зони затоплення і HAND",
+        "en": "Flood zones and HAND",
+        "de": "Hochwasserzonen und HAND"
+      }
+    },
+    {
+      "key": "flash-floods",
+      "id": "https://geohydroai.org/research/cases#topic-flash-floods",
+      "name": {
+        "uk": "Раптові паводки і FFPI",
+        "en": "Flash floods and FFPI",
+        "de": "Sturzfluten und FFPI"
+      }
+    },
+    {
+      "key": "terrain",
+      "id": "https://geohydroai.org/research/cases#topic-terrain",
+      "name": {
+        "uk": "Рельєф і точність ЦМР",
+        "en": "Terrain and DEM accuracy",
+        "de": "Relief und Höhenmodelle"
+      }
+    },
+    {
+      "key": "rivers",
+      "id": "https://geohydroai.org/research/cases#topic-rivers",
+      "name": {
+        "uk": "Річки: русла, рівні, витрати",
+        "en": "Rivers: channels, levels, discharge",
+        "de": "Flüsse: Läufe, Wasserstände, Abfluss"
+      }
+    },
+    {
+      "key": "water-satellites",
+      "id": "https://geohydroai.org/research/cases#topic-water-satellites",
+      "name": {
+        "uk": "Вода й супутникові знімки",
+        "en": "Water and satellite imagery",
+        "de": "Wasser und Satellitenbilder"
+      }
+    },
+    {
+      "key": "urban-heat",
+      "id": "https://geohydroai.org/research/cases#topic-urban-heat",
+      "name": {
+        "uk": "Міські острови тепла",
+        "en": "Urban heat islands",
+        "de": "Städtische Wärmeinseln"
+      }
+    },
+    {
+      "key": "weather",
+      "id": "https://geohydroai.org/research/cases#topic-weather",
+      "name": {
+        "uk": "Погода",
+        "en": "Weather",
+        "de": "Wetter"
+      }
+    }
+  ],
+  "cases": [
+    {
+      "slug": "hand-ukraine",
+      "topic": "flood-zones",
+      "title": {
+        "uk": "Зони затоплення річок України за рельєфом (HAND)",
+        "en": "Flood zones of Ukraine’s rivers from terrain (HAND)"
+      }
+    },
+    {
+      "slug": "hand-yablunytsia",
+      "topic": "flood-zones",
+      "title": {
+        "uk": "Метод HAND у Карпатах: долина Білого Черемошу, Яблуниця",
+        "en": "HAND screening in the Carpathians: the Bilyi Cheremosh valley at Yablunytsia"
+      }
+    },
+    {
+      "slug": "ffpi-ukraine",
+      "topic": "flash-floods",
+      "title": {
+        "uk": "FFPI: схильність України до швидкого поверхневого стоку",
+        "en": "FFPI: rapid surface runoff susceptibility in Ukraine"
+      }
+    },
+    {
+      "slug": "dem-accuracy-ukraine",
+      "topic": "terrain",
+      "title": {
+        "uk": "Точність цифрових моделей висот України за ICESat-2",
+        "en": "Mapping DEM accuracy across Ukraine with ICESat-2"
+      }
+    },
+    {
+      "slug": "landscape-ukraine",
+      "topic": "terrain",
+      "title": {
+        "uk": "Рельєф України: висоти, похил, експозиція і форми рельєфу",
+        "en": "Terrain of Ukraine: elevation, slope, aspect and landforms"
+      }
+    },
+    {
+      "slug": "geomorphons-ukraine",
+      "topic": "terrain",
+      "title": {
+        "uk": "Форми рельєфу України: карта геоморфонів, 30 м",
+        "en": "Landforms of Ukraine: a 30 m geomorphon map"
+      }
+    },
+    {
+      "slug": "river-atlas-ukraine",
+      "topic": "rivers",
+      "title": {
+        "uk": "Атлас руслових процесів: як річки України змінюють русло",
+        "en": "River channel atlas: how the rivers of Ukraine change course"
+      }
+    },
+    {
+      "slug": "swot-ukraine",
+      "topic": "rivers",
+      "title": {
+        "uk": "Рівні й витрати води України за супутником SWOT",
+        "en": "Water levels and discharge of Ukraine from SWOT"
+      }
+    },
+    {
+      "slug": "glofas-ukraine",
+      "topic": "rivers",
+      "title": {
+        "uk": "GloFAS в Україні: витрати річок у цілих басейнах Дунаю, Дніпра й Дністра",
+        "en": "GloFAS in Ukraine: river discharge over the whole Danube, Dnipro and Dniester basins"
+      }
+    },
+    {
+      "slug": "surface-water-ukraine",
+      "topic": "water-satellites",
+      "title": {
+        "uk": "Поверхнева вода України за Sentinel-2: місяці, сезони, роки",
+        "en": "Surface water of Ukraine from Sentinel-2 by month and year"
+      }
+    },
+    {
+      "slug": "sentinel-ukraine",
+      "topic": "water-satellites",
+      "title": {
+        "uk": "Супутникові знімки України: Sentinel-1 і Sentinel-2, індекси NDVI та NDMI",
+        "en": "Satellite imagery of Ukraine: Sentinel-1, Sentinel-2, NDVI and NDMI"
+      }
+    },
+    {
+      "slug": "urban-heat-chernivtsi",
+      "topic": "urban-heat",
+      "title": {
+        "uk": "Міські острови тепла в Україні за Landsat",
+        "en": "Urban heat islands in Ukraine from Landsat"
+      }
+    },
+    {
+      "slug": "weather-europe",
+      "topic": "weather",
+      "title": {
+        "uk": "Карта погоди Європи: як простежити зону опадів над Україною",
+        "en": "Weather map of Europe: tracking a rain band towards Ukraine"
+      }
+    }
+  ],
+  "publications": [
+    {
+      "doi": "10.24028/gj.v48i2.346831",
+      "title": "Validation of global elevation models using ICESat-2 LiDAR data for floodplain modeling in the Ukrainian Carpathians"
+    },
+    {
+      "doi": "10.1002/gdj3.70027",
+      "title": "A High-Resolution Hydrological Dataset for Ukrainian River Basins With an Interactive Web Interface"
+    }
+  ],
+  "books": [
+    {
+      "id": "https://nikoriak.dev/python-fundamentals/#book",
+      "url": "https://nikoriak.dev/python-fundamentals/",
+      "title": "Основи Python"
+    },
+    {
+      "id": "https://nikoriak.dev/data-science-visualization/#book",
+      "url": "https://nikoriak.dev/data-science-visualization/",
+      "title": "Data Science і візуалізація: від pandas до дашборда на Dash"
+    },
+    {
+      "id": "https://nikoriak.dev/notes_chat_app/#book",
+      "url": "https://nikoriak.dev/notes_chat_app/",
+      "title": "Notes Chat App — книга Django"
+    },
+    {
+      "id": "https://nikoriak.dev/notes_chat_app/en/#book",
+      "url": "https://nikoriak.dev/notes_chat_app/en/",
+      "title": "Notes Chat App — Django book"
+    },
+    {
+      "id": "https://nikoriak.dev/news_hub/#book",
+      "url": "https://nikoriak.dev/news_hub/",
+      "title": "News Hub — книга про FastAPI"
+    }
+  ]
+}
