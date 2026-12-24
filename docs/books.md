@@ -30,7 +30,7 @@ hide:
         <span class="font-sans text-xl font-extrabold leading-[1.1] tracking-tight">Django<br>Engineering</span>
         <span class="flex flex-col gap-0.5"><span class="font-sans text-[0.65rem] font-semibold">Viktor Nikoriak</span><span class="font-sans text-[0.55rem] opacity-75">Nikoriak DevBooks</span></span>
       </a>
-      <p class="m-0 font-sans text-xs font-semibold text-ink-soft">Notes Chat App</p>
+      <p class="m-0 font-sans text-xs font-semibold text-ink-soft">Notes Chat App — книга Django<br><span lang="en">Notes Chat App — Django book</span></p>
       <p class="m-0 mt-1 mb-3 font-sans text-sm leading-relaxed text-ink">Нотатки з груповим чатом від HTTP до production: ORM, форми, сервіси, REST API, WebSocket, Celery, Docker.</p>
       <p class="m-0 mt-auto flex flex-wrap items-center gap-4 font-sans text-xs font-bold"><a class="rounded-full px-4 py-1.5 text-white no-underline hover:opacity-90" style="background:#1f9457" href="/notes_chat_app/">Читати</a><a class="text-ink-soft no-underline hover:underline" href="/notes_chat_app/en/">English</a><a class="text-ink-soft no-underline hover:underline" href="https://github.com/NikoriakViktor/notes_chat_app">GitHub</a></p>
     </article>
@@ -40,7 +40,7 @@ hide:
         <span class="font-sans text-xl font-extrabold leading-[1.1] tracking-tight">FastAPI<br>Engineering</span>
         <span class="flex flex-col gap-0.5"><span class="font-sans text-[0.65rem] font-semibold">Viktor Nikoriak</span><span class="font-sans text-[0.55rem] opacity-75">Nikoriak DevBooks</span></span>
       </a>
-      <p class="m-0 font-sans text-xs font-semibold text-ink-soft">News Hub</p>
+      <p class="m-0 font-sans text-xs font-semibold text-ink-soft">News Hub — книга про FastAPI</p>
       <p class="m-0 mt-1 mb-3 font-sans text-sm leading-relaxed text-ink">Новинний агрегатор за 12 кроків: Pydantic, SQLAlchemy async, Redis, тести, LLM, безпека, Compose і CI/CD.</p>
       <p class="m-0 mt-auto flex flex-wrap items-center gap-4 font-sans text-xs font-bold"><a class="rounded-full px-4 py-1.5 text-white no-underline hover:opacity-90" style="background:#6157d6" href="/news_hub/">Читати</a><a class="text-ink-soft no-underline hover:underline" href="https://github.com/NikoriakViktor/news_hub">GitHub</a></p>
     </article>
@@ -50,7 +50,7 @@ hide:
         <span class="font-sans text-xl font-extrabold leading-[1.1] tracking-tight">Data Science<br>&amp; Visualization</span>
         <span class="flex flex-col gap-0.5"><span class="font-sans text-[0.65rem] font-semibold">Viktor Nikoriak</span><span class="font-sans text-[0.55rem] opacity-75">Nikoriak DevBooks</span></span>
       </a>
-      <p class="m-0 font-sans text-xs font-semibold text-ink-soft">Data Science і візуалізація</p>
+      <p class="m-0 font-sans text-xs font-semibold text-ink-soft">Data Science і візуалізація: від pandas до дашборда на Dash</p>
       <p class="m-0 mt-1 mb-3 font-sans text-sm leading-relaxed text-ink">Аналіз відкритих даних: Pandas, Matplotlib, Seaborn, Plotly, DuckDB, Streamlit і Dash.</p>
       <p class="m-0 mt-auto flex flex-wrap items-center gap-4 font-sans text-xs font-bold"><a class="rounded-full px-4 py-1.5 text-white no-underline hover:opacity-90" style="background:#c98a26" href="/data-science-visualization/">Читати</a><a class="text-ink-soft no-underline hover:underline" href="https://github.com/NikoriakViktor/data-science-visualization">GitHub</a></p>
     </article>

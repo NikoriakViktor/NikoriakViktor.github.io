@@ -7,27 +7,31 @@ Zensical does not run mkdocs-static-i18n, so the two languages are two plain pro
 3. Language switch: on every page the "Українська" / "English" items of the header menu and the
    <link rel="alternate" hreflang> tags in <head> point at the same page in each language (or at that
    language's home page when there is no counterpart), so search engines pair the right translations.
+4. JSON-LD of the brand graph goes into <head> and is checked against the visible page (tools/brand_graph.py).
+5. Sitemaps get <lastmod>: the date of the last commit of each page's source.
 
 Both passes run with --strict. Usage (from anywhere):  python tools/build_site.py
 Fallback without Zensical: mkdocs build --strict -f mkdocs.yml && mkdocs build --strict -f mkdocs.en.yml
-(the language switch then always leads to the other language's home page).
+(then without steps 3-5: the language switch leads to the other language's home page, no JSON-LD, no <lastmod>).
 """
 
 from __future__ import annotations
 
-import json
+import os
 import re
-from html.parser import HTMLParser
 import shutil
 import subprocess
 import sys
+from datetime import datetime, timezone
 from pathlib import Path
+
+from brand_graph import SITE_URL, verify, write_graph
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = ROOT / "site"
 EN = "en"
 PASSES = ("mkdocs.yml", "mkdocs.en.yml")  # order matters: the first pass cleans the whole site/
-REQUIRED = ("CNAME", "robots.txt", "sitemap.xml", f"{EN}/sitemap.xml", "assets/devbooks.css")
+REQUIRED = ("CNAME", "robots.txt", "sitemap.xml", "sitemap_index.xml", f"{EN}/sitemap.xml", "assets/devbooks.css")
 
 
 def zensical() -> str:
@@ -46,7 +50,6 @@ def build(config: str) -> None:
 
 SELECT_LINK = re.compile(r'<a href="[^"]*" hreflang="(uk|en)" class="md-select__link">')
 ALTERNATE = re.compile(r'<link rel="alternate" href="[^"]*" hreflang="(uk|en)">')
-SITE_URL = "https://nikoriak.dev/"
 
 
 def url_of(page: str) -> str:
@@ -81,68 +84,61 @@ def link_languages() -> None:
             html.write_text(new, encoding="utf-8")
 
 
-PERSON_ID = "https://nikoriak.dev/about/#person"
-GEO = "https://geohydroai.org"
-CASES = (
-    "dem-accuracy-ukraine", "hand-yablunytsia", "hand-ukraine",
-    "ffpi-ukraine", "urban-heat-chernivtsi", "weather-europe",
-)
+def git_date(file: Path) -> str | None:
+    """When the page's source last changed: the time of its last commit. None if git cannot tell (a new or untracked file,
+    a shallow clone, where every file seems to come from the newest commit): then no date is given, never the build day."""
+    def git(*args: str) -> str:
+        done = subprocess.run(["git", *args], cwd=ROOT, capture_output=True, text=True)
+        return done.stdout.strip() if done.returncode == 0 else ""
+
+    if git("rev-parse", "--is-shallow-repository") != "false":
+        return None
+    return git("log", "-1", "--format=%cI", "--", str(file.relative_to(ROOT))) or None
 
 
-class PublicPage(HTMLParser):
-    def __init__(self, html: str) -> None:
-        super().__init__()
-        self.links: set[str] = set()
-        self.graph: list[dict] = []
-        self.in_json = False
-        self.json_parts: list[str] = []
-        self.feed(html)
-
-    def handle_starttag(self, tag, attrs):
-        attrs = dict(attrs)
-        if tag == "a" and "href" in attrs:
-            self.links.add(attrs["href"])
-        if tag == "script" and attrs.get("type") == "application/ld+json":
-            self.in_json = True
-            self.json_parts = []
-
-    def handle_data(self, data):
-        if self.in_json:
-            self.json_parts.append(data)
-
-    def handle_endtag(self, tag):
-        if tag == "script" and self.in_json:
-            data = json.loads("".join(self.json_parts))
-            self.graph.extend(data.get("@graph", [data]) if isinstance(data, dict) else data)
-            self.in_json = False
+LOC = re.compile(r"<loc>([^<]+)</loc>")
 
 
-def verify_public_brand() -> None:
-    """Check the actual built HTML in both languages, not just Markdown sources."""
-    for lang, base in (("uk", SITE), ("en", SITE / EN)):
-        suffix = "/en" if lang == "en" else ""
-        work = GEO + "/about/viktor-nikoriak" + ("?lang=en" if lang == "en" else "") + "#work"
-        catalogue = GEO + "/research/cases" + suffix
-        for path in ("index.html", "about/index.html", "projects/index.html"):
-            page = PublicPage((base / path).read_text(encoding="utf-8"))
-            required = {work, catalogue}
-            if path.startswith("projects/"):
-                required.update(GEO + "/research/" + slug + suffix for slug in CASES)
-            if not required <= page.links:
-                raise RuntimeError(f"{lang}/{path}: missing public links {required - page.links}")
-            if path.startswith("projects/"):
-                continue
-            person = next((node for node in page.graph if node.get("@id") == PERSON_ID), {})
-            org = next((node for node in page.graph if node.get("@id") == GEO + "/#organization"), {})
-            if (person.get("@type") != "Person" or
-                GEO + "/about/viktor-nikoriak" not in person.get("sameAs", []) or
-                org.get("founder") != {"@id": PERSON_ID}):
-                raise RuntimeError(f"{lang}/{path}: inconsistent public identity graph")
-            if path.startswith("about/") and not any(
-                node.get("@type") == "ProfilePage" and node.get("mainEntity") == {"@id": PERSON_ID}
-                for node in page.graph
-            ):
-                raise RuntimeError(f"{lang}/{path}: missing ProfilePage entity")
+def date_sitemaps() -> None:
+    """<lastmod> for every page of both sitemaps, and for these two sitemaps in sitemap_index.xml (the newest page in each).
+    The books' sitemaps are built in their own repositories: no date for them here."""
+    newest: dict[str, str] = {}
+    for lang, base, docs in (("uk", SITE_URL, "docs"), ("en", f"{SITE_URL}{EN}/", "docs_en")):
+        file = SITE / ("" if lang == "uk" else EN) / "sitemap.xml"
+        dates: list[str] = []
+
+        def dated(match: re.Match) -> str:
+            name = match.group(1).removeprefix(base).strip("/") or "index"
+            source = ROOT / docs / f"{name}.md"
+            if not source.exists():
+                sys.exit(f"{file}: no source page for {match.group(1)}")
+            date = git_date(source)
+            if not date:
+                if os.environ.get("CI"):
+                    sys.exit(f"{source}: no commit date (the checkout needs fetch-depth: 0)")
+                print(f"no commit date, no <lastmod>: {source.relative_to(ROOT)}")
+                return match.group(0)
+            if datetime.fromisoformat(date) > datetime.now(timezone.utc):
+                sys.exit(f"{source}: its commit date {date} is in the future")
+            dates.append(date)
+            return f"{match.group(0)}<lastmod>{date}</lastmod>"
+
+        file.write_text(LOC.sub(dated, file.read_text(encoding="utf-8")), encoding="utf-8")
+        if dates:
+            newest[f"{base}sitemap.xml"] = max(dates, key=datetime.fromisoformat)
+
+    index = SITE / "sitemap_index.xml"
+    text = index.read_text(encoding="utf-8")
+    listed = LOC.findall(text)
+    robots = re.findall(r"^Sitemap: (\S+)$", (SITE / "robots.txt").read_text(encoding="utf-8"), re.M)
+    if sorted(robots) != sorted([f"{SITE_URL}sitemap_index.xml", *listed]) or not set(newest) <= set(listed):
+        sys.exit("robots.txt and sitemap_index.xml name different sitemaps")
+
+    def dated_map(match: re.Match) -> str:
+        date = newest.get(match.group(1))
+        return match.group(0) + (f"<lastmod>{date}</lastmod>" if date else "")
+
+    index.write_text(LOC.sub(dated_map, text), encoding="utf-8")
 
 
 def main() -> None:
@@ -150,7 +146,9 @@ def main() -> None:
     for config in PASSES:
         build(config)
     link_languages()
-    verify_public_brand()
+    write_graph(SITE)
+    verify(SITE)
+    date_sitemaps()
     missing = [name for name in REQUIRED if not (SITE / name).exists()]
     if missing:
         sys.exit(f"missing in site/: {', '.join(missing)}")
