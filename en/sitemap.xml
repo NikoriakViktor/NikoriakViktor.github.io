@@ -1,21 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
       <url>
-        <loc>https://nikoriak.dev/en/</loc>
+        <loc>https://nikoriak.dev/en/</loc><lastmod>2026-12-21T22:24:31+02:00</lastmod>
       </url>
       <url>
-        <loc>https://nikoriak.dev/en/about/</loc>
+        <loc>https://nikoriak.dev/en/about/</loc><lastmod>2026-12-24T07:08:34Z</lastmod>
       </url>
       <url>
-        <loc>https://nikoriak.dev/en/books/</loc>
+        <loc>https://nikoriak.dev/en/books/</loc><lastmod>2026-12-24T07:08:34Z</lastmod>
       </url>
       <url>
-        <loc>https://nikoriak.dev/en/cite/</loc>
+        <loc>https://nikoriak.dev/en/cite/</loc><lastmod>2026-12-20T14:18:14Z</lastmod>
       </url>
       <url>
-        <loc>https://nikoriak.dev/en/contact/</loc>
+        <loc>https://nikoriak.dev/en/contact/</loc><lastmod>2026-12-24T07:08:34Z</lastmod>
       </url>
       <url>
-        <loc>https://nikoriak.dev/en/projects/</loc>
+        <loc>https://nikoriak.dev/en/projects/</loc><lastmod>2026-12-24T07:08:34Z</lastmod>
       </url>
 </urlset>
