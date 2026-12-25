@@ -92,6 +92,15 @@
         "en": "Weather",
         "de": "Wetter"
       }
+    },
+    {
+      "key": "knowledge",
+      "id": "https://geohydroai.org/research/cases#topic-knowledge",
+      "name": {
+        "uk": "Граф знань і GeoAI-асистент",
+        "en": "Knowledge graph and GeoAI assistant",
+        "de": "Wissensgraph und GeoAI-Assistent"
+      }
     }
   ],
   "cases": [
@@ -144,6 +153,14 @@
       }
     },
     {
+      "slug": "soil-erosion-ukraine",
+      "topic": "terrain",
+      "title": {
+        "uk": "Водна ерозія ґрунтів України: RUSLE та індекс MUSLE",
+        "en": "Soil erosion by water in Ukraine: RUSLE and the MUSLE index"
+      }
+    },
+    {
       "slug": "river-atlas-ukraine",
       "topic": "rivers",
       "title": {
@@ -168,11 +185,27 @@
       }
     },
     {
+      "slug": "climate-water-ukraine",
+      "topic": "rivers",
+      "title": {
+        "uk": "Зміна клімату й водні ресурси України: маловоддя та ерозія до 2100 року",
+        "en": "Climate change and the water resources of Ukraine: low flow and erosion to 2100"
+      }
+    },
+    {
       "slug": "surface-water-ukraine",
       "topic": "water-satellites",
       "title": {
         "uk": "Поверхнева вода України за Sentinel-2: місяці, сезони, роки",
         "en": "Surface water of Ukraine from Sentinel-2 by month and year"
+      }
+    },
+    {
+      "slug": "land-cover-ukraine",
+      "topic": "water-satellites",
+      "title": {
+        "uk": "Земний покрив річкових басейнів України, 2017–2025",
+        "en": "Land cover of Ukraine’s river basins, 2017–2025"
       }
     },
     {
@@ -197,6 +230,22 @@
       "title": {
         "uk": "Карта погоди Європи: як простежити зону опадів над Україною",
         "en": "Weather map of Europe: tracking a rain band towards Ukraine"
+      }
+    },
+    {
+      "slug": "knowledge-graph",
+      "topic": "knowledge",
+      "title": {
+        "uk": "Граф знань про паводки й гідрологію: 6139 наукових статей в одній мережі",
+        "en": "A knowledge graph of floods and hydrology: 6,139 papers in one network"
+      }
+    },
+    {
+      "slug": "geoai-assistant",
+      "topic": "knowledge",
+      "title": {
+        "uk": "GeoAI-асистент: відповіді за науковими статтями в чотирьох режимах",
+        "en": "GeoAI assistant: answers from research papers in four modes"
       }
     }
   ],
