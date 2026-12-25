@@ -40,7 +40,7 @@ hide:
         <span class="font-sans text-xl font-extrabold leading-[1.1] tracking-tight">FastAPI<br>Engineering</span>
         <span class="flex flex-col gap-0.5"><span class="font-sans text-[0.65rem] font-semibold">Viktor Nikoriak</span><span class="font-sans text-[0.55rem] opacity-75">Nikoriak DevBooks</span></span>
       </a>
-      <p class="m-0 font-sans text-xs font-semibold text-ink-soft">News Hub — книга про FastAPI</p>
+      <p class="m-0 font-sans text-xs font-semibold text-ink-soft">News Hub — книга про FastAPI<br><span lang="en">News Hub — a FastAPI book</span></p>
       <p class="m-0 mt-1 mb-3 font-sans text-sm leading-relaxed text-ink">Новинний агрегатор за 12 кроків: Pydantic, SQLAlchemy async, Redis, тести, LLM, безпека, Compose і CI/CD.</p>
       <p class="m-0 mt-auto flex flex-wrap items-center gap-4 font-sans text-xs font-bold"><a class="rounded-full px-4 py-1.5 text-white no-underline hover:opacity-90" style="background:#6157d6" href="/news_hub/">Читати</a><a class="text-ink-soft no-underline hover:underline" href="/news_hub/en/">English</a><a class="text-ink-soft no-underline hover:underline" href="https://github.com/NikoriakViktor/news_hub">GitHub</a></p>
     </article>
@@ -60,7 +60,7 @@ hide:
         <span class="font-sans text-xl font-extrabold leading-[1.1] tracking-tight">Architecture<br>&amp; Patterns</span>
         <span class="flex flex-col gap-0.5"><span class="font-sans text-[0.65rem] font-semibold">Viktor Nikoriak</span><span class="font-sans text-[0.55rem] opacity-75">Nikoriak DevBooks</span></span>
       </a>
-      <p class="m-0 font-sans text-xs font-semibold text-ink-soft">Архітектура і патерни на Python</p>
+      <p class="m-0 font-sans text-xs font-semibold text-ink-soft">Архітектура і патерни на Python<br><span lang="en">Architecture and Patterns in Python</span></p>
       <p class="m-0 mt-1 mb-3 font-sans text-sm leading-relaxed text-ink">Один сервіс доставки від заплутаної функції до ясних шарів: чиста архітектура, SOLID, UML, 23 патерни GoF і рефакторинг.</p>
       <p class="m-0 mt-auto flex flex-wrap items-center gap-4 font-sans text-xs font-bold"><a class="rounded-full px-4 py-1.5 text-white no-underline hover:opacity-90" style="background:#b23a48" href="/python-architecture-patterns/">Читати</a><a class="text-ink-soft no-underline hover:underline" href="/python-architecture-patterns/en/">English</a><a class="text-ink-soft no-underline hover:underline" href="https://github.com/NikoriakViktor/python-architecture-patterns">GitHub</a></p>
     </article>

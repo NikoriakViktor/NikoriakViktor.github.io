@@ -60,7 +60,7 @@ hide:
         <span class="font-sans text-xl font-extrabold leading-[1.1] tracking-tight">Architecture<br>&amp; Patterns</span>
         <span class="flex flex-col gap-0.5"><span class="font-sans text-[0.65rem] font-semibold">Viktor Nikoriak</span><span class="font-sans text-[0.55rem] opacity-75">Nikoriak DevBooks</span></span>
       </a>
-      <p class="m-0 font-sans text-xs font-semibold text-ink-soft">Architecture and Patterns in Python</p>
+      <p class="m-0 font-sans text-xs font-semibold text-ink-soft">Architecture and Patterns in Python<br><span lang="uk">Архітектура і патерни на Python</span></p>
       <p class="m-0 mt-1 mb-3 font-sans text-sm leading-relaxed text-ink">One delivery service from a tangled function to clear layers: clean architecture, SOLID, UML, the 23 GoF patterns and refactoring.</p>
       <p class="m-0 mt-auto flex flex-wrap items-center gap-4 font-sans text-xs font-bold"><a class="rounded-full px-4 py-1.5 text-white no-underline hover:opacity-90" style="background:#b23a48" href="/python-architecture-patterns/en/">Read</a><a class="text-ink-soft no-underline hover:underline" href="/python-architecture-patterns/">Ukrainian</a><a class="text-ink-soft no-underline hover:underline" href="https://github.com/NikoriakViktor/python-architecture-patterns">GitHub</a></p>
     </article>
