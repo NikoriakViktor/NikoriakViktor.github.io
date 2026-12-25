@@ -135,14 +135,14 @@ hide:
       <p class="m-0 mt-auto flex flex-wrap items-center gap-4 font-sans text-xs font-bold"><a class="rounded-full px-4 py-1.5 text-white no-underline hover:opacity-90" style="background:#1f9457" href="/notes_chat_app/en/">Read</a><a class="text-ink-soft no-underline hover:underline" href="/notes_chat_app/">Ukrainian</a><a class="text-ink-soft no-underline hover:underline" href="https://github.com/NikoriakViktor/notes_chat_app">GitHub</a></p>
     </article>
     <article class="flex flex-col items-start">
-      <a href="/news_hub/" class="book-cover relative mb-5 flex aspect-[3/4] w-full max-w-[15rem] flex-col justify-between overflow-hidden rounded-r-lg rounded-l-sm p-5 pl-7 text-white no-underline" style="background:linear-gradient(160deg,#6157d6,#3b2fa8)">
+      <a href="/news_hub/en/" class="book-cover relative mb-5 flex aspect-[3/4] w-full max-w-[15rem] flex-col justify-between overflow-hidden rounded-r-lg rounded-l-sm p-5 pl-7 text-white no-underline" style="background:linear-gradient(160deg,#6157d6,#3b2fa8)">
         <span class="font-mono text-[0.6rem] opacity-70">@app.get()</span>
         <span class="font-sans text-xl font-extrabold leading-[1.1] tracking-tight">FastAPI<br>Engineering</span>
         <span class="flex flex-col gap-0.5"><span class="font-sans text-[0.65rem] font-semibold">Viktor Nikoriak</span><span class="font-sans text-[0.55rem] opacity-75">Nikoriak DevBooks</span></span>
       </a>
-      <p class="m-0 font-sans text-xs font-semibold text-ink-soft">News Hub, in Ukrainian</p>
+      <p class="m-0 font-sans text-xs font-semibold text-ink-soft">News Hub, in English and Ukrainian</p>
       <p class="m-0 mt-1 mb-3 font-sans text-sm leading-relaxed text-ink">A news aggregator in 12 steps: Pydantic, async SQLAlchemy, Redis, tests, LLMs, security, Compose and CI/CD.</p>
-      <p class="m-0 mt-auto flex flex-wrap items-center gap-4 font-sans text-xs font-bold"><a class="rounded-full px-4 py-1.5 text-white no-underline hover:opacity-90" style="background:#6157d6" href="/news_hub/">Read</a><a class="text-ink-soft no-underline hover:underline" href="https://github.com/NikoriakViktor/news_hub">GitHub</a></p>
+      <p class="m-0 mt-auto flex flex-wrap items-center gap-4 font-sans text-xs font-bold"><a class="rounded-full px-4 py-1.5 text-white no-underline hover:opacity-90" style="background:#6157d6" href="/news_hub/en/">Read</a><a class="text-ink-soft no-underline hover:underline" href="/news_hub/">Ukrainian</a><a class="text-ink-soft no-underline hover:underline" href="https://github.com/NikoriakViktor/news_hub">GitHub</a></p>
     </article>
     <article class="flex flex-col items-start">
       <a href="/data-science-visualization/" class="book-cover relative mb-5 flex aspect-[3/4] w-full max-w-[15rem] flex-col justify-between overflow-hidden rounded-r-lg rounded-l-sm p-5 pl-7 text-white no-underline" style="background:linear-gradient(160deg,#c98a26,#8a540f)">
