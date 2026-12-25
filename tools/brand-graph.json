@@ -240,6 +240,21 @@
       "id": "https://nikoriak.dev/news_hub/#book",
       "url": "https://nikoriak.dev/news_hub/",
       "title": "News Hub — книга про FastAPI"
+    },
+    {
+      "id": "https://nikoriak.dev/news_hub/en/#book",
+      "url": "https://nikoriak.dev/news_hub/en/",
+      "title": "News Hub — a FastAPI book"
+    },
+    {
+      "id": "https://nikoriak.dev/python-architecture-patterns/#book",
+      "url": "https://nikoriak.dev/python-architecture-patterns/",
+      "title": "Архітектура і патерни на Python"
+    },
+    {
+      "id": "https://nikoriak.dev/python-architecture-patterns/en/#book",
+      "url": "https://nikoriak.dev/python-architecture-patterns/en/",
+      "title": "Architecture and Patterns in Python"
     }
   ]
 }
