@@ -13,7 +13,7 @@ hide:
 </section>
 
 <section class="mb-16" aria-label="Книги">
-  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-8 gap-y-12">
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-12">
     <article class="flex flex-col items-start">
       <a href="/python-fundamentals/" class="book-cover relative mb-5 flex aspect-[3/4] w-full max-w-[15rem] flex-col justify-between overflow-hidden rounded-r-lg rounded-l-sm p-5 pl-7 text-white no-underline" style="background:linear-gradient(160deg,#2f6df0,#1f4fb8)">
         <span class="font-mono text-[0.6rem] opacity-70">>>> print()</span>
@@ -54,6 +54,16 @@ hide:
       <p class="m-0 mt-1 mb-3 font-sans text-sm leading-relaxed text-ink">Аналіз відкритих даних: Pandas, Matplotlib, Seaborn, Plotly, DuckDB, Streamlit і Dash.</p>
       <p class="m-0 mt-auto flex flex-wrap items-center gap-4 font-sans text-xs font-bold"><a class="rounded-full px-4 py-1.5 text-white no-underline hover:opacity-90" style="background:#c98a26" href="/data-science-visualization/">Читати</a><a class="text-ink-soft no-underline hover:underline" href="https://github.com/NikoriakViktor/data-science-visualization">GitHub</a></p>
     </article>
+    <article class="flex flex-col items-start">
+      <a href="/python-architecture-patterns/" class="book-cover relative mb-5 flex aspect-[3/4] w-full max-w-[15rem] flex-col justify-between overflow-hidden rounded-r-lg rounded-l-sm p-5 pl-7 text-white no-underline" style="background:linear-gradient(160deg,#c2414f,#7a1f35)">
+        <span class="font-mono text-[0.6rem] opacity-70">class Port(ABC)</span>
+        <span class="font-sans text-xl font-extrabold leading-[1.1] tracking-tight">Architecture<br>&amp; Patterns</span>
+        <span class="flex flex-col gap-0.5"><span class="font-sans text-[0.65rem] font-semibold">Viktor Nikoriak</span><span class="font-sans text-[0.55rem] opacity-75">Nikoriak DevBooks</span></span>
+      </a>
+      <p class="m-0 font-sans text-xs font-semibold text-ink-soft">Архітектура і патерни на Python</p>
+      <p class="m-0 mt-1 mb-3 font-sans text-sm leading-relaxed text-ink">Один сервіс доставки від заплутаної функції до ясних шарів: чиста архітектура, SOLID, UML, 23 патерни GoF і рефакторинг.</p>
+      <p class="m-0 mt-auto flex flex-wrap items-center gap-4 font-sans text-xs font-bold"><a class="rounded-full px-4 py-1.5 text-white no-underline hover:opacity-90" style="background:#b23a48" href="/python-architecture-patterns/">Читати</a><a class="text-ink-soft no-underline hover:underline" href="/python-architecture-patterns/en/">English</a><a class="text-ink-soft no-underline hover:underline" href="https://github.com/NikoriakViktor/python-architecture-patterns">GitHub</a></p>
+    </article>
   </div>
 </section>
 
@@ -91,17 +101,18 @@ hide:
 <section class="mb-14 grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.3fr)] gap-10 items-center" aria-labelledby="start">
   <div class="max-w-md">
     <h2 id="start" class="font-sans text-xl font-extrabold text-ink mt-0 mb-3">З чого почати</h2>
-    <p class="font-sans text-sm leading-relaxed text-ink-soft m-0">Новачкам — з Python Fundamentals. Далі веб: Django Engineering, потім FastAPI Engineering. Або дані: Data Science &amp; Visualization. Блоки на схемі клікабельні.</p>
+    <p class="font-sans text-sm leading-relaxed text-ink-soft m-0">Новачкам — з Python Fundamentals. Далі веб: Django Engineering, потім FastAPI Engineering. Або дані: Data Science &amp; Visualization. Коли проєкт стає важко змінювати, відкрий Architecture &amp; Patterns. Стрілки показують, що читати далі. Блоки на схемі клікабельні.</p>
   </div>
   <figure class="w-full max-w-none dot-board rounded-2xl border border-grid p-4 sm:p-6 m-0">
     <div class="relative">
     <svg viewBox="0 0 520 360" role="img" aria-labelledby="map-title" class="w-full h-auto font-sans">
-      <title id="map-title">Порядок читання: Python Fundamentals, далі Django Engineering або Data Science, після Django — FastAPI Engineering</title>
+      <title id="map-title">Порядок читання: Python Fundamentals, далі Django Engineering або Data Science, після Django — FastAPI Engineering; Architecture &amp; Patterns після основ Python</title>
       <defs>
         <marker id="arw" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a5cf0"/></marker>
       </defs>
       <path class="flow-edge" d="M 225 92 C 225 130 130 120 130 156" fill="none" stroke="#8a5cf0" stroke-width="3" marker-end="url(#arw)"/>
       <path class="flow-edge" d="M 295 92 C 295 130 390 120 390 156" fill="none" stroke="#8a5cf0" stroke-width="3" marker-end="url(#arw)"/>
+      <path class="flow-edge" d="M 260 92 L 260 236 C 260 268 390 246 390 284" fill="none" stroke="#8a5cf0" stroke-width="3" marker-end="url(#arw)"/>
       <path class="flow-edge" d="M 130 222 L 130 284" fill="none" stroke="#8a5cf0" stroke-width="3" marker-end="url(#arw)"/>
 
       <g class="map-node">
@@ -124,13 +135,17 @@ hide:
         <text x="130" y="316" text-anchor="middle" font-size="17" font-weight="800" fill="#1f2430">FastAPI Engineering</text>
         <text x="130" y="337" text-anchor="middle" font-size="12" fill="#54607a">API до production</text>
       </g>
-      <text x="290" y="318" font-size="12.5" fill="#54607a">Стрілки показують, з чого</text>
-      <text x="290" y="336" font-size="12.5" fill="#54607a">почати і що читати далі</text>
+      <g class="map-node">
+        <rect x="285" y="288" width="210" height="64" rx="14" fill="#fdebed" stroke="#b23a48" stroke-width="2.5"/>
+        <text x="390" y="316" text-anchor="middle" font-size="16" font-weight="800" fill="#1f2430">Architecture &amp; Patterns</text>
+        <text x="390" y="337" text-anchor="middle" font-size="12" fill="#54607a">шари, SOLID, GoF</text>
+      </g>
     </svg>
     <a class="map-link" href="/python-fundamentals/" style="left:29.81%;top:7.78%" aria-label="Python Fundamentals"></a>
     <a class="map-link" href="/notes_chat_app/" style="left:4.81%;top:43.89%" aria-label="Django Engineering"></a>
     <a class="map-link" href="/data-science-visualization/" style="left:54.81%;top:43.89%" aria-label="Data Science & Visualization"></a>
     <a class="map-link" href="/news_hub/" style="left:4.81%;top:80%" aria-label="FastAPI Engineering"></a>
+    <a class="map-link" href="/python-architecture-patterns/" style="left:54.81%;top:80%" aria-label="Architecture & Patterns"></a>
     </div>
   </figure>
 </section>

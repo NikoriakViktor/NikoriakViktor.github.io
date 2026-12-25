@@ -9,6 +9,7 @@
 | Основи Python | [/python-fundamentals/](https://nikoriak.dev/python-fundamentals/) | [python-fundamentals](https://github.com/NikoriakViktor/python-fundamentals) |
 | Data Science і візуалізація | [/data-science-visualization/](https://nikoriak.dev/data-science-visualization/) | [data-science-visualization](https://github.com/NikoriakViktor/data-science-visualization) |
 | Notes Chat App — книга Django | [/notes_chat_app/](https://nikoriak.dev/notes_chat_app/) | [notes_chat_app](https://github.com/NikoriakViktor/notes_chat_app) |
+| Архітектура і патерни на Python | [/python-architecture-patterns/](https://nikoriak.dev/python-architecture-patterns/) | [python-architecture-patterns](https://github.com/NikoriakViktor/python-architecture-patterns) |
 | News Hub — книга про FastAPI | [/news_hub/](https://nikoriak.dev/news_hub/) | [news_hub](https://github.com/NikoriakViktor/news_hub) |
 
 Структура: `docs/` + `mkdocs.yml` — українська версія (корінь сайту, тут же `CNAME` і `robots.txt`);
