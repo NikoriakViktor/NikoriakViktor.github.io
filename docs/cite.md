@@ -22,3 +22,5 @@ description: "Як цитувати відкриті книги Віктора �
 
 - Nikoriak, V. (2026). *Python Fundamentals*. https://nikoriak.dev/python-fundamentals/en/
 - Nikoriak, V. (2026). *Notes Chat App — Django book*. https://nikoriak.dev/notes_chat_app/en/
+- Nikoriak, V. (2026). *News Hub — a FastAPI book*. https://nikoriak.dev/news_hub/en/
+- Nikoriak, V. (2026). *Architecture and Patterns in Python*. https://nikoriak.dev/python-architecture-patterns/en/
