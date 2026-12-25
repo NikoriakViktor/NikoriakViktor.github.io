@@ -8,7 +8,7 @@ hide:
 
 <section class="mt-2 mb-14 max-w-2xl">
   <h1 class="font-sans text-4xl sm:text-5xl font-extrabold tracking-tight text-ink leading-[1.02] m-0 mb-5">Nikoriak DevBooks</h1>
-  <p class="font-sans text-base leading-relaxed text-ink-soft m-0 mb-4">Open technical books, written in Ukrainian; the Python, Django and Architecture books also have English editions. Each one goes from the first line of code to a working project with tests and Docker, and clickable data-flow diagrams show what happens to a request at every step.</p>
+  <p class="font-sans text-base leading-relaxed text-ink-soft m-0 mb-4">Open technical books, written in Ukrainian; the Python, Django, FastAPI and Architecture books also have English editions. Each one goes from the first line of code to a working project with tests and Docker, and clickable data-flow diagrams show what happens to a request at every step.</p>
   <p class="font-sans text-xs text-ink-soft m-0">Free. Text under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, code under MIT. <a href="cite/">How to cite</a></p>
 </section>
 
