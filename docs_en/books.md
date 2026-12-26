@@ -8,7 +8,7 @@ hide:
 
 <section class="mt-2 mb-14 max-w-2xl">
   <h1 class="font-sans text-4xl sm:text-5xl font-extrabold tracking-tight text-ink leading-[1.02] m-0 mb-5">Nikoriak DevBooks</h1>
-  <p class="font-sans text-base leading-relaxed text-ink-soft m-0 mb-4">Open technical books, written in Ukrainian; the Python, Django, FastAPI and Architecture books also have English editions. Each one goes from the first line of code to a working project with tests and Docker, and clickable data-flow diagrams show what happens to a request at every step.</p>
+  <p class="font-sans text-base leading-relaxed text-ink-soft m-0 mb-4">Open technical books, free to read in English and Ukrainian. Each one goes from the first line of code to a working project with tests and Docker, and clickable data-flow diagrams show what happens to a request at every step.</p>
   <p class="font-sans text-xs text-ink-soft m-0">Free. Text under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, code under MIT. <a href="cite/">How to cite</a></p>
 </section>
 
@@ -45,14 +45,14 @@ hide:
       <p class="m-0 mt-auto flex flex-wrap items-center gap-4 font-sans text-xs font-bold"><a class="rounded-full px-4 py-1.5 text-white no-underline hover:opacity-90" style="background:#6157d6" href="/news_hub/en/">Read</a><a class="text-ink-soft no-underline hover:underline" href="/news_hub/">Ukrainian</a><a class="text-ink-soft no-underline hover:underline" href="https://github.com/NikoriakViktor/news_hub">GitHub</a></p>
     </article>
     <article class="flex flex-col items-start">
-      <a href="/data-science-visualization/" class="book-cover relative mb-5 flex aspect-[3/4] w-full max-w-[15rem] flex-col justify-between overflow-hidden rounded-r-lg rounded-l-sm p-5 pl-7 text-white no-underline" style="background:linear-gradient(160deg,#c98a26,#8a540f)">
+      <a href="/data-science-visualization/en/" class="book-cover relative mb-5 flex aspect-[3/4] w-full max-w-[15rem] flex-col justify-between overflow-hidden rounded-r-lg rounded-l-sm p-5 pl-7 text-white no-underline" style="background:linear-gradient(160deg,#c98a26,#8a540f)">
         <span class="font-mono text-[0.6rem] opacity-70">df.plot()</span>
         <span class="font-sans text-xl font-extrabold leading-[1.1] tracking-tight">Data Science<br>&amp; Visualization</span>
         <span class="flex flex-col gap-0.5"><span class="font-sans text-[0.65rem] font-semibold">Viktor Nikoriak</span><span class="font-sans text-[0.55rem] opacity-75">Nikoriak DevBooks</span></span>
       </a>
-      <p class="m-0 font-sans text-xs font-semibold text-ink-soft"><span lang="uk">Data Science і візуалізація: від pandas до дашборда на Dash</span><br>Data Science and visualization, in Ukrainian</p>
+      <p class="m-0 font-sans text-xs font-semibold text-ink-soft">Data Science and Visualization: from pandas to a Dash dashboard<br><span lang="uk">Data Science і візуалізація: від pandas до дашборда на Dash</span></p>
       <p class="m-0 mt-1 mb-3 font-sans text-sm leading-relaxed text-ink">Open data about Ukraine: Pandas, Matplotlib, Seaborn, Plotly, DuckDB, Streamlit and Dash.</p>
-      <p class="m-0 mt-auto flex flex-wrap items-center gap-4 font-sans text-xs font-bold"><a class="rounded-full px-4 py-1.5 text-white no-underline hover:opacity-90" style="background:#c98a26" href="/data-science-visualization/">Read</a><a class="text-ink-soft no-underline hover:underline" href="https://github.com/NikoriakViktor/data-science-visualization">GitHub</a></p>
+      <p class="m-0 mt-auto flex flex-wrap items-center gap-4 font-sans text-xs font-bold"><a class="rounded-full px-4 py-1.5 text-white no-underline hover:opacity-90" style="background:#c98a26" href="/data-science-visualization/en/">Read</a><a class="text-ink-soft no-underline hover:underline" href="/data-science-visualization/">Ukrainian</a><a class="text-ink-soft no-underline hover:underline" href="https://github.com/NikoriakViktor/data-science-visualization">GitHub</a></p>
     </article>
     <article class="flex flex-col items-start">
       <a href="/python-architecture-patterns/en/" class="book-cover relative mb-5 flex aspect-[3/4] w-full max-w-[15rem] flex-col justify-between overflow-hidden rounded-r-lg rounded-l-sm p-5 pl-7 text-white no-underline" style="background:linear-gradient(160deg,#c2414f,#7a1f35)">
@@ -69,30 +69,30 @@ hide:
 
 <section class="mb-14" aria-labelledby="data-science-topics">
   <h2 id="data-science-topics" class="font-sans text-xl font-extrabold text-ink mt-0 mb-3">Data Science topics</h2>
-  <p class="font-sans text-sm text-ink-soft m-0 mb-5">Each link opens an existing chapter of the Ukrainian-language book.</p>
+  <p class="font-sans text-sm text-ink-soft m-0 mb-5">Each link opens a chapter of the book.</p>
   <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
     <div class="rounded-2xl border border-grid p-4">
-      <h3 class="font-sans text-base font-extrabold text-ink m-0 mb-2"><a class="text-ink no-underline hover:underline" href="/data-science-visualization/01_pandas_foundation/">Pandas</a></h3>
+      <h3 class="font-sans text-base font-extrabold text-ink m-0 mb-2"><a class="text-ink no-underline hover:underline" href="/data-science-visualization/en/01_pandas_foundation/">Pandas</a></h3>
       <p class="font-sans text-sm leading-relaxed text-ink-soft m-0">Series, DataFrame, CSV, groupby and joins.</p>
     </div>
     <div class="rounded-2xl border border-grid p-4">
-      <h3 class="font-sans text-base font-extrabold text-ink m-0 mb-2"><a class="text-ink no-underline hover:underline" href="/data-science-visualization/intro_duckdb/">DuckDB</a></h3>
+      <h3 class="font-sans text-base font-extrabold text-ink m-0 mb-2"><a class="text-ink no-underline hover:underline" href="/data-science-visualization/en/intro_duckdb/">DuckDB</a></h3>
       <p class="font-sans text-sm leading-relaxed text-ink-soft m-0">Analytical SQL, Parquet and Data Lake architecture.</p>
     </div>
     <div class="rounded-2xl border border-grid p-4">
-      <h3 class="font-sans text-base font-extrabold text-ink m-0 mb-2"><a class="text-ink no-underline hover:underline" href="/data-science-visualization/02_matplotlib/">Matplotlib</a></h3>
+      <h3 class="font-sans text-base font-extrabold text-ink m-0 mb-2"><a class="text-ink no-underline hover:underline" href="/data-science-visualization/en/02_matplotlib/">Matplotlib</a></h3>
       <p class="font-sans text-sm leading-relaxed text-ink-soft m-0">Figure, Axes, plots, histograms and subplots.</p>
     </div>
     <div class="rounded-2xl border border-grid p-4">
-      <h3 class="font-sans text-base font-extrabold text-ink m-0 mb-2"><a class="text-ink no-underline hover:underline" href="/data-science-visualization/03_seaborn_plotly/">Seaborn and Plotly</a></h3>
+      <h3 class="font-sans text-base font-extrabold text-ink m-0 mb-2"><a class="text-ink no-underline hover:underline" href="/data-science-visualization/en/03_seaborn_plotly/">Seaborn and Plotly</a></h3>
       <p class="font-sans text-sm leading-relaxed text-ink-soft m-0">Correlations, distributions and interactive visualization.</p>
     </div>
     <div class="rounded-2xl border border-grid p-4">
-      <h3 class="font-sans text-base font-extrabold text-ink m-0 mb-2"><a class="text-ink no-underline hover:underline" href="/data-science-visualization/dashboards/streamlit/">Streamlit</a></h3>
+      <h3 class="font-sans text-base font-extrabold text-ink m-0 mb-2"><a class="text-ink no-underline hover:underline" href="/data-science-visualization/en/dashboards/streamlit/">Streamlit</a></h3>
       <p class="font-sans text-sm leading-relaxed text-ink-soft m-0">Build a dashboard with filters, state, caching and deployment.</p>
     </div>
     <div class="rounded-2xl border border-grid p-4">
-      <h3 class="font-sans text-base font-extrabold text-ink m-0 mb-2"><a class="text-ink no-underline hover:underline" href="/data-science-visualization/dashboards/dash/">Dash</a></h3>
+      <h3 class="font-sans text-base font-extrabold text-ink m-0 mb-2"><a class="text-ink no-underline hover:underline" href="/data-science-visualization/en/dashboards/dash/">Dash</a></h3>
       <p class="font-sans text-sm leading-relaxed text-ink-soft m-0">Plotly, layout, callbacks, tests and deployment.</p>
     </div>
   </div>
@@ -143,7 +143,7 @@ hide:
     </svg>
     <a class="map-link" href="/python-fundamentals/en/" style="left:29.81%;top:7.78%" aria-label="Python Fundamentals"></a>
     <a class="map-link" href="/notes_chat_app/en/" style="left:4.81%;top:43.89%" aria-label="Django Engineering"></a>
-    <a class="map-link" href="/data-science-visualization/" style="left:54.81%;top:43.89%" aria-label="Data Science & Visualization"></a>
+    <a class="map-link" href="/data-science-visualization/en/" style="left:54.81%;top:43.89%" aria-label="Data Science & Visualization"></a>
     <a class="map-link" href="/news_hub/en/" style="left:4.81%;top:80%" aria-label="FastAPI Engineering"></a>
     <a class="map-link" href="/python-architecture-patterns/en/" style="left:54.81%;top:80%" aria-label="Architecture & Patterns"></a>
     </div>

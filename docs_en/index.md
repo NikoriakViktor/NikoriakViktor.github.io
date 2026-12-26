@@ -145,14 +145,14 @@ hide:
       <p class="m-0 mt-auto flex flex-wrap items-center gap-4 font-sans text-xs font-bold"><a class="rounded-full px-4 py-1.5 text-white no-underline hover:opacity-90" style="background:#6157d6" href="/news_hub/en/">Read</a><a class="text-ink-soft no-underline hover:underline" href="/news_hub/">Ukrainian</a><a class="text-ink-soft no-underline hover:underline" href="https://github.com/NikoriakViktor/news_hub">GitHub</a></p>
     </article>
     <article class="flex flex-col items-start">
-      <a href="/data-science-visualization/" class="book-cover relative mb-5 flex aspect-[3/4] w-full max-w-[15rem] flex-col justify-between overflow-hidden rounded-r-lg rounded-l-sm p-5 pl-7 text-white no-underline" style="background:linear-gradient(160deg,#c98a26,#8a540f)">
+      <a href="/data-science-visualization/en/" class="book-cover relative mb-5 flex aspect-[3/4] w-full max-w-[15rem] flex-col justify-between overflow-hidden rounded-r-lg rounded-l-sm p-5 pl-7 text-white no-underline" style="background:linear-gradient(160deg,#c98a26,#8a540f)">
         <span class="font-mono text-[0.6rem] opacity-70">df.plot()</span>
         <span class="font-sans text-xl font-extrabold leading-[1.1] tracking-tight">Data Science<br>&amp; Visualization</span>
         <span class="flex flex-col gap-0.5"><span class="font-sans text-[0.65rem] font-semibold">Viktor Nikoriak</span><span class="font-sans text-[0.55rem] opacity-75">Nikoriak DevBooks</span></span>
       </a>
-      <p class="m-0 font-sans text-xs font-semibold text-ink-soft">Data Science and visualization, in Ukrainian</p>
+      <p class="m-0 font-sans text-xs font-semibold text-ink-soft">Data Science and Visualization, in English and Ukrainian</p>
       <p class="m-0 mt-1 mb-3 font-sans text-sm leading-relaxed text-ink">Open data about Ukraine: Pandas, Matplotlib, Seaborn, Plotly, DuckDB, Streamlit and Dash.</p>
-      <p class="m-0 mt-auto flex flex-wrap items-center gap-4 font-sans text-xs font-bold"><a class="rounded-full px-4 py-1.5 text-white no-underline hover:opacity-90" style="background:#c98a26" href="/data-science-visualization/">Read</a><a class="text-ink-soft no-underline hover:underline" href="https://github.com/NikoriakViktor/data-science-visualization">GitHub</a><a class="text-ink-soft no-underline hover:underline" href="/en/books/#data-science-topics">Topics</a></p>
+      <p class="m-0 mt-auto flex flex-wrap items-center gap-4 font-sans text-xs font-bold"><a class="rounded-full px-4 py-1.5 text-white no-underline hover:opacity-90" style="background:#c98a26" href="/data-science-visualization/en/">Read</a><a class="text-ink-soft no-underline hover:underline" href="/data-science-visualization/">Ukrainian</a><a class="text-ink-soft no-underline hover:underline" href="https://github.com/NikoriakViktor/data-science-visualization">GitHub</a><a class="text-ink-soft no-underline hover:underline" href="/en/books/#data-science-topics">Topics</a></p>
     </article>
     <article class="flex flex-col items-start">
       <a href="/python-architecture-patterns/en/" class="book-cover relative mb-5 flex aspect-[3/4] w-full max-w-[15rem] flex-col justify-between overflow-hidden rounded-r-lg rounded-l-sm p-5 pl-7 text-white no-underline" style="background:linear-gradient(160deg,#c2414f,#7a1f35)">

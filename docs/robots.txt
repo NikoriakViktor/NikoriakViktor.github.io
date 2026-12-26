@@ -8,6 +8,8 @@ Sitemap: https://nikoriak.dev/python-fundamentals/sitemap.xml
 Sitemap: https://nikoriak.dev/notes_chat_app/sitemap.xml
 Sitemap: https://nikoriak.dev/notes_chat_app/en/sitemap.xml
 Sitemap: https://nikoriak.dev/news_hub/sitemap.xml
+Sitemap: https://nikoriak.dev/news_hub/en/sitemap.xml
 Sitemap: https://nikoriak.dev/data-science-visualization/sitemap.xml
+Sitemap: https://nikoriak.dev/data-science-visualization/en/sitemap.xml
 Sitemap: https://nikoriak.dev/python-architecture-patterns/sitemap.xml
 Sitemap: https://nikoriak.dev/python-architecture-patterns/en/sitemap.xml
