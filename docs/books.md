@@ -50,9 +50,9 @@ hide:
         <span class="font-sans text-xl font-extrabold leading-[1.1] tracking-tight">Data Science<br>&amp; Visualization</span>
         <span class="flex flex-col gap-0.5"><span class="font-sans text-[0.65rem] font-semibold">Viktor Nikoriak</span><span class="font-sans text-[0.55rem] opacity-75">Nikoriak DevBooks</span></span>
       </a>
-      <p class="m-0 font-sans text-xs font-semibold text-ink-soft">Data Science і візуалізація: від pandas до дашборда на Dash</p>
+      <p class="m-0 font-sans text-xs font-semibold text-ink-soft">Data Science і візуалізація: від pandas до дашборда на Dash<br><span lang="en">Data Science and Visualization: from pandas to a Dash dashboard</span></p>
       <p class="m-0 mt-1 mb-3 font-sans text-sm leading-relaxed text-ink">Аналіз відкритих даних: Pandas, Matplotlib, Seaborn, Plotly, DuckDB, Streamlit і Dash.</p>
-      <p class="m-0 mt-auto flex flex-wrap items-center gap-4 font-sans text-xs font-bold"><a class="rounded-full px-4 py-1.5 text-white no-underline hover:opacity-90" style="background:#c98a26" href="/data-science-visualization/">Читати</a><a class="text-ink-soft no-underline hover:underline" href="https://github.com/NikoriakViktor/data-science-visualization">GitHub</a></p>
+      <p class="m-0 mt-auto flex flex-wrap items-center gap-4 font-sans text-xs font-bold"><a class="rounded-full px-4 py-1.5 text-white no-underline hover:opacity-90" style="background:#c98a26" href="/data-science-visualization/">Читати</a><a class="text-ink-soft no-underline hover:underline" href="/data-science-visualization/en/">English</a><a class="text-ink-soft no-underline hover:underline" href="https://github.com/NikoriakViktor/data-science-visualization">GitHub</a></p>
     </article>
     <article class="flex flex-col items-start">
       <a href="/python-architecture-patterns/" class="book-cover relative mb-5 flex aspect-[3/4] w-full max-w-[15rem] flex-col justify-between overflow-hidden rounded-r-lg rounded-l-sm p-5 pl-7 text-white no-underline" style="background:linear-gradient(160deg,#c2414f,#7a1f35)">
