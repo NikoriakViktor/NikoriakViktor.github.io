@@ -6,6 +6,7 @@
       "uk": "Віктор Нікоряк",
       "en": "Viktor Nikoriak"
     },
+    "spellings": ["Victor Nikoriak"],
     "sameAs": [
       "https://geohydroai.org/about/viktor-nikoriak",
       "https://orcid.org/0009-0007-9934-4151",
@@ -185,6 +186,22 @@
       }
     },
     {
+      "slug": "vistula-basin",
+      "topic": "rivers",
+      "title": {
+        "uk": "Вісла: де моделі GloFAS можна вірити, а де ні",
+        "en": "The Vistula: where the GloFAS model can be trusted and where it cannot"
+      }
+    },
+    {
+      "slug": "danube-basin",
+      "topic": "rivers",
+      "title": {
+        "uk": "Дунай: як вода йшла від Австрії до Хорватії у грудні 2026 року",
+        "en": "The Danube: how a rise of water travelled from Austria to Croatia in December 2026"
+      }
+    },
+    {
       "slug": "climate-water-ukraine",
       "topic": "rivers",
       "title": {
@@ -230,6 +247,14 @@
       "title": {
         "uk": "Карта погоди Європи: як простежити зону опадів над Україною",
         "en": "Weather map of Europe: tracking a rain band towards Ukraine"
+      }
+    },
+    {
+      "slug": "precipitation-carpathians",
+      "topic": "weather",
+      "title": {
+        "uk": "Опади в Українських Карпатах: п’ять продуктів проти опадомірів",
+        "en": "Precipitation in the Ukrainian Carpathians: five products against rain gauges"
       }
     },
     {
