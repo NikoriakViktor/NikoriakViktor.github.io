@@ -1,5 +1,5 @@
 ---
-title: Python-розробник і геоінформатик
+title: Гідролог, Python-розробник і геоінформатик
 hide:
   - navigation
   - toc

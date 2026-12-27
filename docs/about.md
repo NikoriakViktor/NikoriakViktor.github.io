@@ -1,6 +1,6 @@
 ---
 description: "Віктор Нікоряк: гідролог, інженер-дослідник УкрГМІ і Python-розробник. Автор п’яти відкритих книг про Python, Django і FastAPI, засновник GeoHydroAI."
-title: Про мене
+title: "Гідролог і Python-розробник"
 hide:
   - navigation
   - toc

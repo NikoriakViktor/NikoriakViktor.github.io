@@ -1,6 +1,6 @@
 ---
 description: "Viktor Nikoriak: hydrologist, research engineer at UHMI and Python developer. Author of five open books about Python, Django and FastAPI, founder of GeoHydroAI."
-title: About
+title: "Hydrologist and Python developer"
 hide:
   - navigation
   - toc

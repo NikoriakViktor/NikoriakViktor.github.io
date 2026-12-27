@@ -25,6 +25,7 @@ PAGES = ("index", "about", "books", "cite", "projects", "contact")
 # What the about page says about the person beyond the shared part; verify() looks for each of these words on the page.
 ABOUT = {
     "uk": {
+        "whoIs": "Український гідролог, інженер-дослідник і аспірант Українського гідрометеорологічного інституту",
         "jobTitle": ["Інженер-дослідник", "Гідролог", "Python-розробник і геоінформатик"],
         "knowsAbout": ["Гідрологія", "Python", "Django", "FastAPI", "Data Science", "LLM", "Графи знань"],
         "city": "Чернівці",
@@ -32,6 +33,7 @@ ABOUT = {
         "alumniOf": "Чернівецький національний університет",
     },
     "en": {
+        "whoIs": "Ukrainian hydrologist, research engineer and PhD researcher at the Ukrainian Hydrometeorological Institute",
         "jobTitle": ["Research engineer", "Hydrologist", "Python developer and GIS specialist"],
         "knowsAbout": ["Hydrology", "Python", "Django", "FastAPI", "Data Science", "LLM", "Knowledge graphs"],
         "city": "Chernivtsi",
@@ -75,7 +77,7 @@ def ref(node_id: str) -> dict:
 def person_stub(lang: str) -> dict:
     name = BRAND["person"]["name"]
     return {
-        "@type": "Person", "@id": PERSON_ID, "name": name[lang], "alternateName": name["uk" if lang == "en" else "en"],
+        "@type": "Person", "@id": PERSON_ID, "name": name[lang], "alternateName": [name["uk" if lang == "en" else "en"], *BRAND["person"]["spellings"]],
         "url": BRAND["person"]["url"],
     }
 
@@ -90,6 +92,7 @@ def person_full(lang: str, description: str) -> dict:
         "image": SITE_URL + "assets/img/viktor-portrait-960.jpg",
         "jobTitle": about["jobTitle"],
         "description": description,
+        "disambiguatingDescription": about["whoIs"],
         "address": {"@type": "PostalAddress", "addressLocality": about["city"], "addressCountry": "UA"},
         "affiliation": {"@type": "Organization", "name": about["affiliation"]},
         "alumniOf": {"@type": "CollegeOrUniversity", "name": about["alumniOf"]},
