@@ -167,6 +167,12 @@ hide:
   </div>
 </section>
 
+<section class="mb-20" aria-labelledby="community">
+  <h2 id="community" class="font-sans text-2xl font-extrabold tracking-tight text-ink m-0 mb-3">Community on Telegram</h2>
+  <p class="font-sans text-base leading-relaxed text-ink m-0 mb-5 max-w-2xl">A channel with news about the books and the site, and a group for questions and chapter discussions. You can also message the author privately.</p>
+  <p class="m-0 flex flex-wrap gap-3 font-sans text-sm font-bold"><a class="cta cta-solid rounded-full px-5 py-2 no-underline" href="https://t.me/nikoriak_dev" target="_blank" rel="noopener">Subscribe</a><a class="cta cta-line rounded-full px-5 py-2 no-underline" href="https://t.me/nikoriak_dev_chat" target="_blank" rel="noopener">Join the community</a><a class="cta cta-line rounded-full px-5 py-2 no-underline" href="https://t.me/nikoriak_dev?direct" target="_blank" rel="noopener">Contact the author</a></p>
+</section>
+
 <section class="mb-12 grid grid-cols-1 lg:grid-cols-[minmax(0,1.25fr)_minmax(0,1fr)] gap-6 lg:gap-8">
   <div class="grid grid-cols-1 sm:grid-cols-[9rem_minmax(0,1fr)] gap-6 rounded-3xl border border-grid p-6 sm:p-8 card" aria-labelledby="about">
     <picture><source type="image/webp" srcset="/assets/img/viktor-portrait-480.webp 480w, /assets/img/viktor-portrait-960.webp 960w, /assets/img/viktor-portrait-1440.webp 1440w" sizes="(min-width: 640px) 144px, 128px"><img src="/assets/img/viktor-portrait-960.jpg" width="1401" height="2000" alt="Viktor Nikoriak" loading="lazy" decoding="async" class="block h-auto w-32 sm:w-36 rounded-xl"></picture>
