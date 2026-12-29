@@ -55,6 +55,11 @@ PUBLICATIONS = {
                       "Yevhenii Matviienko", "Herman Mossur", "Fearghal O'Donncha", "Michael Jacobs",
                       "Raghavan Srinivasan", "Jeff Arnold", "Michael J. White"],
     },
+    "10.15407/Meteorology2026.10.021": {
+        "year": "2026", "coauthors": ["Andrii Bonchkovskyi"],
+        "journal": "Meteorology. Hydrology. Environmental monitoring", "issue": "2(10)",
+        "pageStart": "21", "pageEnd": "31", "landing": "https://journal.uhmi.org.ua/article/2_10_2026_2/", "case": "ffpi-ukraine",
+    },
 }
 
 
@@ -128,6 +133,8 @@ def publication(item: dict) -> dict:
     if "volume" in extra:
         volume = {"@type": "PublicationVolume", "volumeNumber": extra["volume"], "isPartOf": journal}
         journal = {"@type": "PublicationIssue", "issueNumber": extra["issue"], "isPartOf": volume}
+    elif "issue" in extra:
+        journal = {"@type": "PublicationIssue", "issueNumber": extra["issue"], "isPartOf": journal}
     url = "https://doi.org/" + item["doi"]
     authors = [{"@type": "Person", "name": name} for name in extra["coauthors"]]
     authors.insert(extra.get("position", 0), ref(PERSON_ID))
@@ -136,6 +143,8 @@ def publication(item: dict) -> dict:
         "identifier": {"@type": "PropertyValue", "propertyID": "DOI", "value": item["doi"]},
         "author": authors,
         "datePublished": extra["year"], "isPartOf": journal,
+        **({"sameAs": extra["landing"]} if "landing" in extra else {}),
+        **{key: extra[key] for key in ("pageStart", "pageEnd") if key in extra},
     }
 
 
@@ -330,6 +339,10 @@ def verify(site: Path) -> None:
             for item in PUBLICATIONS.values():
                 for word in (item["year"], item["journal"], *item["coauthors"]):
                     need(word.casefold() in text, f"«{word}» is in JSON-LD but not on the page")
+                if "landing" in item:
+                    need(linked(item["landing"]), f"no link to publication landing page {item['landing']}")
+                if "case" in item:
+                    need(linked(case_url(item["case"], lang)), f"no link to case {item['case']} from publication")
             for profile in BRAND["person"]["sameAs"]:
                 need(any(href.split("?lang=")[0] == profile for href in page.links) or linked(profile),
                      f"no link to {profile}")
