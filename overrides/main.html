@@ -2,6 +2,8 @@
     The JSON-LD graph (person, platform, publications, books) is added after the build: tools/brand_graph.py. -#}
 {% extends "base.html" %}
 {% block extrahead %}
+<link rel="stylesheet" href="/stylesheets/reading.css">
+<script defer src="/javascripts/reading.js"></script>
 {%- set en = config.theme.language == "en" -%}
 {%- set home = page and page.canonical_url == config.site_url -%}
 {%- set about = page and page.canonical_url == (config.site_url ~ "about/") -%}
