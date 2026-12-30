@@ -16,6 +16,7 @@ on:
       - 'mkdocs.en.yml'
       - 'overrides/**'
       - 'tools/build_site.py'
+      - 'tools/practice.py'
       - 'tools/brand_graph.py'
       - 'tools/brand-graph.json'
       - 'requirements-docs.txt'
@@ -28,11 +29,15 @@ on:
       - 'mkdocs.en.yml'
       - 'overrides/**'
       - 'tools/build_site.py'
+      - 'tools/practice.py'
       - 'tools/brand_graph.py'
       - 'tools/brand-graph.json'
       - 'requirements-docs.txt'
       - '.github/workflows/docs.yml'
   workflow_dispatch:
+  schedule:
+    # The books are published from independent repositories.
+    - cron: '23 4 * * *'
 
 permissions:
   contents: write
@@ -55,6 +60,29 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+
+      - name: Read Python Fundamentals practice notebooks
+        uses: actions/checkout@v4
+        with:
+          repository: NikoriakViktor/python-fundamentals
+          ref: main
+          path: .books/python-fundamentals
+          persist-credentials: false
+          sparse-checkout: |
+            docs/practice
+            docs/en/practice
+
+      - name: Read Data Science practice notebooks
+        uses: actions/checkout@v4
+        with:
+          repository: NikoriakViktor/data-science-visualization
+          ref: main
+          path: .books/data-science-visualization
+          persist-credentials: false
+          sparse-checkout: docs/practice
+
+      - name: Generate both practice catalogs without running notebook code
+        run: python tools/practice.py .books
 
       - name: Install Zensical
         run: pip install -r requirements-docs.txt

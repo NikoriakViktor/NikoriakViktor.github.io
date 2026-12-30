@@ -9,9 +9,11 @@ site_dir: site/en
 extra_css:
   - /assets/devbooks.css
   - /stylesheets/share.css
+  - /stylesheets/practice.css
 
 extra_javascript:
   - /javascripts/share.js
+  - /javascripts/practice.js
 copyright: '© 2026 Viktor Nikoriak · book texts under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, code under MIT'
 
 theme:
