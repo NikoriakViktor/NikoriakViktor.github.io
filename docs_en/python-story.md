@@ -25,6 +25,16 @@ Maksym covers the middle row with his hand.
 
 Make a prediction before you run the code. What if a customer paid with a coupon and really did owe zero? Change one entry in the warm-up and see whether your rule still works.
 
+
+```python
+receipts = [80, None, 50]
+paid = [price for price in receipts if price is not None]
+average = sum(paid) / len(paid) if paid else None
+print(sum(paid), len(paid), average)
+```
+
+Here None marks a cancellation. Change it to 0 for a purchase covered by a coupon. Which of the three numbers will stay the same?
+
 [Try the loop warm-up](https://nikoriak.dev/python-fundamentals/en/practice/02_basics/08_loops_for_while/) · [Open in Colab](https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/en/practice/02_basics/08_loops_for_while.ipynb)
 
 ## Bread Basket charity. Two lists
@@ -38,6 +48,18 @@ In January, North, Central and South reported 50, 40 and 60 hryvnias. In Februar
 **What could you report if you compared only the markets Taras visited twice?**
 
 Anna slides the laptop to the middle of the table. This time it’s Solomiia who keeps her hand on the keyboard.
+
+
+```python
+jan = {"North": 50, "Central": 40, "South": 60}
+feb = {"South": 60, "Station": 70, "North": 50}
+both = jan.keys() & feb.keys()
+changes = [feb[m] - jan[m] for m in both]
+print(sum(feb.values()) / len(feb) - sum(jan.values()) / len(jan))
+print(sum(changes) / len(changes) if changes else None)
+```
+
+Change the February price at South to 66. What does each number tell Marta Petrivna now?
 
 [The first day at the charity](https://nikoriak.dev/data-science-visualization/en/01_pandas_foundation/) · [Match the markets in pandas](https://nikoriak.dev/data-science-visualization/en/practice/01_pandas/07_merge_concat/) · [Open in Colab](https://colab.research.google.com/github/NikoriakViktor/data-science-visualization/blob/main/docs/practice/01_pandas/07_merge_concat.en.ipynb)
 

@@ -25,6 +25,16 @@ description: "Знайомся з героями книг Віктора Нік�
 
 Спробуй відповісти, перш ніж відкриєш код. А якщо гість оплатив замовлення купоном і сума до сплати справді нульова? У розминці зміни один запис і перевір, чи втримається твоє правило.
 
+
+```python
+receipts = [80, None, 50]
+paid = [price for price in receipts if price is not None]
+average = sum(paid) / len(paid) if paid else None
+print(sum(paid), len(paid), average)
+```
+
+Тут None означає скасування. Заміни його на 0 для покупки, оплаченої купоном. Яке з трьох чисел залишиться тим самим?
+
 [Спробувати розминку з циклами](https://nikoriak.dev/python-fundamentals/practice/02_basics/08_loops_for_while/) · [Відкрити в Colab](https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/02_basics/08_loops_for_while.ipynb)
 
 ## Фонд «Хлібний кошик». Два списки
@@ -38,6 +48,18 @@ description: "Знайомся з героями книг Віктора Нік�
 **Що ти напишеш у звіті, якщо зможеш порівняти лише ті ринки, де Тарас був двічі?**
 
 Анна посунула ноутбук на середину столу. Цього разу клавіатуру притримала Соломія.
+
+
+```python
+jan = {"North": 50, "Central": 40, "South": 60}
+feb = {"South": 60, "Station": 70, "North": 50}
+both = jan.keys() & feb.keys()
+changes = [feb[m] - jan[m] for m in both]
+print(sum(feb.values()) / len(feb) - sum(jan.values()) / len(jan))
+print(sum(changes) / len(changes) if changes else None)
+```
+
+Зміни лютневу ціну на Південному (South) на 66. Як тепер поясниш Марті Петрівні кожне з двох чисел?
 
 [Перший день у фонді](https://nikoriak.dev/data-science-visualization/01_pandas_foundation/) · [Зіставити ринки в pandas](https://nikoriak.dev/data-science-visualization/practice/01_pandas/07_merge_concat/) · [Відкрити в Colab](https://colab.research.google.com/github/NikoriakViktor/data-science-visualization/blob/main/docs/practice/01_pandas/07_merge_concat.ipynb)
 

@@ -1,0 +1,17 @@
+.md-typeset .nk-lab { margin: .35rem 0 1.1rem; font-size: .75rem; }
+.nk-lab [hidden] { display: none !important; }
+.nk-lab button { cursor: pointer; border: 1px solid var(--md-default-fg-color--lighter); border-radius: .45rem; padding: .44rem .68rem; font-weight: 600; min-height: 2rem; }
+.nk-lab .lab-toggle { color: var(--md-typeset-a-color); }
+.nk-lab .lab-editor { margin-top: .5rem; padding: .7rem; border-radius: .6rem; border: 1px solid var(--md-default-fg-color--lighter); }
+.nk-lab textarea, .md-typeset .nk-lab pre { display: block; width: 100%; padding: .7rem; border-radius: .35rem; background: var(--md-code-bg-color); color: var(--md-code-fg-color); font: .75rem/1.55 var(--md-code-font-family,monospace); white-space: pre-wrap; overflow-wrap: anywhere; resize: vertical; tab-size: 4; }
+.nk-lab textarea { border: 1px solid var(--md-default-fg-color--lightest); }
+.md-typeset .nk-lab pre { max-height: 16rem; overflow: auto; border-inline-start: .18rem solid #179473; }
+.md-typeset .nk-lab pre.lab-error { border-color: #df6548; }
+.nk-lab .lab-tools { display: flex; flex-wrap: wrap; gap: .4rem; margin-block: .55rem; }
+.nk-lab button.lab-run { color: white; background: #096653; }
+.nk-lab button:disabled { opacity: .55; cursor: wait; }
+.nk-lab button:hover { text-decoration: underline; }
+.nk-lab :focus-visible { outline: 2px solid var(--md-typeset-a-color); outline-offset: 2px; }
+.nk-lab small { display: block; font-size: .68rem; line-height: 1.5; }
+@media(max-width: 600px) { .nk-lab textarea { font-size: 16px; } }
+@media print { .nk-lab { display: none; } }
