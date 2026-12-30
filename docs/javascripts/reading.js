@@ -95,7 +95,7 @@
         path: current.path, title: title.textContent.trim() || document.title, time: Date.now()
       }));
       (article.querySelector('.nk-author') || heading).after(box);
-    } else if (home) article.prepend(box);
+    } else if (home) article.insertBefore(box, article.querySelector(".band-top") || article.firstChild);
     else heading.after(box);
 
     function progress(book, panel, active, edition = en) {
