@@ -1,5 +1,6 @@
 ---
 title: Гідролог, Python-розробник і геоінформатик
+description: "Віктор Нікоряк — гідролог і автор безкоштовних книг з Python українською. Історія Анни й Максима, задачі в Google Colab, аналіз даних та GeoHydroAI."
 hide:
   - navigation
   - toc
@@ -11,8 +12,8 @@ hide:
     <h1 id="name" class="font-sans text-[2.15rem] sm:text-6xl font-extrabold tracking-tight text-ink leading-[0.95] m-0 mb-4">Віктор Нікоряк</h1>
     <p class="font-sans text-lg sm:text-2xl font-semibold leading-snug text-ink m-0 mb-1">Python-розробник і геоінформатик</p>
     <p class="font-sans text-sm sm:text-base leading-snug text-ink-soft m-0 mb-5">Інженер-дослідник, гідролог, засновник GeoHydroAI</p>
-    <p class="font-sans text-base leading-relaxed text-ink max-w-xl m-0 mb-7">Створюю відтворювані наукові та ШІ-системи, які поєднують польові спостереження, супутникові дані, фізичні моделі й практичні рішення. Понад 20 років у гідрології: від вимірювань витрат води на річках до геопросторової платформи GeoHydroAI. Пишу на Python, викладаю його й пишу відкриті книги.</p>
-    <p class="m-0 flex flex-wrap gap-3 font-sans text-sm font-bold"><a class="cta cta-solid rounded-full px-5 py-2 no-underline" href="projects/">Проєкти</a><a class="cta cta-line rounded-full px-5 py-2 no-underline" href="books/">Книги</a></p>
+    <p class="font-sans text-base leading-relaxed text-ink max-w-xl m-0 mb-7">Створюю відтворювані наукові та ШІ-системи, які поєднують польові спостереження, супутникові дані, фізичні моделі й практичні рішення. Понад 20 років у гідрології: від вимірювань витрат води на річках до геопросторової платформи GeoHydroAI. Пишу на Python, викладаю його й пишу книги українською. В них Анна вчиться програмувати на задачах львівського кафе, а ти запускаєш її код у браузері.</p>
+    <p class="m-0 flex flex-wrap gap-3 font-sans text-sm font-bold"><a class="cta cta-solid rounded-full px-5 py-2 no-underline" href="projects/">Проєкти</a><a class="cta cta-line rounded-full px-5 py-2 no-underline" href="books/">Книги з Python</a><a class="cta cta-line rounded-full px-5 py-2 no-underline" href="python-practice/">Практика в Colab</a></p>
   </div>
   <figure class="m-0 w-full max-w-none dot-board rounded-2xl border border-grid p-3 sm:p-5">
     <svg viewBox="0 36 560 230" role="img" aria-labelledby="prof-title" class="block w-full h-auto font-sans">
@@ -110,7 +111,7 @@ hide:
 
 <section class="mb-20" aria-labelledby="books">
   <div class="mb-8 flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1">
-    <h2 id="books" class="font-sans text-2xl font-extrabold tracking-tight text-ink m-0">Книги</h2>
+    <h2 id="books" class="font-sans text-2xl font-extrabold tracking-tight text-ink m-0">Книги з Python українською</h2>
     <a class="font-sans text-sm font-bold" href="books/">Усі книги й порядок читання</a>
   </div>
   <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-12">
@@ -121,7 +122,7 @@ hide:
         <span class="flex flex-col gap-0.5"><span class="font-sans text-[0.65rem] font-semibold">Viktor Nikoriak</span><span class="font-sans text-[0.55rem] opacity-75">Nikoriak DevBooks</span></span>
       </a>
       <p class="m-0 font-sans text-xs font-semibold text-ink-soft">Основи Python</p>
-      <p class="m-0 mt-1 mb-3 font-sans text-sm leading-relaxed text-ink">Від першої програми до класів, алгоритмів і конкурентності. Розділи — ноутбуки Jupyter, що відкриваються в Colab.</p>
+      <p class="m-0 mt-1 mb-3 font-sans text-sm leading-relaxed text-ink">Анна пише першу програму для кафе «Смачно». Максим ставить запитання, а ти перевіряєш свої відповіді в Jupyter. Від змінних до ООП, алгоритмів та asyncio.</p>
       <p class="m-0 mt-auto flex flex-wrap items-center gap-4 font-sans text-xs font-bold"><a class="rounded-full px-4 py-1.5 text-white no-underline hover:opacity-90" style="background:#2f6df0" href="/python-fundamentals/">Читати</a><a class="text-ink-soft no-underline hover:underline" href="/python-fundamentals/en/">English</a><a class="text-ink-soft no-underline hover:underline" href="https://github.com/NikoriakViktor/python-fundamentals">GitHub</a></p>
     </article>
     <article class="flex flex-col items-start">
@@ -151,7 +152,7 @@ hide:
         <span class="flex flex-col gap-0.5"><span class="font-sans text-[0.65rem] font-semibold">Viktor Nikoriak</span><span class="font-sans text-[0.55rem] opacity-75">Nikoriak DevBooks</span></span>
       </a>
       <p class="m-0 font-sans text-xs font-semibold text-ink-soft">Data Science і візуалізація</p>
-      <p class="m-0 mt-1 mb-3 font-sans text-sm leading-relaxed text-ink">Аналіз відкритих даних: Pandas, Matplotlib, Seaborn, Plotly, DuckDB, Streamlit і Dash.</p>
+      <p class="m-0 mt-1 mb-3 font-sans text-sm leading-relaxed text-ink">Чи подорожчав хліб? Анна й Соломія перевіряють ціни для благодійного фонду. Разом із ними опануй pandas, Matplotlib, Seaborn, Plotly, DuckDB, Streamlit і Dash.</p>
       <p class="m-0 mt-auto flex flex-wrap items-center gap-4 font-sans text-xs font-bold"><a class="rounded-full px-4 py-1.5 text-white no-underline hover:opacity-90" style="background:#c98a26" href="/data-science-visualization/">Читати</a><a class="text-ink-soft no-underline hover:underline" href="/data-science-visualization/en/">English</a><a class="text-ink-soft no-underline hover:underline" href="https://github.com/NikoriakViktor/data-science-visualization">GitHub</a><a class="text-ink-soft no-underline hover:underline" href="/books/#data-science-topics">Теми</a></p>
     </article>
     <article class="flex flex-col items-start">

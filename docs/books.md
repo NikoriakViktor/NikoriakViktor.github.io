@@ -1,15 +1,17 @@
 ---
-description: "Nikoriak DevBooks — відкриті технічні книги українською: Python, Django, FastAPI, Pandas, DuckDB, Matplotlib, Streamlit і Dash. Книги з практикою, схемами та проєктами."
-title: Книги
+description: "Безкоштовні книги з Python українською для початківців. Читай історію Анни й Максима, запускай код у Google Colab і розв’язуй задачі з автоматичною перевіркою."
+title: Книги з Python українською — від історії до практики
 hide:
   - navigation
   - toc
 ---
 
 <section class="mt-2 mb-14 max-w-2xl">
-  <h1 class="font-sans text-4xl sm:text-5xl font-extrabold tracking-tight text-ink leading-[1.02] m-0 mb-5">Nikoriak DevBooks</h1>
-  <p class="font-sans text-base leading-relaxed text-ink-soft m-0 mb-4">Відкриті технічні книги українською. Кожна веде від першого рядка до робочого проєкту з тестами й Docker, а клікабельні схеми потоку даних показують, що відбувається з запитом на кожному кроці.</p>
-  <p class="font-sans text-xs text-ink-soft m-0">Безкоштовно. Текст під <a href="https://creativecommons.org/licenses/by/4.0/deed.uk">CC BY 4.0</a>, код під MIT. <a href="cite/">Як цитувати</a></p>
+  <h1 class="font-sans text-4xl sm:text-5xl font-extrabold tracking-tight text-ink leading-[1.02] m-0 mb-5">Книги з Python українською</h1>
+  <p class="font-sans text-base leading-relaxed text-ink-soft m-0 mb-4">Анна показує Максиму виторг кафе за вечір. Усе сходиться. Тоді він просить її скасувати другий чек. Що тепер зміниться у звіті?</p>
+  <p class="font-sans text-base leading-relaxed text-ink-soft m-0 mb-4">Зупинись на мить і дай свою відповідь. Потім зміни дані в ноутбуці Jupyter та запусти код. Так влаштовані «Основи Python» Віктора Нікоряка. У наступній книзі Анна вже сама допомагає Соломії розібратися з цінами на продукти для благодійного фонду.</p>
+  <p class="m-0 mb-4 flex flex-wrap gap-3 font-sans text-sm font-bold"><a href="/python-fundamentals/01_start/01_first_program/">Читати першу главу</a><a href="/python-practice/">Задачі з Python у Google Colab</a><a href="/data-science-visualization/01_pandas_foundation/">Продовжити історію у фонді</a></p>
+  <p class="font-sans text-xs text-ink-soft m-0">Серія Nikoriak DevBooks. Безкоштовно. Текст під <a href="https://creativecommons.org/licenses/by/4.0/deed.uk">CC BY 4.0</a>, код під MIT. <a href="cite/">Як цитувати</a></p>
 </section>
 
 <section class="mb-16" aria-label="Книги">
@@ -21,7 +23,7 @@ hide:
         <span class="flex flex-col gap-0.5"><span class="font-sans text-[0.65rem] font-semibold">Viktor Nikoriak</span><span class="font-sans text-[0.55rem] opacity-75">Nikoriak DevBooks</span></span>
       </a>
       <p class="m-0 font-sans text-xs font-semibold text-ink-soft">Основи Python<br><span lang="en">Python Fundamentals</span></p>
-      <p class="m-0 mt-1 mb-3 font-sans text-sm leading-relaxed text-ink">Від першої програми до класів, алгоритмів і конкурентності. Розділи — ноутбуки Jupyter, що відкриваються в Colab.</p>
+      <p class="m-0 mt-1 mb-3 font-sans text-sm leading-relaxed text-ink">Анна пише першу програму для кафе «Смачно». Максим ставить запитання, а ти перевіряєш свої відповіді в Jupyter. Від змінних до ООП, алгоритмів та asyncio.</p>
       <p class="m-0 mt-auto flex flex-wrap items-center gap-4 font-sans text-xs font-bold"><a class="rounded-full px-4 py-1.5 text-white no-underline hover:opacity-90" style="background:#2f6df0" href="/python-fundamentals/">Читати</a><a class="text-ink-soft no-underline hover:underline" href="/python-fundamentals/en/">English</a><a class="text-ink-soft no-underline hover:underline" href="https://github.com/NikoriakViktor/python-fundamentals">GitHub</a></p>
     </article>
     <article class="flex flex-col items-start">
@@ -51,7 +53,7 @@ hide:
         <span class="flex flex-col gap-0.5"><span class="font-sans text-[0.65rem] font-semibold">Viktor Nikoriak</span><span class="font-sans text-[0.55rem] opacity-75">Nikoriak DevBooks</span></span>
       </a>
       <p class="m-0 font-sans text-xs font-semibold text-ink-soft">Data Science і візуалізація: від pandas до дашборда на Dash<br><span lang="en">Data Science and Visualization: from pandas to a Dash dashboard</span></p>
-      <p class="m-0 mt-1 mb-3 font-sans text-sm leading-relaxed text-ink">Аналіз відкритих даних: Pandas, Matplotlib, Seaborn, Plotly, DuckDB, Streamlit і Dash.</p>
+      <p class="m-0 mt-1 mb-3 font-sans text-sm leading-relaxed text-ink">Чи подорожчав хліб? Анна й Соломія перевіряють ціни для благодійного фонду. Разом із ними опануй pandas, Matplotlib, Seaborn, Plotly, DuckDB, Streamlit і Dash.</p>
       <p class="m-0 mt-auto flex flex-wrap items-center gap-4 font-sans text-xs font-bold"><a class="rounded-full px-4 py-1.5 text-white no-underline hover:opacity-90" style="background:#c98a26" href="/data-science-visualization/">Читати</a><a class="text-ink-soft no-underline hover:underline" href="/data-science-visualization/en/">English</a><a class="text-ink-soft no-underline hover:underline" href="https://github.com/NikoriakViktor/data-science-visualization">GitHub</a></p>
     </article>
     <article class="flex flex-col items-start">
