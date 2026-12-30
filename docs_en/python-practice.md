@@ -13,6 +13,8 @@ Choose a notebook title to read the exercises, **Colab** to run them in the brow
 
 ## Start with a story
 
+[Meet the characters and try both warm-ups in English](python-story.md)
+
 - [Anna’s first Python program](https://nikoriak.dev/python-fundamentals/01_start/01_first_program/) · [Practice variables and types](https://nikoriak.dev/python-fundamentals/practice/02_basics/01_variables_types/)
 - [Prices at the charity](https://nikoriak.dev/data-science-visualization/01_pandas_foundation/) · [Practice pandas Series and DataFrame](https://nikoriak.dev/data-science-visualization/practice/01_pandas/01_series_dataframe/)
 

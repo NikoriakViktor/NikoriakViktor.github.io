@@ -1,0 +1,58 @@
+---
+title: "Python through stories — Anna, Maksym and Solomiia"
+description: "Meet the characters in Viktor Nikoriak’s Python books. Try two Jupyter and Colab scenes about a cancelled order and changing bread prices."
+---
+
+# Python through stories
+
+“Do you always stare at one line for this long?” Anna asked.
+
+“Only when you tell me it’s perfect.”
+
+She slid the laptop to the middle of the table. Maksym pulled up a chair. A month ago she would have handed him the keyboard. This time she rested her palm on it.
+
+“Wait. Let me try.”
+
+[Start with Anna’s first program](https://nikoriak.dev/python-fundamentals/en/01_start/01_first_program/) · [Meet the characters](#heroes)
+
+## Smachno café. The second receipt
+
+At closing time Anna has three receipts for **80, 120 and 50 hryvnias**. She replaces the cancelled second order with zero. The till and the report both show 130. Yet her average is lower than either purchase.
+
+Maksym covers the middle row with his hand.
+
+“What do you see now?”
+
+Make a prediction before you run the code. What if a customer paid with a coupon and really did owe zero? Change one entry in the warm-up and see whether your rule still works.
+
+[Try the loop warm-up](https://nikoriak.dev/python-fundamentals/en/practice/02_basics/08_loops_for_while/) · [Open in Colab](https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/en/practice/02_basics/08_loops_for_while.ipynb)
+
+## Bread Basket charity. Two lists
+
+Anna has typed a message to Marta Petrivna. Bread is up ten hryvnias. All she has to do is press Send.
+
+“Wait,” Solomiia says. “Taras missed Central yesterday. I’ll ask where he went.”
+
+In January, North, Central and South reported 50, 40 and 60 hryvnias. In February, South, Station and North reported 60, 70 and 50. These are fictional prices for the same loaf.
+
+**What could you report if you compared only the markets Taras visited twice?**
+
+Anna slides the laptop to the middle of the table. This time it’s Solomiia who keeps her hand on the keyboard.
+
+[The first day at the charity](https://nikoriak.dev/data-science-visualization/en/01_pandas_foundation/) · [Match the markets in pandas](https://nikoriak.dev/data-science-visualization/en/practice/01_pandas/07_merge_concat/) · [Open in Colab](https://colab.research.google.com/github/NikoriakViktor/data-science-visualization/blob/main/docs/practice/01_pandas/07_merge_concat.en.ipynb)
+
+## Meet the characters { #heroes }
+
+**Anna** manages a café in Lviv. She knows why orders get cancelled. Now she has to explain that to a program. Later she becomes an analyst and Solomiia’s mentor.
+
+**Maksym** is a developer and Anna’s friend. Sometimes he shows her the first step. Sometimes he brings her tea with lemon and waits.
+
+**Iryna** owns Smachno and is Anna’s first client. Once Anna can report a shift’s revenue, Iryna wants to know how deliveries fit in.
+
+**Solomiia** takes calls from local communities. She wonders whose voice is missing from the charity’s spreadsheet.
+
+**Taras** collects market prices. The line Solomiia reads twice in his messages is often the one without a single number.
+
+**Marta Petrivna** runs Bread Basket. She needs the analysts’ answer to decide where the next delivery goes.
+
+[All books by Viktor Nikoriak](books.md) · [Practice notebooks](python-practice.md)

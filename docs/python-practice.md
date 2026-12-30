@@ -9,13 +9,15 @@ description: "451 задача з Python і аналізу даних у 78 но
 
 ## Почни з історії { #story }
 
+[Познайомся з героями обох книг](python-story.md)
+
 **Львів, кінець зміни.** Анна має три чеки на 80, 120 і 50 гривень. Другий скасували. Вона вже знає, що в касі 130 гривень. Максим ставить поруч чай з лимоном. Анна всміхається. Вона лише раз сказала, що любить саме такий. «А на яке число ділитимеш, щоб знайти середній чек?» Спробуй пояснити, чому заміна 120 на нуль може зіпсувати звіт.
 
 [Перша програма Анни](https://nikoriak.dev/python-fundamentals/01_start/01_first_program/) · [Як працюють цикли](https://nikoriak.dev/python-fundamentals/02_basics/12_loops_for_while/) · [Задачі на цикли](https://nikoriak.dev/python-fundamentals/practice/02_basics/08_loops_for_while/)
 
 **Благодійний фонд.** Тепер Анна сама ставить запитання. Соломія бачить, що середня ціна хліба зросла. А якщо цього місяця Тарас надіслав ціни з інших ринків? Які рядки ти залишиш для чесного порівняння?
 
-[Читати про перший день у фонді](https://nikoriak.dev/data-science-visualization/01_pandas_foundation/) · [Вибрати задачі з pandas](#pandas)
+[Читати про перший день у фонді](https://nikoriak.dev/data-science-visualization/01_pandas_foundation/) · [Зіставити ринки в pandas](https://nikoriak.dev/data-science-visualization/practice/01_pandas/07_merge_concat/) · [Вибрати задачі з pandas](#pandas)
 
 ## Як працювати з ноутбуком { #start }
 

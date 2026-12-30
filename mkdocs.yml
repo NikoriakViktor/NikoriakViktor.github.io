@@ -62,6 +62,7 @@ nav:
   - Проєкти: projects.md
   - Книги:
       - books.md
+      - Історія та герої: python-story.md
       - Практичні ноутбуки: python-practice.md
       - Як цитувати: cite.md
   - Про мене: about.md

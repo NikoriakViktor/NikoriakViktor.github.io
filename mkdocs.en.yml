@@ -36,6 +36,7 @@ nav:
   - Projects: projects.md
   - Books:
       - books.md
+      - Story and characters: python-story.md
       - Practice notebooks: python-practice.md
       - How to cite: cite.md
   - About: about.md
