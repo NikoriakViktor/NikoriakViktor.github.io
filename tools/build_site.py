@@ -113,6 +113,14 @@ def date_sitemaps() -> None:
             if not source.exists():
                 sys.exit(f"{file}: no source page for {match.group(1)}")
             date = git_date(source)
+            if name == "python-practice" and (ROOT / ".books").is_dir():
+                # Each sparse checkout provides its HEAD date even without history.
+                for book in ("python-fundamentals", "data-science-visualization"):
+                    revision = subprocess.check_output(
+                        ["git", "log", "-1", "--format=%cI"], cwd=ROOT / ".books" / book, text=True
+                    ).strip()
+                    if date and datetime.fromisoformat(revision) > datetime.fromisoformat(date):
+                        date = revision
             if not date:
                 if os.environ.get("CI"):
                     sys.exit(f"{source}: no commit date (the checkout needs fetch-depth: 0)")

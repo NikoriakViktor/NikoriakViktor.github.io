@@ -53,9 +53,11 @@ extra:
 extra_css:
   - assets/devbooks.css
   - stylesheets/share.css
+  - stylesheets/practice.css
 
 extra_javascript:
   - javascripts/share.js
+  - javascripts/practice.js
 
 nav:
   - Головна: index.md
