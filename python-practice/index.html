@@ -8,7 +8,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="451 задача з Python і аналізу даних у 78 ноутбуках українською. Від циклів до pandas і SQL. Запускай код у Google Colab, перевіряй рішення або завантажуй .ipynb.">
+        <meta name="description" content="Безкоштовні ноутбуки з Python, pandas, візуалізації та SQL українською. Шукай вправи за темою і складністю, працюй у Google Colab і відмічай пройдені теми.">
       
       
         <meta name="author" content="Viktor Nikoriak">
@@ -73,6 +73,8 @@
     
       <link rel="stylesheet" href="../stylesheets/share.css">
     
+      <link rel="stylesheet" href="../stylesheets/practice.css">
+    
     <script>__md_scope=new URL("..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce((e,t)=>(e<<5)-e+t.charCodeAt(0),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
     
       
@@ -83,7 +85,7 @@
 <meta property="og:locale" content="uk_UA">
 <meta property="og:locale:alternate" content="en_US">
 <meta property="og:title" content="Практичні ноутбуки - Віктор Нікоряк">
-<meta property="og:description" content="451 задача з Python і аналізу даних у 78 ноутбуках українською. Від циклів до pandas і SQL. Запускай код у Google Colab, перевіряй рішення або завантажуй .ipynb.">
+<meta property="og:description" content="Безкоштовні ноутбуки з Python, pandas, візуалізації та SQL українською. Шукай вправи за темою і складністю, працюй у Google Colab і відмічай пройдені теми.">
 <meta property="og:url" content="https://nikoriak.dev/python-practice/">
 <meta property="og:image" content="https://nikoriak.dev/assets/img/og-card.png">
 <meta property="og:image:width" content="1200">
@@ -91,7 +93,7 @@
 <meta property="og:image:alt" content="Віктор Нікоряк — Python-розробник і геоінформатик">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Практичні ноутбуки - Віктор Нікоряк">
-<meta name="twitter:description" content="451 задача з Python і аналізу даних у 78 ноутбуках українською. Від циклів до pandas і SQL. Запускай код у Google Colab, перевіряй рішення або завантажуй .ipynb.">
+<meta name="twitter:description" content="Безкоштовні ноутбуки з Python, pandas, візуалізації та SQL українською. Шукай вправи за темою і складністю, працюй у Google Colab і відмічай пройдені теми.">
 <meta name="twitter:image" content="https://nikoriak.dev/assets/img/og-card.png">
 
   </head>
@@ -359,7 +361,9 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -579,23 +583,6 @@
         
       
       
-        <label class="md-nav__link md-nav__link--active" for="__toc">
-          
-  
-  
-  <span class="md-ellipsis">
-    
-  
-  Практичні ноутбуки
-
-    
-  </span>
-  
-  
-
-          <span class="md-nav__icon md-icon"></span>
-        </label>
-      
       <a href="././" class="md-nav__link md-nav__link--active">
         
   
@@ -611,169 +598,6 @@
   
 
       </a>
-      
-        
-
-
-<nav class="md-nav md-nav--secondary" aria-label="Зміст">
-  
-  
-  
-    
-  
-  
-    <label class="md-nav__title" for="__toc">
-      <span class="md-nav__icon md-icon"></span>
-      Зміст
-    </label>
-    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
-      
-        <li class="md-nav__item">
-  <a href="#story" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        Почни з історії
-      </span>
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#start" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        Як працювати з ноутбуком
-      </span>
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#basics" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        Основи Python для початківців
-      </span>
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#functions" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        Функції та аргументи
-      </span>
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#program" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        Файли, винятки, генератори й тести
-      </span>
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#oop" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        Об’єктно-орієнтоване програмування (ООП)
-      </span>
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#algorithms" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        Алгоритми та структури даних
-      </span>
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#concurrency" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        Потоки, процеси й asyncio
-      </span>
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#pandas" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        Аналіз даних у pandas
-      </span>
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#matplotlib" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        Графіки в Matplotlib
-      </span>
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#seaborn-plotly" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        Seaborn і Plotly
-      </span>
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#real-datasets" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        Робота з реальними даними
-      </span>
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#duckdb" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        SQL у DuckDB
-      </span>
-    </span>
-  </a>
-  
-</li>
-      
-    </ul>
-  
-</nav>
       
     </li>
   
@@ -875,7 +699,9 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
                 <div class="md-sidebar__scrollwrap">
                   
                     
@@ -883,11 +709,6 @@
                     
                       
                     
-                    
-                      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
-                      <div class="md-sidebar-button__wrapper">
-                        <label class="md-sidebar-button" for="__toc"></label>
-                      </div>
                     
                   
                   <div class="md-sidebar__inner">
@@ -900,157 +721,6 @@
   
     
   
-  
-    <label class="md-nav__title" for="__toc">
-      <span class="md-nav__icon md-icon"></span>
-      Зміст
-    </label>
-    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
-      
-        <li class="md-nav__item">
-  <a href="#story" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        Почни з історії
-      </span>
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#start" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        Як працювати з ноутбуком
-      </span>
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#basics" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        Основи Python для початківців
-      </span>
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#functions" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        Функції та аргументи
-      </span>
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#program" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        Файли, винятки, генератори й тести
-      </span>
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#oop" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        Об’єктно-орієнтоване програмування (ООП)
-      </span>
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#algorithms" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        Алгоритми та структури даних
-      </span>
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#concurrency" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        Потоки, процеси й asyncio
-      </span>
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#pandas" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        Аналіз даних у pandas
-      </span>
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#matplotlib" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        Графіки в Matplotlib
-      </span>
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#seaborn-plotly" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        Seaborn і Plotly
-      </span>
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#real-datasets" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        Робота з реальними даними
-      </span>
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#duckdb" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        SQL у DuckDB
-      </span>
-    </span>
-  </a>
-  
-</li>
-      
-    </ul>
   
 </nav>
                   </div>
@@ -1072,630 +742,132 @@
 
 
 <h1 id="python">Практичні завдання з Python українською<a class="headerlink" href="#python" title="Permanent link">&para;</a></h1>
-<p>У <a href="../books/">книгах Віктора Нікоряка</a> можна йти за історією або одразу вибрати тему. Тут <strong>78 безкоштовних ноутбуків Jupyter і 451 задача</strong> з перевіркою та розв’язками.</p>
-<h2 id="story">Почни з історії<a class="headerlink" href="#story" title="Permanent link">&para;</a></h2>
-<p><a href="../python-story/">Познайомся з героями обох книг</a></p>
+<p><a href="../python-story/">Історія Анни й Соломії</a> · <a href="https://nikoriak.dev/python-fundamentals/01_start/colab/">Як запустити Colab</a> · <a href="../books/">Усі книги</a></p>
+<p>Натисни назву, щоб прочитати вправи, <strong>Colab</strong> для запуску коду або <strong>.ipynb</strong> для завантаження в Jupyter. Рівень складності орієнтовний для кожного розділу.</p>
+<details>
+<summary>Почати з історії про чек або ціни на хліб</summary>
 <p><strong>Львів, кінець зміни.</strong> Анна має три чеки на 80, 120 і 50 гривень. Другий скасували. Вона вже знає, що в касі 130 гривень. Максим ставить поруч чай з лимоном. Анна всміхається. Вона лише раз сказала, що любить саме такий. «А на яке число ділитимеш, щоб знайти середній чек?» Спробуй пояснити, чому заміна 120 на нуль може зіпсувати звіт.</p>
 <p><a href="https://nikoriak.dev/python-fundamentals/01_start/01_first_program/">Перша програма Анни</a> · <a href="https://nikoriak.dev/python-fundamentals/02_basics/12_loops_for_while/">Як працюють цикли</a> · <a href="https://nikoriak.dev/python-fundamentals/practice/02_basics/08_loops_for_while/">Задачі на цикли</a></p>
 <p><strong>Благодійний фонд.</strong> Тепер Анна сама ставить запитання. Соломія бачить, що середня ціна хліба зросла. А якщо цього місяця Тарас надіслав ціни з інших ринків? Які рядки ти залишиш для чесного порівняння?</p>
 <p><a href="https://nikoriak.dev/data-science-visualization/01_pandas_foundation/">Читати про перший день у фонді</a> · <a href="https://nikoriak.dev/data-science-visualization/practice/01_pandas/07_merge_concat/">Зіставити ринки в pandas</a> · <a href="#pandas">Вибрати задачі з pandas</a></p>
-<h2 id="start">Як працювати з ноутбуком<a class="headerlink" href="#start" title="Permanent link">&para;</a></h2>
-<p>Натисни на назву, щоб прочитати умову, <strong>Colab</strong>, щоб писати код у браузері, або <strong>.ipynb</strong>, щоб завантажити зошит для Jupyter. Запусти початкові клітинки по черзі, впиши відповідь замість <code>...</code> і виконай клітинку перевірки. Якщо відповідь не збіглася, спробуй інші вхідні дані, а тоді відкрий розв’язок.</p>
-<p><a href="https://nikoriak.dev/python-fundamentals/01_start/colab/">Як запустити Google Colab</a> · <a href="https://nikoriak.dev/python-fundamentals/01_start/jupyter/">Як встановити Jupyter</a></p>
-<p><strong>Основи Python</strong> · <a href="#basics">Перші задачі</a> · <a href="#functions">Функції</a> · <a href="#program">Файли й тести</a> · <a href="#oop">ООП</a> · <a href="#algorithms">Алгоритми</a> · <a href="#concurrency">Конкурентність</a></p>
-<p><strong>Аналіз даних</strong> · <a href="#pandas">pandas</a> · <a href="#matplotlib">Matplotlib</a> · <a href="#seaborn-plotly">Seaborn і Plotly</a> · <a href="#real-datasets">Реальні дані</a> · <a href="#duckdb">SQL</a></p>
-<h2 id="basics">Основи Python для початківців<a class="headerlink" href="#basics" title="Permanent link">&para;</a></h2>
-<table>
-<thead>
-<tr>
-<th>Ноутбук</th>
-<th style="text-align: right;">Задач</th>
-<th>Запуск</th>
-<th>Файл</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><a href="https://nikoriak.dev/python-fundamentals/practice/02_basics/01_variables_types/">Змінні й типи даних</a></td>
-<td style="text-align: right;">6</td>
-<td><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/02_basics/01_variables_types.ipynb">Colab</a></td>
-<td><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/02_basics/01_variables_types.ipynb">.ipynb</a></td>
-</tr>
-<tr>
-<td><a href="https://nikoriak.dev/python-fundamentals/practice/02_basics/09_errors_imports/">try except та import</a></td>
-<td style="text-align: right;">5</td>
-<td><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/02_basics/09_errors_imports.ipynb">Colab</a></td>
-<td><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/02_basics/09_errors_imports.ipynb">.ipynb</a></td>
-</tr>
-<tr>
-<td><a href="https://nikoriak.dev/python-fundamentals/practice/02_basics/02_str_numbers/">Рядки й числа</a></td>
-<td style="text-align: right;">8</td>
-<td><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/02_basics/02_str_numbers.ipynb">Colab</a></td>
-<td><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/02_basics/02_str_numbers.ipynb">.ipynb</a></td>
-</tr>
-<tr>
-<td><a href="https://nikoriak.dev/python-fundamentals/practice/02_basics/03_ord_chr/">ord() і chr()</a></td>
-<td style="text-align: right;">5</td>
-<td><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/02_basics/03_ord_chr.ipynb">Colab</a></td>
-<td><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/02_basics/03_ord_chr.ipynb">.ipynb</a></td>
-</tr>
-<tr>
-<td><a href="https://nikoriak.dev/python-fundamentals/practice/02_basics/04_bool_conditions/">Умовний оператор if</a></td>
-<td style="text-align: right;">6</td>
-<td><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/02_basics/04_bool_conditions.ipynb">Colab</a></td>
-<td><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/02_basics/04_bool_conditions.ipynb">.ipynb</a></td>
-</tr>
-<tr>
-<td><a href="https://nikoriak.dev/python-fundamentals/practice/02_basics/05_match_case/">match case</a></td>
-<td style="text-align: right;">3</td>
-<td><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/02_basics/05_match_case.ipynb">Colab</a></td>
-<td><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/02_basics/05_match_case.ipynb">.ipynb</a></td>
-</tr>
-<tr>
-<td><a href="https://nikoriak.dev/python-fundamentals/practice/02_basics/06_lists_tuples_sets/">Списки, кортежі та множини</a></td>
-<td style="text-align: right;">7</td>
-<td><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/02_basics/06_lists_tuples_sets.ipynb">Colab</a></td>
-<td><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/02_basics/06_lists_tuples_sets.ipynb">.ipynb</a></td>
-</tr>
-<tr>
-<td><a href="https://nikoriak.dev/python-fundamentals/practice/02_basics/08_loops_for_while/">Цикли for і while</a></td>
-<td style="text-align: right;">6</td>
-<td><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/02_basics/08_loops_for_while.ipynb">Colab</a></td>
-<td><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/02_basics/08_loops_for_while.ipynb">.ipynb</a></td>
-</tr>
-<tr>
-<td><a href="https://nikoriak.dev/python-fundamentals/practice/02_basics/07_dicts_comprehensions/">Словники</a></td>
-<td style="text-align: right;">12</td>
-<td><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/02_basics/07_dicts_comprehensions.ipynb">Colab</a></td>
-<td><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/02_basics/07_dicts_comprehensions.ipynb">.ipynb</a></td>
-</tr>
-<tr>
-<td><a href="https://nikoriak.dev/python-fundamentals/practice/02_basics/10_files_formats/">Робота з файлами</a></td>
-<td style="text-align: right;">5</td>
-<td><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/02_basics/10_files_formats.ipynb">Colab</a></td>
-<td><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/02_basics/10_files_formats.ipynb">.ipynb</a></td>
-</tr>
-</tbody>
-</table>
-<h2 id="functions">Функції та аргументи<a class="headerlink" href="#functions" title="Permanent link">&para;</a></h2>
-<table>
-<thead>
-<tr>
-<th>Ноутбук</th>
-<th style="text-align: right;">Задач</th>
-<th>Запуск</th>
-<th>Файл</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><a href="https://nikoriak.dev/python-fundamentals/practice/03_functions/01_functions_args/">Функції</a></td>
-<td style="text-align: right;">6</td>
-<td><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/03_functions/01_functions_args.ipynb">Colab</a></td>
-<td><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/03_functions/01_functions_args.ipynb">.ipynb</a></td>
-</tr>
-<tr>
-<td><a href="https://nikoriak.dev/python-fundamentals/practice/03_functions/01a_args_kwargs/">args і kwargs</a></td>
-<td style="text-align: right;">8</td>
-<td><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/03_functions/01a_args_kwargs.ipynb">Colab</a></td>
-<td><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/03_functions/01a_args_kwargs.ipynb">.ipynb</a></td>
-</tr>
-<tr>
-<td><a href="https://nikoriak.dev/python-fundamentals/practice/03_functions/02_namespaces_legb/">Область видимості</a></td>
-<td style="text-align: right;">5</td>
-<td><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/03_functions/02_namespaces_legb.ipynb">Colab</a></td>
-<td><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/03_functions/02_namespaces_legb.ipynb">.ipynb</a></td>
-</tr>
-<tr>
-<td><a href="https://nikoriak.dev/python-fundamentals/practice/03_functions/03_first_class/">lambda, map і filter</a></td>
-<td style="text-align: right;">6</td>
-<td><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/03_functions/03_first_class.ipynb">Colab</a></td>
-<td><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/03_functions/03_first_class.ipynb">.ipynb</a></td>
-</tr>
-<tr>
-<td><a href="https://nikoriak.dev/python-fundamentals/practice/03_functions/04_decorators/">Декоратори</a></td>
-<td style="text-align: right;">6</td>
-<td><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/03_functions/04_decorators.ipynb">Colab</a></td>
-<td><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/03_functions/04_decorators.ipynb">.ipynb</a></td>
-</tr>
-<tr>
-<td><a href="https://nikoriak.dev/python-fundamentals/practice/03_functions/05_iterators_generators/">Генератори й ітератори</a></td>
-<td style="text-align: right;">6</td>
-<td><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/03_functions/05_iterators_generators.ipynb">Colab</a></td>
-<td><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/03_functions/05_iterators_generators.ipynb">.ipynb</a></td>
-</tr>
-<tr>
-<td><a href="https://nikoriak.dev/python-fundamentals/practice/03_functions/06_streaming/">Обробка великих файлів</a></td>
-<td style="text-align: right;">6</td>
-<td><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/03_functions/06_streaming.ipynb">Colab</a></td>
-<td><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/03_functions/06_streaming.ipynb">.ipynb</a></td>
-</tr>
-<tr>
-<td><a href="https://nikoriak.dev/python-fundamentals/practice/03_functions/07_recursion/">Рекурсія</a></td>
-<td style="text-align: right;">6</td>
-<td><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/03_functions/07_recursion.ipynb">Colab</a></td>
-<td><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/03_functions/07_recursion.ipynb">.ipynb</a></td>
-</tr>
-</tbody>
-</table>
-<h2 id="program">Файли, винятки, генератори й тести<a class="headerlink" href="#program" title="Permanent link">&para;</a></h2>
-<table>
-<thead>
-<tr>
-<th>Ноутбук</th>
-<th style="text-align: right;">Задач</th>
-<th>Запуск</th>
-<th>Файл</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><a href="https://nikoriak.dev/python-fundamentals/practice/04_program/01_modules_stdlib/">Модулі</a></td>
-<td style="text-align: right;">5</td>
-<td><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/04_program/01_modules_stdlib.ipynb">Colab</a></td>
-<td><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/04_program/01_modules_stdlib.ipynb">.ipynb</a></td>
-</tr>
-<tr>
-<td><a href="https://nikoriak.dev/python-fundamentals/practice/04_program/02_exceptions/">Винятки</a></td>
-<td style="text-align: right;">5</td>
-<td><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/04_program/02_exceptions.ipynb">Colab</a></td>
-<td><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/04_program/02_exceptions.ipynb">.ipynb</a></td>
-</tr>
-<tr>
-<td><a href="https://nikoriak.dev/python-fundamentals/practice/04_program/03_files_json/">Файли й JSON</a></td>
-<td style="text-align: right;">6</td>
-<td><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/04_program/03_files_json.ipynb">Colab</a></td>
-<td><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/04_program/03_files_json.ipynb">.ipynb</a></td>
-</tr>
-<tr>
-<td><a href="https://nikoriak.dev/python-fundamentals/practice/04_program/04_context_managers/">Контекстні менеджери</a></td>
-<td style="text-align: right;">5</td>
-<td><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/04_program/04_context_managers.ipynb">Colab</a></td>
-<td><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/04_program/04_context_managers.ipynb">.ipynb</a></td>
-</tr>
-<tr>
-<td><a href="https://nikoriak.dev/python-fundamentals/practice/04_program/05_regex/">Регулярні вирази</a></td>
-<td style="text-align: right;">5</td>
-<td><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/04_program/05_regex.ipynb">Colab</a></td>
-<td><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/04_program/05_regex.ipynb">.ipynb</a></td>
-</tr>
-<tr>
-<td><a href="https://nikoriak.dev/python-fundamentals/practice/04_program/06_pytest/">pytest</a></td>
-<td style="text-align: right;">6</td>
-<td><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/04_program/06_pytest.ipynb">Colab</a></td>
-<td><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/04_program/06_pytest.ipynb">.ipynb</a></td>
-</tr>
-<tr>
-<td><a href="https://nikoriak.dev/python-fundamentals/practice/04_program/07_type_hints/">Анотації типів і mypy</a></td>
-<td style="text-align: right;">8</td>
-<td><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/04_program/07_type_hints.ipynb">Colab</a></td>
-<td><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/04_program/07_type_hints.ipynb">.ipynb</a></td>
-</tr>
-</tbody>
-</table>
-<h2 id="oop">Об’єктно-орієнтоване програмування (ООП)<a class="headerlink" href="#oop" title="Permanent link">&para;</a></h2>
-<table>
-<thead>
-<tr>
-<th>Ноутбук</th>
-<th style="text-align: right;">Задач</th>
-<th>Запуск</th>
-<th>Файл</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><a href="https://nikoriak.dev/python-fundamentals/practice/05_oop/01_classes_instances/">Класи</a></td>
-<td style="text-align: right;">5</td>
-<td><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/05_oop/01_classes_instances.ipynb">Colab</a></td>
-<td><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/05_oop/01_classes_instances.ipynb">.ipynb</a></td>
-</tr>
-<tr>
-<td><a href="https://nikoriak.dev/python-fundamentals/practice/05_oop/02_class_attributes/">Атрибути класу, @classmethod, @staticmethod</a></td>
-<td style="text-align: right;">5</td>
-<td><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/05_oop/02_class_attributes.ipynb">Colab</a></td>
-<td><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/05_oop/02_class_attributes.ipynb">.ipynb</a></td>
-</tr>
-<tr>
-<td><a href="https://nikoriak.dev/python-fundamentals/practice/05_oop/03_inheritance_polymorphism/">Наслідування й поліморфізм</a></td>
-<td style="text-align: right;">6</td>
-<td><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/05_oop/03_inheritance_polymorphism.ipynb">Colab</a></td>
-<td><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/05_oop/03_inheritance_polymorphism.ipynb">.ipynb</a></td>
-</tr>
-<tr>
-<td><a href="https://nikoriak.dev/python-fundamentals/practice/05_oop/04_encapsulation_scope/">Інкапсуляція</a></td>
-<td style="text-align: right;">5</td>
-<td><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/05_oop/04_encapsulation_scope.ipynb">Colab</a></td>
-<td><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/05_oop/04_encapsulation_scope.ipynb">.ipynb</a></td>
-</tr>
-<tr>
-<td><a href="https://nikoriak.dev/python-fundamentals/practice/05_oop/05_dunder_methods/">Магічні методи</a></td>
-<td style="text-align: right;">5</td>
-<td><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/05_oop/05_dunder_methods.ipynb">Colab</a></td>
-<td><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/05_oop/05_dunder_methods.ipynb">.ipynb</a></td>
-</tr>
-<tr>
-<td><a href="https://nikoriak.dev/python-fundamentals/practice/05_oop/05a_dataclass/">dataclass і NamedTuple</a></td>
-<td style="text-align: right;">8</td>
-<td><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/05_oop/05a_dataclass.ipynb">Colab</a></td>
-<td><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/05_oop/05a_dataclass.ipynb">.ipynb</a></td>
-</tr>
-<tr>
-<td><a href="https://nikoriak.dev/python-fundamentals/practice/05_oop/06_property_descriptors/">property і дескриптори</a></td>
-<td style="text-align: right;">5</td>
-<td><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/05_oop/06_property_descriptors.ipynb">Colab</a></td>
-<td><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/05_oop/06_property_descriptors.ipynb">.ipynb</a></td>
-</tr>
-<tr>
-<td><a href="https://nikoriak.dev/python-fundamentals/practice/05_oop/07_patterns/">Патерни проєктування</a></td>
-<td style="text-align: right;">6</td>
-<td><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/05_oop/07_patterns.ipynb">Colab</a></td>
-<td><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/05_oop/07_patterns.ipynb">.ipynb</a></td>
-</tr>
-</tbody>
-</table>
-<h2 id="algorithms">Алгоритми та структури даних<a class="headerlink" href="#algorithms" title="Permanent link">&para;</a></h2>
-<table>
-<thead>
-<tr>
-<th>Ноутбук</th>
-<th style="text-align: right;">Задач</th>
-<th>Запуск</th>
-<th>Файл</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><a href="https://nikoriak.dev/python-fundamentals/practice/06_algorithms/01_big_o/">Складність алгоритмів</a></td>
-<td style="text-align: right;">6</td>
-<td><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/06_algorithms/01_big_o.ipynb">Colab</a></td>
-<td><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/06_algorithms/01_big_o.ipynb">.ipynb</a></td>
-</tr>
-<tr>
-<td><a href="https://nikoriak.dev/python-fundamentals/practice/06_algorithms/02_search/">Бінарний пошук</a></td>
-<td style="text-align: right;">6</td>
-<td><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/06_algorithms/02_search.ipynb">Colab</a></td>
-<td><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/06_algorithms/02_search.ipynb">.ipynb</a></td>
-</tr>
-<tr>
-<td><a href="https://nikoriak.dev/python-fundamentals/practice/06_algorithms/03_hashing/">Хешування</a></td>
-<td style="text-align: right;">6</td>
-<td><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/06_algorithms/03_hashing.ipynb">Colab</a></td>
-<td><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/06_algorithms/03_hashing.ipynb">.ipynb</a></td>
-</tr>
-<tr>
-<td><a href="https://nikoriak.dev/python-fundamentals/practice/06_algorithms/04_linked_list/">Зв'язний список</a></td>
-<td style="text-align: right;">5</td>
-<td><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/06_algorithms/04_linked_list.ipynb">Colab</a></td>
-<td><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/06_algorithms/04_linked_list.ipynb">.ipynb</a></td>
-</tr>
-<tr>
-<td><a href="https://nikoriak.dev/python-fundamentals/practice/06_algorithms/05_stack_queue_deque/">Стек і черга</a></td>
-<td style="text-align: right;">6</td>
-<td><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/06_algorithms/05_stack_queue_deque.ipynb">Colab</a></td>
-<td><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/06_algorithms/05_stack_queue_deque.ipynb">.ipynb</a></td>
-</tr>
-<tr>
-<td><a href="https://nikoriak.dev/python-fundamentals/practice/06_algorithms/06_sorting/">Сортування</a></td>
-<td style="text-align: right;">6</td>
-<td><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/06_algorithms/06_sorting.ipynb">Colab</a></td>
-<td><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/06_algorithms/06_sorting.ipynb">.ipynb</a></td>
-</tr>
-<tr>
-<td><a href="https://nikoriak.dev/python-fundamentals/practice/06_algorithms/07_trees/">Бінарні дерева</a></td>
-<td style="text-align: right;">6</td>
-<td><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/06_algorithms/07_trees.ipynb">Colab</a></td>
-<td><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/06_algorithms/07_trees.ipynb">.ipynb</a></td>
-</tr>
-<tr>
-<td><a href="https://nikoriak.dev/python-fundamentals/practice/06_algorithms/08_graphs/">Графи</a></td>
-<td style="text-align: right;">6</td>
-<td><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/06_algorithms/08_graphs.ipynb">Colab</a></td>
-<td><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/06_algorithms/08_graphs.ipynb">.ipynb</a></td>
-</tr>
-<tr>
-<td><a href="https://nikoriak.dev/python-fundamentals/practice/06_algorithms/09_greedy_dp/">Динамічне програмування</a></td>
-<td style="text-align: right;">6</td>
-<td><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/06_algorithms/09_greedy_dp.ipynb">Colab</a></td>
-<td><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/06_algorithms/09_greedy_dp.ipynb">.ipynb</a></td>
-</tr>
-</tbody>
-</table>
-<h2 id="concurrency">Потоки, процеси й asyncio<a class="headerlink" href="#concurrency" title="Permanent link">&para;</a></h2>
-<table>
-<thead>
-<tr>
-<th>Ноутбук</th>
-<th style="text-align: right;">Задач</th>
-<th>Запуск</th>
-<th>Файл</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><a href="https://nikoriak.dev/python-fundamentals/practice/07_concurrency/01_wait_or_compute/">I/O-bound і CPU-bound</a></td>
-<td style="text-align: right;">5</td>
-<td><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/07_concurrency/01_wait_or_compute.ipynb">Colab</a></td>
-<td><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/07_concurrency/01_wait_or_compute.ipynb">.ipynb</a></td>
-</tr>
-<tr>
-<td><a href="https://nikoriak.dev/python-fundamentals/practice/07_concurrency/02_threads/">Потоки</a></td>
-<td style="text-align: right;">6</td>
-<td><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/07_concurrency/02_threads.ipynb">Colab</a></td>
-<td><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/07_concurrency/02_threads.ipynb">.ipynb</a></td>
-</tr>
-<tr>
-<td><a href="https://nikoriak.dev/python-fundamentals/practice/07_concurrency/03_scraper/">Парсинг на Python</a></td>
-<td style="text-align: right;">6</td>
-<td><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/07_concurrency/03_scraper.ipynb">Colab</a></td>
-<td><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/07_concurrency/03_scraper.ipynb">.ipynb</a></td>
-</tr>
-<tr>
-<td><a href="https://nikoriak.dev/python-fundamentals/practice/07_concurrency/04_processes/">Multiprocessing</a></td>
-<td style="text-align: right;">5</td>
-<td><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/07_concurrency/04_processes.ipynb">Colab</a></td>
-<td><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/07_concurrency/04_processes.ipynb">.ipynb</a></td>
-</tr>
-<tr>
-<td><a href="https://nikoriak.dev/python-fundamentals/practice/07_concurrency/05_asyncio/">asyncio</a></td>
-<td style="text-align: right;">6</td>
-<td><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/07_concurrency/05_asyncio.ipynb">Colab</a></td>
-<td><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/07_concurrency/05_asyncio.ipynb">.ipynb</a></td>
-</tr>
-</tbody>
-</table>
-<h2 id="pandas">Аналіз даних у pandas<a class="headerlink" href="#pandas" title="Permanent link">&para;</a></h2>
-<table>
-<thead>
-<tr>
-<th>Ноутбук</th>
-<th style="text-align: right;">Задач</th>
-<th>Запуск</th>
-<th>Файл</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><a href="https://nikoriak.dev/data-science-visualization/practice/01_pandas/01_series_dataframe/">Series і DataFrame</a></td>
-<td style="text-align: right;">6</td>
-<td><a href="https://colab.research.google.com/github/NikoriakViktor/data-science-visualization/blob/main/docs/practice/01_pandas/01_series_dataframe.ipynb">Colab</a></td>
-<td><a href="https://github.com/NikoriakViktor/data-science-visualization/raw/refs/heads/main/docs/practice/01_pandas/01_series_dataframe.ipynb">.ipynb</a></td>
-</tr>
-<tr>
-<td><a href="https://nikoriak.dev/data-science-visualization/practice/01_pandas/02_read_csv_first_look/">read_csv і перший погляд</a></td>
-<td style="text-align: right;">6</td>
-<td><a href="https://colab.research.google.com/github/NikoriakViktor/data-science-visualization/blob/main/docs/practice/01_pandas/02_read_csv_first_look.ipynb">Colab</a></td>
-<td><a href="https://github.com/NikoriakViktor/data-science-visualization/raw/refs/heads/main/docs/practice/01_pandas/02_read_csv_first_look.ipynb">.ipynb</a></td>
-</tr>
-<tr>
-<td><a href="https://nikoriak.dev/data-science-visualization/practice/01_pandas/03_dtypes_memory/">Типи даних і пам'ять</a></td>
-<td style="text-align: right;">6</td>
-<td><a href="https://colab.research.google.com/github/NikoriakViktor/data-science-visualization/blob/main/docs/practice/01_pandas/03_dtypes_memory.ipynb">Colab</a></td>
-<td><a href="https://github.com/NikoriakViktor/data-science-visualization/raw/refs/heads/main/docs/practice/01_pandas/03_dtypes_memory.ipynb">.ipynb</a></td>
-</tr>
-<tr>
-<td><a href="https://nikoriak.dev/data-science-visualization/practice/01_pandas/04_filtering/">Фільтрація: loc, query і булеві маски</a></td>
-<td style="text-align: right;">6</td>
-<td><a href="https://colab.research.google.com/github/NikoriakViktor/data-science-visualization/blob/main/docs/practice/01_pandas/04_filtering.ipynb">Colab</a></td>
-<td><a href="https://github.com/NikoriakViktor/data-science-visualization/raw/refs/heads/main/docs/practice/01_pandas/04_filtering.ipynb">.ipynb</a></td>
-</tr>
-<tr>
-<td><a href="https://nikoriak.dev/data-science-visualization/practice/01_pandas/05_groupby/">groupby і агрегації</a></td>
-<td style="text-align: right;">6</td>
-<td><a href="https://colab.research.google.com/github/NikoriakViktor/data-science-visualization/blob/main/docs/practice/01_pandas/05_groupby.ipynb">Colab</a></td>
-<td><a href="https://github.com/NikoriakViktor/data-science-visualization/raw/refs/heads/main/docs/practice/01_pandas/05_groupby.ipynb">.ipynb</a></td>
-</tr>
-<tr>
-<td><a href="https://nikoriak.dev/data-science-visualization/practice/01_pandas/06_dates/">Дати: .dt і resample</a></td>
-<td style="text-align: right;">6</td>
-<td><a href="https://colab.research.google.com/github/NikoriakViktor/data-science-visualization/blob/main/docs/practice/01_pandas/06_dates.ipynb">Colab</a></td>
-<td><a href="https://github.com/NikoriakViktor/data-science-visualization/raw/refs/heads/main/docs/practice/01_pandas/06_dates.ipynb">.ipynb</a></td>
-</tr>
-<tr>
-<td><a href="https://nikoriak.dev/data-science-visualization/practice/01_pandas/07_merge_concat/">merge і concat</a></td>
-<td style="text-align: right;">5</td>
-<td><a href="https://colab.research.google.com/github/NikoriakViktor/data-science-visualization/blob/main/docs/practice/01_pandas/07_merge_concat.ipynb">Colab</a></td>
-<td><a href="https://github.com/NikoriakViktor/data-science-visualization/raw/refs/heads/main/docs/practice/01_pandas/07_merge_concat.ipynb">.ipynb</a></td>
-</tr>
-</tbody>
-</table>
-<h2 id="matplotlib">Графіки в Matplotlib<a class="headerlink" href="#matplotlib" title="Permanent link">&para;</a></h2>
-<table>
-<thead>
-<tr>
-<th>Ноутбук</th>
-<th style="text-align: right;">Задач</th>
-<th>Запуск</th>
-<th>Файл</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><a href="https://nikoriak.dev/data-science-visualization/practice/02_matplotlib/01_line_plot/">Лінійний графік</a></td>
-<td style="text-align: right;">5</td>
-<td><a href="https://colab.research.google.com/github/NikoriakViktor/data-science-visualization/blob/main/docs/practice/02_matplotlib/01_line_plot.ipynb">Colab</a></td>
-<td><a href="https://github.com/NikoriakViktor/data-science-visualization/raw/refs/heads/main/docs/practice/02_matplotlib/01_line_plot.ipynb">.ipynb</a></td>
-</tr>
-<tr>
-<td><a href="https://nikoriak.dev/data-science-visualization/practice/02_matplotlib/02_bar_chart/">Стовпчаста діаграма</a></td>
-<td style="text-align: right;">5</td>
-<td><a href="https://colab.research.google.com/github/NikoriakViktor/data-science-visualization/blob/main/docs/practice/02_matplotlib/02_bar_chart.ipynb">Colab</a></td>
-<td><a href="https://github.com/NikoriakViktor/data-science-visualization/raw/refs/heads/main/docs/practice/02_matplotlib/02_bar_chart.ipynb">.ipynb</a></td>
-</tr>
-<tr>
-<td><a href="https://nikoriak.dev/data-science-visualization/practice/02_matplotlib/03_histogram/">Гістограма</a></td>
-<td style="text-align: right;">6</td>
-<td><a href="https://colab.research.google.com/github/NikoriakViktor/data-science-visualization/blob/main/docs/practice/02_matplotlib/03_histogram.ipynb">Colab</a></td>
-<td><a href="https://github.com/NikoriakViktor/data-science-visualization/raw/refs/heads/main/docs/practice/02_matplotlib/03_histogram.ipynb">.ipynb</a></td>
-</tr>
-<tr>
-<td><a href="https://nikoriak.dev/data-science-visualization/practice/02_matplotlib/04_subplots/">Figure, Axes і subplots</a></td>
-<td style="text-align: right;">5</td>
-<td><a href="https://colab.research.google.com/github/NikoriakViktor/data-science-visualization/blob/main/docs/practice/02_matplotlib/04_subplots.ipynb">Colab</a></td>
-<td><a href="https://github.com/NikoriakViktor/data-science-visualization/raw/refs/heads/main/docs/practice/02_matplotlib/04_subplots.ipynb">.ipynb</a></td>
-</tr>
-<tr>
-<td><a href="https://nikoriak.dev/data-science-visualization/practice/02_matplotlib/05_styles_annotate_save/">Кольори, стилі, анотації й збереження</a></td>
-<td style="text-align: right;">5</td>
-<td><a href="https://colab.research.google.com/github/NikoriakViktor/data-science-visualization/blob/main/docs/practice/02_matplotlib/05_styles_annotate_save.ipynb">Colab</a></td>
-<td><a href="https://github.com/NikoriakViktor/data-science-visualization/raw/refs/heads/main/docs/practice/02_matplotlib/05_styles_annotate_save.ipynb">.ipynb</a></td>
-</tr>
-</tbody>
-</table>
-<h2 id="seaborn-plotly">Seaborn і Plotly<a class="headerlink" href="#seaborn-plotly" title="Permanent link">&para;</a></h2>
-<table>
-<thead>
-<tr>
-<th>Ноутбук</th>
-<th style="text-align: right;">Задач</th>
-<th>Запуск</th>
-<th>Файл</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><a href="https://nikoriak.dev/data-science-visualization/practice/03_seaborn_plotly/01_distributions/">Розподіли: boxplot, violinplot, histplot</a></td>
-<td style="text-align: right;">5</td>
-<td><a href="https://colab.research.google.com/github/NikoriakViktor/data-science-visualization/blob/main/docs/practice/03_seaborn_plotly/01_distributions.ipynb">Colab</a></td>
-<td><a href="https://github.com/NikoriakViktor/data-science-visualization/raw/refs/heads/main/docs/practice/03_seaborn_plotly/01_distributions.ipynb">.ipynb</a></td>
-</tr>
-<tr>
-<td><a href="https://nikoriak.dev/data-science-visualization/practice/03_seaborn_plotly/02_heatmaps/">Кореляції і heatmap</a></td>
-<td style="text-align: right;">6</td>
-<td><a href="https://colab.research.google.com/github/NikoriakViktor/data-science-visualization/blob/main/docs/practice/03_seaborn_plotly/02_heatmaps.ipynb">Colab</a></td>
-<td><a href="https://github.com/NikoriakViktor/data-science-visualization/raw/refs/heads/main/docs/practice/03_seaborn_plotly/02_heatmaps.ipynb">.ipynb</a></td>
-</tr>
-<tr>
-<td><a href="https://nikoriak.dev/data-science-visualization/practice/03_seaborn_plotly/03_pairplot/">Pairplot</a></td>
-<td style="text-align: right;">5</td>
-<td><a href="https://colab.research.google.com/github/NikoriakViktor/data-science-visualization/blob/main/docs/practice/03_seaborn_plotly/03_pairplot.ipynb">Colab</a></td>
-<td><a href="https://github.com/NikoriakViktor/data-science-visualization/raw/refs/heads/main/docs/practice/03_seaborn_plotly/03_pairplot.ipynb">.ipynb</a></td>
-</tr>
-<tr>
-<td><a href="https://nikoriak.dev/data-science-visualization/practice/03_seaborn_plotly/04_plotly_express/">Інтерактивні графіки в Plotly Express</a></td>
-<td style="text-align: right;">5</td>
-<td><a href="https://colab.research.google.com/github/NikoriakViktor/data-science-visualization/blob/main/docs/practice/03_seaborn_plotly/04_plotly_express.ipynb">Colab</a></td>
-<td><a href="https://github.com/NikoriakViktor/data-science-visualization/raw/refs/heads/main/docs/practice/03_seaborn_plotly/04_plotly_express.ipynb">.ipynb</a></td>
-</tr>
-<tr>
-<td><a href="https://nikoriak.dev/data-science-visualization/practice/03_seaborn_plotly/05_plotly_layout/">Налаштування Plotly: hover, facet, layout</a></td>
-<td style="text-align: right;">6</td>
-<td><a href="https://colab.research.google.com/github/NikoriakViktor/data-science-visualization/blob/main/docs/practice/03_seaborn_plotly/05_plotly_layout.ipynb">Colab</a></td>
-<td><a href="https://github.com/NikoriakViktor/data-science-visualization/raw/refs/heads/main/docs/practice/03_seaborn_plotly/05_plotly_layout.ipynb">.ipynb</a></td>
-</tr>
-</tbody>
-</table>
-<h2 id="real-datasets">Робота з реальними даними<a class="headerlink" href="#real-datasets" title="Permanent link">&para;</a></h2>
-<table>
-<thead>
-<tr>
-<th>Ноутбук</th>
-<th style="text-align: right;">Задач</th>
-<th>Запуск</th>
-<th>Файл</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><a href="https://nikoriak.dev/data-science-visualization/practice/04_real_datasets/01_read_formats/">CSV з Excel: роздільники й кодування</a></td>
-<td style="text-align: right;">6</td>
-<td><a href="https://colab.research.google.com/github/NikoriakViktor/data-science-visualization/blob/main/docs/practice/04_real_datasets/01_read_formats.ipynb">Colab</a></td>
-<td><a href="https://github.com/NikoriakViktor/data-science-visualization/raw/refs/heads/main/docs/practice/04_real_datasets/01_read_formats.ipynb">.ipynb</a></td>
-</tr>
-<tr>
-<td><a href="https://nikoriak.dev/data-science-visualization/practice/04_real_datasets/02_salary_cleaning/">Очищення даних: melt і типи</a></td>
-<td style="text-align: right;">6</td>
-<td><a href="https://colab.research.google.com/github/NikoriakViktor/data-science-visualization/blob/main/docs/practice/04_real_datasets/02_salary_cleaning.ipynb">Colab</a></td>
-<td><a href="https://github.com/NikoriakViktor/data-science-visualization/raw/refs/heads/main/docs/practice/04_real_datasets/02_salary_cleaning.ipynb">.ipynb</a></td>
-</tr>
-<tr>
-<td><a href="https://nikoriak.dev/data-science-visualization/practice/04_real_datasets/03_explore_filters/">Огляд таблиці й фільтри</a></td>
-<td style="text-align: right;">6</td>
-<td><a href="https://colab.research.google.com/github/NikoriakViktor/data-science-visualization/blob/main/docs/practice/04_real_datasets/03_explore_filters.ipynb">Colab</a></td>
-<td><a href="https://github.com/NikoriakViktor/data-science-visualization/raw/refs/heads/main/docs/practice/04_real_datasets/03_explore_filters.ipynb">.ipynb</a></td>
-</tr>
-<tr>
-<td><a href="https://nikoriak.dev/data-science-visualization/practice/04_real_datasets/04_groupby/">Групування: agg, transform, rank</a></td>
-<td style="text-align: right;">6</td>
-<td><a href="https://colab.research.google.com/github/NikoriakViktor/data-science-visualization/blob/main/docs/practice/04_real_datasets/04_groupby.ipynb">Colab</a></td>
-<td><a href="https://github.com/NikoriakViktor/data-science-visualization/raw/refs/heads/main/docs/practice/04_real_datasets/04_groupby.ipynb">.ipynb</a></td>
-</tr>
-<tr>
-<td><a href="https://nikoriak.dev/data-science-visualization/practice/04_real_datasets/05_merge/">merge: ключі й пастки</a></td>
-<td style="text-align: right;">6</td>
-<td><a href="https://colab.research.google.com/github/NikoriakViktor/data-science-visualization/blob/main/docs/practice/04_real_datasets/05_merge.ipynb">Colab</a></td>
-<td><a href="https://github.com/NikoriakViktor/data-science-visualization/raw/refs/heads/main/docs/practice/04_real_datasets/05_merge.ipynb">.ipynb</a></td>
-</tr>
-<tr>
-<td><a href="https://nikoriak.dev/data-science-visualization/practice/04_real_datasets/06_reshape/">pivot, pivot_table і melt</a></td>
-<td style="text-align: right;">5</td>
-<td><a href="https://colab.research.google.com/github/NikoriakViktor/data-science-visualization/blob/main/docs/practice/04_real_datasets/06_reshape.ipynb">Colab</a></td>
-<td><a href="https://github.com/NikoriakViktor/data-science-visualization/raw/refs/heads/main/docs/practice/04_real_datasets/06_reshape.ipynb">.ipynb</a></td>
-</tr>
-<tr>
-<td><a href="https://nikoriak.dev/data-science-visualization/practice/04_real_datasets/07_ports_big_file/">Часові пояси і великий CSV</a></td>
-<td style="text-align: right;">7</td>
-<td><a href="https://colab.research.google.com/github/NikoriakViktor/data-science-visualization/blob/main/docs/practice/04_real_datasets/07_ports_big_file.ipynb">Colab</a></td>
-<td><a href="https://github.com/NikoriakViktor/data-science-visualization/raw/refs/heads/main/docs/practice/04_real_datasets/07_ports_big_file.ipynb">.ipynb</a></td>
-</tr>
-</tbody>
-</table>
-<h2 id="duckdb">SQL у DuckDB<a class="headerlink" href="#duckdb" title="Permanent link">&para;</a></h2>
-<table>
-<thead>
-<tr>
-<th>Ноутбук</th>
-<th style="text-align: right;">Задач</th>
-<th>Запуск</th>
-<th>Файл</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><a href="https://nikoriak.dev/data-science-visualization/practice/05_duckdb/01_first_queries/">Перші запити в DuckDB</a></td>
-<td style="text-align: right;">5</td>
-<td><a href="https://colab.research.google.com/github/NikoriakViktor/data-science-visualization/blob/main/docs/practice/05_duckdb/01_first_queries.ipynb">Colab</a></td>
-<td><a href="https://github.com/NikoriakViktor/data-science-visualization/raw/refs/heads/main/docs/practice/05_duckdb/01_first_queries.ipynb">.ipynb</a></td>
-</tr>
-<tr>
-<td><a href="https://nikoriak.dev/data-science-visualization/practice/05_duckdb/02_group_by/">Агрегації: GROUP BY, HAVING, PIVOT</a></td>
-<td style="text-align: right;">5</td>
-<td><a href="https://colab.research.google.com/github/NikoriakViktor/data-science-visualization/blob/main/docs/practice/05_duckdb/02_group_by.ipynb">Colab</a></td>
-<td><a href="https://github.com/NikoriakViktor/data-science-visualization/raw/refs/heads/main/docs/practice/05_duckdb/02_group_by.ipynb">.ipynb</a></td>
-</tr>
-<tr>
-<td><a href="https://nikoriak.dev/data-science-visualization/practice/05_duckdb/03_window_functions/">Віконні функції SQL</a></td>
-<td style="text-align: right;">5</td>
-<td><a href="https://colab.research.google.com/github/NikoriakViktor/data-science-visualization/blob/main/docs/practice/05_duckdb/03_window_functions.ipynb">Colab</a></td>
-<td><a href="https://github.com/NikoriakViktor/data-science-visualization/raw/refs/heads/main/docs/practice/05_duckdb/03_window_functions.ipynb">.ipynb</a></td>
-</tr>
-<tr>
-<td><a href="https://nikoriak.dev/data-science-visualization/practice/05_duckdb/04_pandas_duckdb/">pandas і DuckDB разом</a></td>
-<td style="text-align: right;">5</td>
-<td><a href="https://colab.research.google.com/github/NikoriakViktor/data-science-visualization/blob/main/docs/practice/05_duckdb/04_pandas_duckdb.ipynb">Colab</a></td>
-<td><a href="https://github.com/NikoriakViktor/data-science-visualization/raw/refs/heads/main/docs/practice/05_duckdb/04_pandas_duckdb.ipynb">.ipynb</a></td>
-</tr>
-<tr>
-<td><a href="https://nikoriak.dev/data-science-visualization/practice/05_duckdb/05_formats/">Формати: CSV, Parquet і розбиття на папки</a></td>
-<td style="text-align: right;">5</td>
-<td><a href="https://colab.research.google.com/github/NikoriakViktor/data-science-visualization/blob/main/docs/practice/05_duckdb/05_formats.ipynb">Colab</a></td>
-<td><a href="https://github.com/NikoriakViktor/data-science-visualization/raw/refs/heads/main/docs/practice/05_duckdb/05_formats.ipynb">.ipynb</a></td>
-</tr>
-<tr>
-<td><a href="https://nikoriak.dev/data-science-visualization/practice/05_duckdb/06_lake_layers/">Озеро даних: bronze → silver</a></td>
-<td style="text-align: right;">6</td>
-<td><a href="https://colab.research.google.com/github/NikoriakViktor/data-science-visualization/blob/main/docs/practice/05_duckdb/06_lake_layers.ipynb">Colab</a></td>
-<td><a href="https://github.com/NikoriakViktor/data-science-visualization/raw/refs/heads/main/docs/practice/05_duckdb/06_lake_layers.ipynb">.ipynb</a></td>
-</tr>
-<tr>
-<td><a href="https://nikoriak.dev/data-science-visualization/practice/05_duckdb/07_star_schema/">Зіркова схема і gold-вітрини</a></td>
-<td style="text-align: right;">6</td>
-<td><a href="https://colab.research.google.com/github/NikoriakViktor/data-science-visualization/blob/main/docs/practice/05_duckdb/07_star_schema.ipynb">Colab</a></td>
-<td><a href="https://github.com/NikoriakViktor/data-science-visualization/raw/refs/heads/main/docs/practice/05_duckdb/07_star_schema.ipynb">.ipynb</a></td>
-</tr>
-</tbody>
-</table>
-<p><a href="#start">Повернутися до вибору теми</a> · <a href="../books/">Усі книги українською</a></p>
+</details>
+<!-- generated by tools/practice.py -->
+<div id="practice-catalog" lang="uk">
+<p class="pc-stats">Ноутбуків — 78 · Завдань — 452</p>
+<section><h2 id="basics">Основи Python</h2>
+<ul>
+<li data-id="python-fundamentals/practice/02_basics/01_variables_types" data-level="1"><div><a class="pc-name" href="/python-fundamentals/practice/02_basics/01_variables_types/">Змінні й типи даних Python: задачі з розв&#x27;язками</a><small>Базовий · Завдань 6</small></div><div class="pc-actions"><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/02_basics/01_variables_types.ipynb" aria-label="Colab · Змінні й типи даних Python: задачі з розв&#x27;язками">Colab</a><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/02_basics/01_variables_types.ipynb" aria-label=".ipynb · Змінні й типи даних Python: задачі з розв&#x27;язками">.ipynb</a></div></li>
+<li data-id="python-fundamentals/practice/02_basics/09_errors_imports" data-level="1"><div><a class="pc-name" href="/python-fundamentals/practice/02_basics/09_errors_imports/">try except та import у Python: прості задачі</a><small>Базовий · Завдань 5</small></div><div class="pc-actions"><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/02_basics/09_errors_imports.ipynb" aria-label="Colab · try except та import у Python: прості задачі">Colab</a><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/02_basics/09_errors_imports.ipynb" aria-label=".ipynb · try except та import у Python: прості задачі">.ipynb</a></div></li>
+<li data-id="python-fundamentals/practice/02_basics/02_str_numbers" data-level="1"><div><a class="pc-name" href="/python-fundamentals/practice/02_basics/02_str_numbers/">Рядки й числа в Python: задачі з розв&#x27;язками</a><small>Базовий · Завдань 8</small></div><div class="pc-actions"><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/02_basics/02_str_numbers.ipynb" aria-label="Colab · Рядки й числа в Python: задачі з розв&#x27;язками">Colab</a><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/02_basics/02_str_numbers.ipynb" aria-label=".ipynb · Рядки й числа в Python: задачі з розв&#x27;язками">.ipynb</a></div></li>
+<li data-id="python-fundamentals/practice/02_basics/03_ord_chr" data-level="1"><div><a class="pc-name" href="/python-fundamentals/practice/02_basics/03_ord_chr/">ord() і chr() у Python: задачі та шифр Цезаря</a><small>Базовий · Завдань 5</small></div><div class="pc-actions"><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/02_basics/03_ord_chr.ipynb" aria-label="Colab · ord() і chr() у Python: задачі та шифр Цезаря">Colab</a><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/02_basics/03_ord_chr.ipynb" aria-label=".ipynb · ord() і chr() у Python: задачі та шифр Цезаря">.ipynb</a></div></li>
+<li data-id="python-fundamentals/practice/02_basics/04_bool_conditions" data-level="1"><div><a class="pc-name" href="/python-fundamentals/practice/02_basics/04_bool_conditions/">Умовний оператор if у Python: задачі з розв&#x27;язками</a><small>Базовий · Завдань 6</small></div><div class="pc-actions"><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/02_basics/04_bool_conditions.ipynb" aria-label="Colab · Умовний оператор if у Python: задачі з розв&#x27;язками">Colab</a><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/02_basics/04_bool_conditions.ipynb" aria-label=".ipynb · Умовний оператор if у Python: задачі з розв&#x27;язками">.ipynb</a></div></li>
+<li data-id="python-fundamentals/practice/02_basics/05_match_case" data-level="1"><div><a class="pc-name" href="/python-fundamentals/practice/02_basics/05_match_case/">match case у Python: приклади й задачі з розв&#x27;язками</a><small>Базовий · Завдань 3</small></div><div class="pc-actions"><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/02_basics/05_match_case.ipynb" aria-label="Colab · match case у Python: приклади й задачі з розв&#x27;язками">Colab</a><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/02_basics/05_match_case.ipynb" aria-label=".ipynb · match case у Python: приклади й задачі з розв&#x27;язками">.ipynb</a></div></li>
+<li data-id="python-fundamentals/practice/02_basics/06_lists_tuples_sets" data-level="1"><div><a class="pc-name" href="/python-fundamentals/practice/02_basics/06_lists_tuples_sets/">Списки, кортежі та множини Python: задачі з розв&#x27;язками</a><small>Базовий · Завдань 7</small></div><div class="pc-actions"><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/02_basics/06_lists_tuples_sets.ipynb" aria-label="Colab · Списки, кортежі та множини Python: задачі з розв&#x27;язками">Colab</a><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/02_basics/06_lists_tuples_sets.ipynb" aria-label=".ipynb · Списки, кортежі та множини Python: задачі з розв&#x27;язками">.ipynb</a></div></li>
+<li data-id="python-fundamentals/practice/02_basics/08_loops_for_while" data-level="1"><div><a class="pc-name" href="/python-fundamentals/practice/02_basics/08_loops_for_while/">Цикли for і while у Python: задачі з розв&#x27;язками</a><small>Базовий · Завдань 6</small></div><div class="pc-actions"><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/02_basics/08_loops_for_while.ipynb" aria-label="Colab · Цикли for і while у Python: задачі з розв&#x27;язками">Colab</a><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/02_basics/08_loops_for_while.ipynb" aria-label=".ipynb · Цикли for і while у Python: задачі з розв&#x27;язками">.ipynb</a></div></li>
+<li data-id="python-fundamentals/practice/02_basics/07_dicts_comprehensions" data-level="1"><div><a class="pc-name" href="/python-fundamentals/practice/02_basics/07_dicts_comprehensions/">Словники Python: задачі з розв&#x27;язками й comprehensions</a><small>Базовий · Завдань 12</small></div><div class="pc-actions"><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/02_basics/07_dicts_comprehensions.ipynb" aria-label="Colab · Словники Python: задачі з розв&#x27;язками й comprehensions">Colab</a><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/02_basics/07_dicts_comprehensions.ipynb" aria-label=".ipynb · Словники Python: задачі з розв&#x27;язками й comprehensions">.ipynb</a></div></li>
+<li data-id="python-fundamentals/practice/02_basics/10_files_formats" data-level="1"><div><a class="pc-name" href="/python-fundamentals/practice/02_basics/10_files_formats/">Робота з файлами в Python: задачі на txt, JSON і CSV</a><small>Базовий · Завдань 5</small></div><div class="pc-actions"><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/02_basics/10_files_formats.ipynb" aria-label="Colab · Робота з файлами в Python: задачі на txt, JSON і CSV">Colab</a><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/02_basics/10_files_formats.ipynb" aria-label=".ipynb · Робота з файлами в Python: задачі на txt, JSON і CSV">.ipynb</a></div></li>
+</ul></section>
+<section><h2 id="functions">Функції та аргументи</h2>
+<ul>
+<li data-id="python-fundamentals/practice/03_functions/01_functions_args" data-level="2"><div><a class="pc-name" href="/python-fundamentals/practice/03_functions/01_functions_args/">Функції Python: задачі на аргументи, *args і return</a><small>Середній · Завдань 6</small></div><div class="pc-actions"><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/03_functions/01_functions_args.ipynb" aria-label="Colab · Функції Python: задачі на аргументи, *args і return">Colab</a><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/03_functions/01_functions_args.ipynb" aria-label=".ipynb · Функції Python: задачі на аргументи, *args і return">.ipynb</a></div></li>
+<li data-id="python-fundamentals/practice/03_functions/01a_args_kwargs" data-level="2"><div><a class="pc-name" href="/python-fundamentals/practice/03_functions/01a_args_kwargs/">*args і **kwargs у Python: задачі з розв&#x27;язками</a><small>Середній · Завдань 8</small></div><div class="pc-actions"><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/03_functions/01a_args_kwargs.ipynb" aria-label="Colab · *args і **kwargs у Python: задачі з розв&#x27;язками">Colab</a><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/03_functions/01a_args_kwargs.ipynb" aria-label=".ipynb · *args і **kwargs у Python: задачі з розв&#x27;язками">.ipynb</a></div></li>
+<li data-id="python-fundamentals/practice/03_functions/02_namespaces_legb" data-level="2"><div><a class="pc-name" href="/python-fundamentals/practice/03_functions/02_namespaces_legb/">Область видимості в Python: задачі на global і nonlocal</a><small>Середній · Завдань 5</small></div><div class="pc-actions"><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/03_functions/02_namespaces_legb.ipynb" aria-label="Colab · Область видимості в Python: задачі на global і nonlocal">Colab</a><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/03_functions/02_namespaces_legb.ipynb" aria-label=".ipynb · Область видимості в Python: задачі на global і nonlocal">.ipynb</a></div></li>
+<li data-id="python-fundamentals/practice/03_functions/03_first_class" data-level="2"><div><a class="pc-name" href="/python-fundamentals/practice/03_functions/03_first_class/">lambda, map і filter у Python: задачі з розв&#x27;язками</a><small>Середній · Завдань 6</small></div><div class="pc-actions"><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/03_functions/03_first_class.ipynb" aria-label="Colab · lambda, map і filter у Python: задачі з розв&#x27;язками">Colab</a><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/03_functions/03_first_class.ipynb" aria-label=".ipynb · lambda, map і filter у Python: задачі з розв&#x27;язками">.ipynb</a></div></li>
+<li data-id="python-fundamentals/practice/03_functions/04_decorators" data-level="2"><div><a class="pc-name" href="/python-fundamentals/practice/03_functions/04_decorators/">Декоратори Python: задачі з розв&#x27;язками</a><small>Середній · Завдань 6</small></div><div class="pc-actions"><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/03_functions/04_decorators.ipynb" aria-label="Colab · Декоратори Python: задачі з розв&#x27;язками">Colab</a><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/03_functions/04_decorators.ipynb" aria-label=".ipynb · Декоратори Python: задачі з розв&#x27;язками">.ipynb</a></div></li>
+<li data-id="python-fundamentals/practice/03_functions/05_iterators_generators" data-level="2"><div><a class="pc-name" href="/python-fundamentals/practice/03_functions/05_iterators_generators/">Генератори й ітератори Python: задачі на yield</a><small>Середній · Завдань 6</small></div><div class="pc-actions"><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/03_functions/05_iterators_generators.ipynb" aria-label="Colab · Генератори й ітератори Python: задачі на yield">Colab</a><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/03_functions/05_iterators_generators.ipynb" aria-label=".ipynb · Генератори й ітератори Python: задачі на yield">.ipynb</a></div></li>
+<li data-id="python-fundamentals/practice/03_functions/06_streaming" data-level="2"><div><a class="pc-name" href="/python-fundamentals/practice/03_functions/06_streaming/">Обробка великих файлів у Python: задачі на генератори</a><small>Середній · Завдань 6</small></div><div class="pc-actions"><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/03_functions/06_streaming.ipynb" aria-label="Colab · Обробка великих файлів у Python: задачі на генератори">Colab</a><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/03_functions/06_streaming.ipynb" aria-label=".ipynb · Обробка великих файлів у Python: задачі на генератори">.ipynb</a></div></li>
+<li data-id="python-fundamentals/practice/03_functions/07_recursion" data-level="2"><div><a class="pc-name" href="/python-fundamentals/practice/03_functions/07_recursion/">Рекурсія в Python: задачі з розв&#x27;язками</a><small>Середній · Завдань 6</small></div><div class="pc-actions"><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/03_functions/07_recursion.ipynb" aria-label="Colab · Рекурсія в Python: задачі з розв&#x27;язками">Colab</a><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/03_functions/07_recursion.ipynb" aria-label=".ipynb · Рекурсія в Python: задачі з розв&#x27;язками">.ipynb</a></div></li>
+</ul></section>
+<section><h2 id="program">Файли, винятки та тести</h2>
+<ul>
+<li data-id="python-fundamentals/practice/04_program/01_modules_stdlib" data-level="2"><div><a class="pc-name" href="/python-fundamentals/practice/04_program/01_modules_stdlib/">Модулі Python: задачі на datetime, Counter, statistics</a><small>Середній · Завдань 5</small></div><div class="pc-actions"><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/04_program/01_modules_stdlib.ipynb" aria-label="Colab · Модулі Python: задачі на datetime, Counter, statistics">Colab</a><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/04_program/01_modules_stdlib.ipynb" aria-label=".ipynb · Модулі Python: задачі на datetime, Counter, statistics">.ipynb</a></div></li>
+<li data-id="python-fundamentals/practice/04_program/02_exceptions" data-level="2"><div><a class="pc-name" href="/python-fundamentals/practice/04_program/02_exceptions/">Винятки Python: задачі на try, except, raise</a><small>Середній · Завдань 6</small></div><div class="pc-actions"><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/04_program/02_exceptions.ipynb" aria-label="Colab · Винятки Python: задачі на try, except, raise">Colab</a><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/04_program/02_exceptions.ipynb" aria-label=".ipynb · Винятки Python: задачі на try, except, raise">.ipynb</a></div></li>
+<li data-id="python-fundamentals/practice/04_program/03_files_json" data-level="2"><div><a class="pc-name" href="/python-fundamentals/practice/04_program/03_files_json/">Файли й JSON у Python: задачі з розв&#x27;язками</a><small>Середній · Завдань 6</small></div><div class="pc-actions"><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/04_program/03_files_json.ipynb" aria-label="Colab · Файли й JSON у Python: задачі з розв&#x27;язками">Colab</a><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/04_program/03_files_json.ipynb" aria-label=".ipynb · Файли й JSON у Python: задачі з розв&#x27;язками">.ipynb</a></div></li>
+<li data-id="python-fundamentals/practice/04_program/04_context_managers" data-level="2"><div><a class="pc-name" href="/python-fundamentals/practice/04_program/04_context_managers/">Контекстні менеджери Python: задачі на with</a><small>Середній · Завдань 5</small></div><div class="pc-actions"><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/04_program/04_context_managers.ipynb" aria-label="Colab · Контекстні менеджери Python: задачі на with">Colab</a><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/04_program/04_context_managers.ipynb" aria-label=".ipynb · Контекстні менеджери Python: задачі на with">.ipynb</a></div></li>
+<li data-id="python-fundamentals/practice/04_program/05_regex" data-level="2"><div><a class="pc-name" href="/python-fundamentals/practice/04_program/05_regex/">Регулярні вирази Python: задачі з розв&#x27;язками</a><small>Середній · Завдань 5</small></div><div class="pc-actions"><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/04_program/05_regex.ipynb" aria-label="Colab · Регулярні вирази Python: задачі з розв&#x27;язками">Colab</a><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/04_program/05_regex.ipynb" aria-label=".ipynb · Регулярні вирази Python: задачі з розв&#x27;язками">.ipynb</a></div></li>
+<li data-id="python-fundamentals/practice/04_program/06_pytest" data-level="2"><div><a class="pc-name" href="/python-fundamentals/practice/04_program/06_pytest/">pytest: задачі на тести, parametrize і Mock</a><small>Середній · Завдань 6</small></div><div class="pc-actions"><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/04_program/06_pytest.ipynb" aria-label="Colab · pytest: задачі на тести, parametrize і Mock">Colab</a><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/04_program/06_pytest.ipynb" aria-label=".ipynb · pytest: задачі на тести, parametrize і Mock">.ipynb</a></div></li>
+<li data-id="python-fundamentals/practice/04_program/07_type_hints" data-level="2"><div><a class="pc-name" href="/python-fundamentals/practice/04_program/07_type_hints/">Анотації типів і mypy у Python: задачі з розв&#x27;язками</a><small>Середній · Завдань 8</small></div><div class="pc-actions"><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/04_program/07_type_hints.ipynb" aria-label="Colab · Анотації типів і mypy у Python: задачі з розв&#x27;язками">Colab</a><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/04_program/07_type_hints.ipynb" aria-label=".ipynb · Анотації типів і mypy у Python: задачі з розв&#x27;язками">.ipynb</a></div></li>
+</ul></section>
+<section><h2 id="oop">Об’єктно-орієнтоване програмування</h2>
+<ul>
+<li data-id="python-fundamentals/practice/05_oop/01_classes_instances" data-level="2"><div><a class="pc-name" href="/python-fundamentals/practice/05_oop/01_classes_instances/">Класи в Python: задачі на __init__, self і методи</a><small>Середній · Завдань 5</small></div><div class="pc-actions"><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/05_oop/01_classes_instances.ipynb" aria-label="Colab · Класи в Python: задачі на __init__, self і методи">Colab</a><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/05_oop/01_classes_instances.ipynb" aria-label=".ipynb · Класи в Python: задачі на __init__, self і методи">.ipynb</a></div></li>
+<li data-id="python-fundamentals/practice/05_oop/02_class_attributes" data-level="2"><div><a class="pc-name" href="/python-fundamentals/practice/05_oop/02_class_attributes/">Атрибути класу, @classmethod, @staticmethod: задачі</a><small>Середній · Завдань 5</small></div><div class="pc-actions"><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/05_oop/02_class_attributes.ipynb" aria-label="Colab · Атрибути класу, @classmethod, @staticmethod: задачі">Colab</a><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/05_oop/02_class_attributes.ipynb" aria-label=".ipynb · Атрибути класу, @classmethod, @staticmethod: задачі">.ipynb</a></div></li>
+<li data-id="python-fundamentals/practice/05_oop/03_inheritance_polymorphism" data-level="2"><div><a class="pc-name" href="/python-fundamentals/practice/05_oop/03_inheritance_polymorphism/">Наслідування й поліморфізм у Python: задачі з розв&#x27;язками</a><small>Середній · Завдань 6</small></div><div class="pc-actions"><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/05_oop/03_inheritance_polymorphism.ipynb" aria-label="Colab · Наслідування й поліморфізм у Python: задачі з розв&#x27;язками">Colab</a><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/05_oop/03_inheritance_polymorphism.ipynb" aria-label=".ipynb · Наслідування й поліморфізм у Python: задачі з розв&#x27;язками">.ipynb</a></div></li>
+<li data-id="python-fundamentals/practice/05_oop/04_encapsulation_scope" data-level="2"><div><a class="pc-name" href="/python-fundamentals/practice/05_oop/04_encapsulation_scope/">Інкапсуляція в Python: задачі з розв&#x27;язками</a><small>Середній · Завдань 5</small></div><div class="pc-actions"><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/05_oop/04_encapsulation_scope.ipynb" aria-label="Colab · Інкапсуляція в Python: задачі з розв&#x27;язками">Colab</a><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/05_oop/04_encapsulation_scope.ipynb" aria-label=".ipynb · Інкапсуляція в Python: задачі з розв&#x27;язками">.ipynb</a></div></li>
+<li data-id="python-fundamentals/practice/05_oop/05_dunder_methods" data-level="2"><div><a class="pc-name" href="/python-fundamentals/practice/05_oop/05_dunder_methods/">Магічні методи Python: задачі на __add__, __eq__, __len__</a><small>Середній · Завдань 5</small></div><div class="pc-actions"><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/05_oop/05_dunder_methods.ipynb" aria-label="Colab · Магічні методи Python: задачі на __add__, __eq__, __len__">Colab</a><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/05_oop/05_dunder_methods.ipynb" aria-label=".ipynb · Магічні методи Python: задачі на __add__, __eq__, __len__">.ipynb</a></div></li>
+<li data-id="python-fundamentals/practice/05_oop/05a_dataclass" data-level="2"><div><a class="pc-name" href="/python-fundamentals/practice/05_oop/05a_dataclass/">@dataclass і NamedTuple у Python: задачі з розв&#x27;язками</a><small>Середній · Завдань 8</small></div><div class="pc-actions"><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/05_oop/05a_dataclass.ipynb" aria-label="Colab · @dataclass і NamedTuple у Python: задачі з розв&#x27;язками">Colab</a><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/05_oop/05a_dataclass.ipynb" aria-label=".ipynb · @dataclass і NamedTuple у Python: задачі з розв&#x27;язками">.ipynb</a></div></li>
+<li data-id="python-fundamentals/practice/05_oop/06_property_descriptors" data-level="2"><div><a class="pc-name" href="/python-fundamentals/practice/05_oop/06_property_descriptors/">@property і дескриптори Python: задачі з розв&#x27;язками</a><small>Середній · Завдань 5</small></div><div class="pc-actions"><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/05_oop/06_property_descriptors.ipynb" aria-label="Colab · @property і дескриптори Python: задачі з розв&#x27;язками">Colab</a><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/05_oop/06_property_descriptors.ipynb" aria-label=".ipynb · @property і дескриптори Python: задачі з розв&#x27;язками">.ipynb</a></div></li>
+<li data-id="python-fundamentals/practice/05_oop/07_patterns" data-level="2"><div><a class="pc-name" href="/python-fundamentals/practice/05_oop/07_patterns/">Патерни проєктування в Python: задачі з розв&#x27;язками</a><small>Середній · Завдань 6</small></div><div class="pc-actions"><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/05_oop/07_patterns.ipynb" aria-label="Colab · Патерни проєктування в Python: задачі з розв&#x27;язками">Colab</a><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/05_oop/07_patterns.ipynb" aria-label=".ipynb · Патерни проєктування в Python: задачі з розв&#x27;язками">.ipynb</a></div></li>
+</ul></section>
+<section><h2 id="algorithms">Алгоритми та структури даних</h2>
+<ul>
+<li data-id="python-fundamentals/practice/06_algorithms/01_big_o" data-level="3"><div><a class="pc-name" href="/python-fundamentals/practice/06_algorithms/01_big_o/">Складність алгоритмів: задачі на Big O у Python</a><small>Просунутий · Завдань 6</small></div><div class="pc-actions"><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/06_algorithms/01_big_o.ipynb" aria-label="Colab · Складність алгоритмів: задачі на Big O у Python">Colab</a><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/06_algorithms/01_big_o.ipynb" aria-label=".ipynb · Складність алгоритмів: задачі на Big O у Python">.ipynb</a></div></li>
+<li data-id="python-fundamentals/practice/06_algorithms/02_search" data-level="3"><div><a class="pc-name" href="/python-fundamentals/practice/06_algorithms/02_search/">Бінарний пошук у Python: задачі з розв&#x27;язками</a><small>Просунутий · Завдань 6</small></div><div class="pc-actions"><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/06_algorithms/02_search.ipynb" aria-label="Colab · Бінарний пошук у Python: задачі з розв&#x27;язками">Colab</a><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/06_algorithms/02_search.ipynb" aria-label=".ipynb · Бінарний пошук у Python: задачі з розв&#x27;язками">.ipynb</a></div></li>
+<li data-id="python-fundamentals/practice/06_algorithms/03_hashing" data-level="3"><div><a class="pc-name" href="/python-fundamentals/practice/06_algorithms/03_hashing/">Хешування в Python: Two Sum, анаграми та інші задачі</a><small>Просунутий · Завдань 6</small></div><div class="pc-actions"><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/06_algorithms/03_hashing.ipynb" aria-label="Colab · Хешування в Python: Two Sum, анаграми та інші задачі">Colab</a><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/06_algorithms/03_hashing.ipynb" aria-label=".ipynb · Хешування в Python: Two Sum, анаграми та інші задачі">.ipynb</a></div></li>
+<li data-id="python-fundamentals/practice/06_algorithms/04_linked_list" data-level="3"><div><a class="pc-name" href="/python-fundamentals/practice/06_algorithms/04_linked_list/">Зв&#x27;язний список у Python: задачі з розв&#x27;язками</a><small>Просунутий · Завдань 5</small></div><div class="pc-actions"><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/06_algorithms/04_linked_list.ipynb" aria-label="Colab · Зв&#x27;язний список у Python: задачі з розв&#x27;язками">Colab</a><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/06_algorithms/04_linked_list.ipynb" aria-label=".ipynb · Зв&#x27;язний список у Python: задачі з розв&#x27;язками">.ipynb</a></div></li>
+<li data-id="python-fundamentals/practice/06_algorithms/05_stack_queue_deque" data-level="3"><div><a class="pc-name" href="/python-fundamentals/practice/06_algorithms/05_stack_queue_deque/">Стек і черга в Python: задачі з розв&#x27;язками</a><small>Просунутий · Завдань 6</small></div><div class="pc-actions"><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/06_algorithms/05_stack_queue_deque.ipynb" aria-label="Colab · Стек і черга в Python: задачі з розв&#x27;язками">Colab</a><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/06_algorithms/05_stack_queue_deque.ipynb" aria-label=".ipynb · Стек і черга в Python: задачі з розв&#x27;язками">.ipynb</a></div></li>
+<li data-id="python-fundamentals/practice/06_algorithms/06_sorting" data-level="3"><div><a class="pc-name" href="/python-fundamentals/practice/06_algorithms/06_sorting/">Сортування в Python: задачі на алгоритми та sorted</a><small>Просунутий · Завдань 6</small></div><div class="pc-actions"><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/06_algorithms/06_sorting.ipynb" aria-label="Colab · Сортування в Python: задачі на алгоритми та sorted">Colab</a><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/06_algorithms/06_sorting.ipynb" aria-label=".ipynb · Сортування в Python: задачі на алгоритми та sorted">.ipynb</a></div></li>
+<li data-id="python-fundamentals/practice/06_algorithms/07_trees" data-level="3"><div><a class="pc-name" href="/python-fundamentals/practice/06_algorithms/07_trees/">Бінарні дерева в Python: задачі з розв&#x27;язками</a><small>Просунутий · Завдань 6</small></div><div class="pc-actions"><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/06_algorithms/07_trees.ipynb" aria-label="Colab · Бінарні дерева в Python: задачі з розв&#x27;язками">Colab</a><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/06_algorithms/07_trees.ipynb" aria-label=".ipynb · Бінарні дерева в Python: задачі з розв&#x27;язками">.ipynb</a></div></li>
+<li data-id="python-fundamentals/practice/06_algorithms/08_graphs" data-level="3"><div><a class="pc-name" href="/python-fundamentals/practice/06_algorithms/08_graphs/">Графи в Python: задачі на BFS, DFS і Дейкстру</a><small>Просунутий · Завдань 6</small></div><div class="pc-actions"><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/06_algorithms/08_graphs.ipynb" aria-label="Colab · Графи в Python: задачі на BFS, DFS і Дейкстру">Colab</a><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/06_algorithms/08_graphs.ipynb" aria-label=".ipynb · Графи в Python: задачі на BFS, DFS і Дейкстру">.ipynb</a></div></li>
+<li data-id="python-fundamentals/practice/06_algorithms/09_greedy_dp" data-level="3"><div><a class="pc-name" href="/python-fundamentals/practice/06_algorithms/09_greedy_dp/">Динамічне програмування в Python: задачі з розв&#x27;язками</a><small>Просунутий · Завдань 6</small></div><div class="pc-actions"><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/06_algorithms/09_greedy_dp.ipynb" aria-label="Colab · Динамічне програмування в Python: задачі з розв&#x27;язками">Colab</a><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/06_algorithms/09_greedy_dp.ipynb" aria-label=".ipynb · Динамічне програмування в Python: задачі з розв&#x27;язками">.ipynb</a></div></li>
+</ul></section>
+<section><h2 id="concurrency">Потоки, процеси й asyncio</h2>
+<ul>
+<li data-id="python-fundamentals/practice/07_concurrency/01_wait_or_compute" data-level="3"><div><a class="pc-name" href="/python-fundamentals/practice/07_concurrency/01_wait_or_compute/">I/O-bound і CPU-bound у Python: задачі на вимірювання</a><small>Просунутий · Завдань 5</small></div><div class="pc-actions"><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/07_concurrency/01_wait_or_compute.ipynb" aria-label="Colab · I/O-bound і CPU-bound у Python: задачі на вимірювання">Colab</a><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/07_concurrency/01_wait_or_compute.ipynb" aria-label=".ipynb · I/O-bound і CPU-bound у Python: задачі на вимірювання">.ipynb</a></div></li>
+<li data-id="python-fundamentals/practice/07_concurrency/02_threads" data-level="3"><div><a class="pc-name" href="/python-fundamentals/practice/07_concurrency/02_threads/">Потоки в Python: задачі на ThreadPoolExecutor і Lock</a><small>Просунутий · Завдань 6</small></div><div class="pc-actions"><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/07_concurrency/02_threads.ipynb" aria-label="Colab · Потоки в Python: задачі на ThreadPoolExecutor і Lock">Colab</a><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/07_concurrency/02_threads.ipynb" aria-label=".ipynb · Потоки в Python: задачі на ThreadPoolExecutor і Lock">.ipynb</a></div></li>
+<li data-id="python-fundamentals/practice/07_concurrency/03_scraper" data-level="3"><div><a class="pc-name" href="/python-fundamentals/practice/07_concurrency/03_scraper/">Парсинг на Python: задачі без мережі, з потоками</a><small>Просунутий · Завдань 6</small></div><div class="pc-actions"><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/07_concurrency/03_scraper.ipynb" aria-label="Colab · Парсинг на Python: задачі без мережі, з потоками">Colab</a><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/07_concurrency/03_scraper.ipynb" aria-label=".ipynb · Парсинг на Python: задачі без мережі, з потоками">.ipynb</a></div></li>
+<li data-id="python-fundamentals/practice/07_concurrency/04_processes" data-level="3"><div><a class="pc-name" href="/python-fundamentals/practice/07_concurrency/04_processes/">Multiprocessing у Python: задачі на ProcessPoolExecutor</a><small>Просунутий · Завдань 5</small></div><div class="pc-actions"><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/07_concurrency/04_processes.ipynb" aria-label="Colab · Multiprocessing у Python: задачі на ProcessPoolExecutor">Colab</a><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/07_concurrency/04_processes.ipynb" aria-label=".ipynb · Multiprocessing у Python: задачі на ProcessPoolExecutor">.ipynb</a></div></li>
+<li data-id="python-fundamentals/practice/07_concurrency/05_asyncio" data-level="3"><div><a class="pc-name" href="/python-fundamentals/practice/07_concurrency/05_asyncio/">asyncio в Python: задачі на gather і Semaphore</a><small>Просунутий · Завдань 6</small></div><div class="pc-actions"><a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/07_concurrency/05_asyncio.ipynb" aria-label="Colab · asyncio в Python: задачі на gather і Semaphore">Colab</a><a href="https://github.com/NikoriakViktor/python-fundamentals/raw/refs/heads/main/docs/practice/07_concurrency/05_asyncio.ipynb" aria-label=".ipynb · asyncio в Python: задачі на gather і Semaphore">.ipynb</a></div></li>
+</ul></section>
+<section><h2 id="pandas">Аналіз даних у pandas</h2>
+<ul>
+<li data-id="data-science-visualization/practice/01_pandas/01_series_dataframe" data-level="1"><div><a class="pc-name" href="/data-science-visualization/practice/01_pandas/01_series_dataframe/">Pandas Series і DataFrame: різниця і задачі</a><small>Базовий · Завдань 6</small></div><div class="pc-actions"><a href="https://colab.research.google.com/github/NikoriakViktor/data-science-visualization/blob/main/docs/practice/01_pandas/01_series_dataframe.ipynb" aria-label="Colab · Pandas Series і DataFrame: різниця і задачі">Colab</a><a href="https://github.com/NikoriakViktor/data-science-visualization/raw/refs/heads/main/docs/practice/01_pandas/01_series_dataframe.ipynb" aria-label=".ipynb · Pandas Series і DataFrame: різниця і задачі">.ipynb</a></div></li>
+<li data-id="data-science-visualization/practice/01_pandas/02_read_csv_first_look" data-level="1"><div><a class="pc-name" href="/data-science-visualization/practice/01_pandas/02_read_csv_first_look/">Pandas read_csv: як прочитати CSV і оглянути дані</a><small>Базовий · Завдань 6</small></div><div class="pc-actions"><a href="https://colab.research.google.com/github/NikoriakViktor/data-science-visualization/blob/main/docs/practice/01_pandas/02_read_csv_first_look.ipynb" aria-label="Colab · Pandas read_csv: як прочитати CSV і оглянути дані">Colab</a><a href="https://github.com/NikoriakViktor/data-science-visualization/raw/refs/heads/main/docs/practice/01_pandas/02_read_csv_first_look.ipynb" aria-label=".ipynb · Pandas read_csv: як прочитати CSV і оглянути дані">.ipynb</a></div></li>
+<li data-id="data-science-visualization/practice/01_pandas/03_dtypes_memory" data-level="1"><div><a class="pc-name" href="/data-science-visualization/practice/01_pandas/03_dtypes_memory/">Pandas dtypes: типи даних і як зменшити пам&#x27;ять</a><small>Базовий · Завдань 6</small></div><div class="pc-actions"><a href="https://colab.research.google.com/github/NikoriakViktor/data-science-visualization/blob/main/docs/practice/01_pandas/03_dtypes_memory.ipynb" aria-label="Colab · Pandas dtypes: типи даних і як зменшити пам&#x27;ять">Colab</a><a href="https://github.com/NikoriakViktor/data-science-visualization/raw/refs/heads/main/docs/practice/01_pandas/03_dtypes_memory.ipynb" aria-label=".ipynb · Pandas dtypes: типи даних і як зменшити пам&#x27;ять">.ipynb</a></div></li>
+<li data-id="data-science-visualization/practice/01_pandas/04_filtering" data-level="1"><div><a class="pc-name" href="/data-science-visualization/practice/01_pandas/04_filtering/">Pandas loc, isin і query: фільтрація рядків за умовою</a><small>Базовий · Завдань 6</small></div><div class="pc-actions"><a href="https://colab.research.google.com/github/NikoriakViktor/data-science-visualization/blob/main/docs/practice/01_pandas/04_filtering.ipynb" aria-label="Colab · Pandas loc, isin і query: фільтрація рядків за умовою">Colab</a><a href="https://github.com/NikoriakViktor/data-science-visualization/raw/refs/heads/main/docs/practice/01_pandas/04_filtering.ipynb" aria-label=".ipynb · Pandas loc, isin і query: фільтрація рядків за умовою">.ipynb</a></div></li>
+<li data-id="data-science-visualization/practice/01_pandas/05_groupby" data-level="1"><div><a class="pc-name" href="/data-science-visualization/practice/01_pandas/05_groupby/">Pandas groupby: agg, size, filter і transform, задачі</a><small>Базовий · Завдань 6</small></div><div class="pc-actions"><a href="https://colab.research.google.com/github/NikoriakViktor/data-science-visualization/blob/main/docs/practice/01_pandas/05_groupby.ipynb" aria-label="Colab · Pandas groupby: agg, size, filter і transform, задачі">Colab</a><a href="https://github.com/NikoriakViktor/data-science-visualization/raw/refs/heads/main/docs/practice/01_pandas/05_groupby.ipynb" aria-label=".ipynb · Pandas groupby: agg, size, filter і transform, задачі">.ipynb</a></div></li>
+<li data-id="data-science-visualization/practice/01_pandas/06_dates" data-level="1"><div><a class="pc-name" href="/data-science-visualization/practice/01_pandas/06_dates/">Pandas resample і дати: .dt, pct_change, дублікати</a><small>Базовий · Завдань 6</small></div><div class="pc-actions"><a href="https://colab.research.google.com/github/NikoriakViktor/data-science-visualization/blob/main/docs/practice/01_pandas/06_dates.ipynb" aria-label="Colab · Pandas resample і дати: .dt, pct_change, дублікати">Colab</a><a href="https://github.com/NikoriakViktor/data-science-visualization/raw/refs/heads/main/docs/practice/01_pandas/06_dates.ipynb" aria-label=".ipynb · Pandas resample і дати: .dt, pct_change, дублікати">.ipynb</a></div></li>
+<li data-id="data-science-visualization/practice/01_pandas/07_merge_concat" data-level="1"><div><a class="pc-name" href="/data-science-visualization/practice/01_pandas/07_merge_concat/">Pandas merge чи concat: різниця і задачі</a><small>Базовий · Завдань 5</small></div><div class="pc-actions"><a href="https://colab.research.google.com/github/NikoriakViktor/data-science-visualization/blob/main/docs/practice/01_pandas/07_merge_concat.ipynb" aria-label="Colab · Pandas merge чи concat: різниця і задачі">Colab</a><a href="https://github.com/NikoriakViktor/data-science-visualization/raw/refs/heads/main/docs/practice/01_pandas/07_merge_concat.ipynb" aria-label=".ipynb · Pandas merge чи concat: різниця і задачі">.ipynb</a></div></li>
+</ul></section>
+<section><h2 id="matplotlib">Графіки в Matplotlib</h2>
+<ul>
+<li data-id="data-science-visualization/practice/02_matplotlib/01_line_plot" data-level="1"><div><a class="pc-name" href="/data-science-visualization/practice/02_matplotlib/01_line_plot/">Лінійний графік у Python: Matplotlib plot і легенда</a><small>Базовий · Завдань 5</small></div><div class="pc-actions"><a href="https://colab.research.google.com/github/NikoriakViktor/data-science-visualization/blob/main/docs/practice/02_matplotlib/01_line_plot.ipynb" aria-label="Colab · Лінійний графік у Python: Matplotlib plot і легенда">Colab</a><a href="https://github.com/NikoriakViktor/data-science-visualization/raw/refs/heads/main/docs/practice/02_matplotlib/01_line_plot.ipynb" aria-label=".ipynb · Лінійний графік у Python: Matplotlib plot і легенда">.ipynb</a></div></li>
+<li data-id="data-science-visualization/practice/02_matplotlib/02_bar_chart" data-level="1"><div><a class="pc-name" href="/data-science-visualization/practice/02_matplotlib/02_bar_chart/">Стовпчаста діаграма в Python: Matplotlib bar і barh</a><small>Базовий · Завдань 5</small></div><div class="pc-actions"><a href="https://colab.research.google.com/github/NikoriakViktor/data-science-visualization/blob/main/docs/practice/02_matplotlib/02_bar_chart.ipynb" aria-label="Colab · Стовпчаста діаграма в Python: Matplotlib bar і barh">Colab</a><a href="https://github.com/NikoriakViktor/data-science-visualization/raw/refs/heads/main/docs/practice/02_matplotlib/02_bar_chart.ipynb" aria-label=".ipynb · Стовпчаста діаграма в Python: Matplotlib bar і barh">.ipynb</a></div></li>
+<li data-id="data-science-visualization/practice/02_matplotlib/03_histogram" data-level="1"><div><a class="pc-name" href="/data-science-visualization/practice/02_matplotlib/03_histogram/">Гістограма в Python: Matplotlib hist, bins і викиди</a><small>Базовий · Завдань 6</small></div><div class="pc-actions"><a href="https://colab.research.google.com/github/NikoriakViktor/data-science-visualization/blob/main/docs/practice/02_matplotlib/03_histogram.ipynb" aria-label="Colab · Гістограма в Python: Matplotlib hist, bins і викиди">Colab</a><a href="https://github.com/NikoriakViktor/data-science-visualization/raw/refs/heads/main/docs/practice/02_matplotlib/03_histogram.ipynb" aria-label=".ipynb · Гістограма в Python: Matplotlib hist, bins і викиди">.ipynb</a></div></li>
+<li data-id="data-science-visualization/practice/02_matplotlib/04_subplots" data-level="1"><div><a class="pc-name" href="/data-science-visualization/practice/02_matplotlib/04_subplots/">Matplotlib subplots: кілька графіків на одному аркуші</a><small>Базовий · Завдань 5</small></div><div class="pc-actions"><a href="https://colab.research.google.com/github/NikoriakViktor/data-science-visualization/blob/main/docs/practice/02_matplotlib/04_subplots.ipynb" aria-label="Colab · Matplotlib subplots: кілька графіків на одному аркуші">Colab</a><a href="https://github.com/NikoriakViktor/data-science-visualization/raw/refs/heads/main/docs/practice/02_matplotlib/04_subplots.ipynb" aria-label=".ipynb · Matplotlib subplots: кілька графіків на одному аркуші">.ipynb</a></div></li>
+<li data-id="data-science-visualization/practice/02_matplotlib/05_styles_annotate_save" data-level="1"><div><a class="pc-name" href="/data-science-visualization/practice/02_matplotlib/05_styles_annotate_save/">Matplotlib: кольори, стилі, annotate і savefig</a><small>Базовий · Завдань 5</small></div><div class="pc-actions"><a href="https://colab.research.google.com/github/NikoriakViktor/data-science-visualization/blob/main/docs/practice/02_matplotlib/05_styles_annotate_save.ipynb" aria-label="Colab · Matplotlib: кольори, стилі, annotate і savefig">Colab</a><a href="https://github.com/NikoriakViktor/data-science-visualization/raw/refs/heads/main/docs/practice/02_matplotlib/05_styles_annotate_save.ipynb" aria-label=".ipynb · Matplotlib: кольори, стилі, annotate і savefig">.ipynb</a></div></li>
+</ul></section>
+<section><h2 id="seaborn-plotly">Seaborn і Plotly</h2>
+<ul>
+<li data-id="data-science-visualization/practice/03_seaborn_plotly/01_distributions" data-level="2"><div><a class="pc-name" href="/data-science-visualization/practice/03_seaborn_plotly/01_distributions/">Boxplot у Python: Seaborn boxplot, violinplot, histplot</a><small>Середній · Завдань 5</small></div><div class="pc-actions"><a href="https://colab.research.google.com/github/NikoriakViktor/data-science-visualization/blob/main/docs/practice/03_seaborn_plotly/01_distributions.ipynb" aria-label="Colab · Boxplot у Python: Seaborn boxplot, violinplot, histplot">Colab</a><a href="https://github.com/NikoriakViktor/data-science-visualization/raw/refs/heads/main/docs/practice/03_seaborn_plotly/01_distributions.ipynb" aria-label=".ipynb · Boxplot у Python: Seaborn boxplot, violinplot, histplot">.ipynb</a></div></li>
+<li data-id="data-science-visualization/practice/03_seaborn_plotly/02_heatmaps" data-level="2"><div><a class="pc-name" href="/data-science-visualization/practice/03_seaborn_plotly/02_heatmaps/">Heatmap у Python: кореляційна матриця в Seaborn</a><small>Середній · Завдань 6</small></div><div class="pc-actions"><a href="https://colab.research.google.com/github/NikoriakViktor/data-science-visualization/blob/main/docs/practice/03_seaborn_plotly/02_heatmaps.ipynb" aria-label="Colab · Heatmap у Python: кореляційна матриця в Seaborn">Colab</a><a href="https://github.com/NikoriakViktor/data-science-visualization/raw/refs/heads/main/docs/practice/03_seaborn_plotly/02_heatmaps.ipynb" aria-label=".ipynb · Heatmap у Python: кореляційна матриця в Seaborn">.ipynb</a></div></li>
+<li data-id="data-science-visualization/practice/03_seaborn_plotly/03_pairplot" data-level="2"><div><a class="pc-name" href="/data-science-visualization/practice/03_seaborn_plotly/03_pairplot/">Seaborn pairplot: що це, hue і кореляція по групах</a><small>Середній · Завдань 5</small></div><div class="pc-actions"><a href="https://colab.research.google.com/github/NikoriakViktor/data-science-visualization/blob/main/docs/practice/03_seaborn_plotly/03_pairplot.ipynb" aria-label="Colab · Seaborn pairplot: що це, hue і кореляція по групах">Colab</a><a href="https://github.com/NikoriakViktor/data-science-visualization/raw/refs/heads/main/docs/practice/03_seaborn_plotly/03_pairplot.ipynb" aria-label=".ipynb · Seaborn pairplot: що це, hue і кореляція по групах">.ipynb</a></div></li>
+<li data-id="data-science-visualization/practice/03_seaborn_plotly/04_plotly_express" data-level="2"><div><a class="pc-name" href="/data-science-visualization/practice/03_seaborn_plotly/04_plotly_express/">Plotly Express: line, scatter і bar, інтерактивні графіки</a><small>Середній · Завдань 5</small></div><div class="pc-actions"><a href="https://colab.research.google.com/github/NikoriakViktor/data-science-visualization/blob/main/docs/practice/03_seaborn_plotly/04_plotly_express.ipynb" aria-label="Colab · Plotly Express: line, scatter і bar, інтерактивні графіки">Colab</a><a href="https://github.com/NikoriakViktor/data-science-visualization/raw/refs/heads/main/docs/practice/03_seaborn_plotly/04_plotly_express.ipynb" aria-label=".ipynb · Plotly Express: line, scatter і bar, інтерактивні графіки">.ipynb</a></div></li>
+<li data-id="data-science-visualization/practice/03_seaborn_plotly/05_plotly_layout" data-level="2"><div><a class="pc-name" href="/data-science-visualization/practice/03_seaborn_plotly/05_plotly_layout/">Plotly hover, facet і update_layout: налаштування графіка</a><small>Середній · Завдань 6</small></div><div class="pc-actions"><a href="https://colab.research.google.com/github/NikoriakViktor/data-science-visualization/blob/main/docs/practice/03_seaborn_plotly/05_plotly_layout.ipynb" aria-label="Colab · Plotly hover, facet і update_layout: налаштування графіка">Colab</a><a href="https://github.com/NikoriakViktor/data-science-visualization/raw/refs/heads/main/docs/practice/03_seaborn_plotly/05_plotly_layout.ipynb" aria-label=".ipynb · Plotly hover, facet і update_layout: налаштування графіка">.ipynb</a></div></li>
+</ul></section>
+<section><h2 id="real-datasets">Реальні дані</h2>
+<ul>
+<li data-id="data-science-visualization/practice/04_real_datasets/01_read_formats" data-level="2"><div><a class="pc-name" href="/data-science-visualization/practice/04_real_datasets/01_read_formats/">CSV з Excel у Pandas: кодування cp1251, sep і decimal</a><small>Середній · Завдань 6</small></div><div class="pc-actions"><a href="https://colab.research.google.com/github/NikoriakViktor/data-science-visualization/blob/main/docs/practice/04_real_datasets/01_read_formats.ipynb" aria-label="Colab · CSV з Excel у Pandas: кодування cp1251, sep і decimal">Colab</a><a href="https://github.com/NikoriakViktor/data-science-visualization/raw/refs/heads/main/docs/practice/04_real_datasets/01_read_formats.ipynb" aria-label=".ipynb · CSV з Excel у Pandas: кодування cp1251, sep і decimal">.ipynb</a></div></li>
+<li data-id="data-science-visualization/practice/04_real_datasets/02_salary_cleaning" data-level="2"><div><a class="pc-name" href="/data-science-visualization/practice/04_real_datasets/02_salary_cleaning/">Pandas melt і to_numeric: очищення брудного файлу</a><small>Середній · Завдань 6</small></div><div class="pc-actions"><a href="https://colab.research.google.com/github/NikoriakViktor/data-science-visualization/blob/main/docs/practice/04_real_datasets/02_salary_cleaning.ipynb" aria-label="Colab · Pandas melt і to_numeric: очищення брудного файлу">Colab</a><a href="https://github.com/NikoriakViktor/data-science-visualization/raw/refs/heads/main/docs/practice/04_real_datasets/02_salary_cleaning.ipynb" aria-label=".ipynb · Pandas melt і to_numeric: очищення брудного файлу">.ipynb</a></div></li>
+<li data-id="data-science-visualization/practice/04_real_datasets/03_explore_filters" data-level="2"><div><a class="pc-name" href="/data-science-visualization/practice/04_real_datasets/03_explore_filters/">Pandas value_counts, between і query: огляд таблиці</a><small>Середній · Завдань 6</small></div><div class="pc-actions"><a href="https://colab.research.google.com/github/NikoriakViktor/data-science-visualization/blob/main/docs/practice/04_real_datasets/03_explore_filters.ipynb" aria-label="Colab · Pandas value_counts, between і query: огляд таблиці">Colab</a><a href="https://github.com/NikoriakViktor/data-science-visualization/raw/refs/heads/main/docs/practice/04_real_datasets/03_explore_filters.ipynb" aria-label=".ipynb · Pandas value_counts, between і query: огляд таблиці">.ipynb</a></div></li>
+<li data-id="data-science-visualization/practice/04_real_datasets/04_groupby" data-level="2"><div><a class="pc-name" href="/data-science-visualization/practice/04_real_datasets/04_groupby/">Pandas transform і rank: значення групи в кожному рядку</a><small>Середній · Завдань 6</small></div><div class="pc-actions"><a href="https://colab.research.google.com/github/NikoriakViktor/data-science-visualization/blob/main/docs/practice/04_real_datasets/04_groupby.ipynb" aria-label="Colab · Pandas transform і rank: значення групи в кожному рядку">Colab</a><a href="https://github.com/NikoriakViktor/data-science-visualization/raw/refs/heads/main/docs/practice/04_real_datasets/04_groupby.ipynb" aria-label=".ipynb · Pandas transform і rank: значення групи в кожному рядку">.ipynb</a></div></li>
+<li data-id="data-science-visualization/practice/04_real_datasets/05_merge" data-level="2"><div><a class="pc-name" href="/data-science-visualization/practice/04_real_datasets/05_merge/">Pandas merge: how, indicator, validate і пастки ключів</a><small>Середній · Завдань 6</small></div><div class="pc-actions"><a href="https://colab.research.google.com/github/NikoriakViktor/data-science-visualization/blob/main/docs/practice/04_real_datasets/05_merge.ipynb" aria-label="Colab · Pandas merge: how, indicator, validate і пастки ключів">Colab</a><a href="https://github.com/NikoriakViktor/data-science-visualization/raw/refs/heads/main/docs/practice/04_real_datasets/05_merge.ipynb" aria-label=".ipynb · Pandas merge: how, indicator, validate і пастки ключів">.ipynb</a></div></li>
+<li data-id="data-science-visualization/practice/04_real_datasets/06_reshape" data-level="2"><div><a class="pc-name" href="/data-science-visualization/practice/04_real_datasets/06_reshape/">Pandas pivot, pivot_table і melt: різниця на задачах</a><small>Середній · Завдань 5</small></div><div class="pc-actions"><a href="https://colab.research.google.com/github/NikoriakViktor/data-science-visualization/blob/main/docs/practice/04_real_datasets/06_reshape.ipynb" aria-label="Colab · Pandas pivot, pivot_table і melt: різниця на задачах">Colab</a><a href="https://github.com/NikoriakViktor/data-science-visualization/raw/refs/heads/main/docs/practice/04_real_datasets/06_reshape.ipynb" aria-label=".ipynb · Pandas pivot, pivot_table і melt: різниця на задачах">.ipynb</a></div></li>
+<li data-id="data-science-visualization/practice/04_real_datasets/07_ports_big_file" data-level="2"><div><a class="pc-name" href="/data-science-visualization/practice/04_real_datasets/07_ports_big_file/">Pandas і великий CSV: chunksize, usecols, часові пояси</a><small>Середній · Завдань 7</small></div><div class="pc-actions"><a href="https://colab.research.google.com/github/NikoriakViktor/data-science-visualization/blob/main/docs/practice/04_real_datasets/07_ports_big_file.ipynb" aria-label="Colab · Pandas і великий CSV: chunksize, usecols, часові пояси">Colab</a><a href="https://github.com/NikoriakViktor/data-science-visualization/raw/refs/heads/main/docs/practice/04_real_datasets/07_ports_big_file.ipynb" aria-label=".ipynb · Pandas і великий CSV: chunksize, usecols, часові пояси">.ipynb</a></div></li>
+</ul></section>
+<section><h2 id="duckdb">SQL у DuckDB</h2>
+<ul>
+<li data-id="data-science-visualization/practice/05_duckdb/01_first_queries" data-level="3"><div><a class="pc-name" href="/data-science-visualization/practice/05_duckdb/01_first_queries/">DuckDB SQL: перші запити до DataFrame у Python</a><small>Просунутий · Завдань 5</small></div><div class="pc-actions"><a href="https://colab.research.google.com/github/NikoriakViktor/data-science-visualization/blob/main/docs/practice/05_duckdb/01_first_queries.ipynb" aria-label="Colab · DuckDB SQL: перші запити до DataFrame у Python">Colab</a><a href="https://github.com/NikoriakViktor/data-science-visualization/raw/refs/heads/main/docs/practice/05_duckdb/01_first_queries.ipynb" aria-label=".ipynb · DuckDB SQL: перші запити до DataFrame у Python">.ipynb</a></div></li>
+<li data-id="data-science-visualization/practice/05_duckdb/02_group_by" data-level="3"><div><a class="pc-name" href="/data-science-visualization/practice/05_duckdb/02_group_by/">GROUP BY і HAVING: приклади і задачі в DuckDB</a><small>Просунутий · Завдань 5</small></div><div class="pc-actions"><a href="https://colab.research.google.com/github/NikoriakViktor/data-science-visualization/blob/main/docs/practice/05_duckdb/02_group_by.ipynb" aria-label="Colab · GROUP BY і HAVING: приклади і задачі в DuckDB">Colab</a><a href="https://github.com/NikoriakViktor/data-science-visualization/raw/refs/heads/main/docs/practice/05_duckdb/02_group_by.ipynb" aria-label=".ipynb · GROUP BY і HAVING: приклади і задачі в DuckDB">.ipynb</a></div></li>
+<li data-id="data-science-visualization/practice/05_duckdb/03_window_functions" data-level="3"><div><a class="pc-name" href="/data-science-visualization/practice/05_duckdb/03_window_functions/">Віконні функції SQL: rank, lag, QUALIFY, задачі</a><small>Просунутий · Завдань 5</small></div><div class="pc-actions"><a href="https://colab.research.google.com/github/NikoriakViktor/data-science-visualization/blob/main/docs/practice/05_duckdb/03_window_functions.ipynb" aria-label="Colab · Віконні функції SQL: rank, lag, QUALIFY, задачі">Colab</a><a href="https://github.com/NikoriakViktor/data-science-visualization/raw/refs/heads/main/docs/practice/05_duckdb/03_window_functions.ipynb" aria-label=".ipynb · Віконні функції SQL: rank, lag, QUALIFY, задачі">.ipynb</a></div></li>
+<li data-id="data-science-visualization/practice/05_duckdb/04_pandas_duckdb" data-level="3"><div><a class="pc-name" href="/data-science-visualization/practice/05_duckdb/04_pandas_duckdb/">Pandas чи DuckDB: той самий звіт двома способами</a><small>Просунутий · Завдань 5</small></div><div class="pc-actions"><a href="https://colab.research.google.com/github/NikoriakViktor/data-science-visualization/blob/main/docs/practice/05_duckdb/04_pandas_duckdb.ipynb" aria-label="Colab · Pandas чи DuckDB: той самий звіт двома способами">Colab</a><a href="https://github.com/NikoriakViktor/data-science-visualization/raw/refs/heads/main/docs/practice/05_duckdb/04_pandas_duckdb.ipynb" aria-label=".ipynb · Pandas чи DuckDB: той самий звіт двома способами">.ipynb</a></div></li>
+<li data-id="data-science-visualization/practice/05_duckdb/05_formats" data-level="3"><div><a class="pc-name" href="/data-science-visualization/practice/05_duckdb/05_formats/">CSV чи Parquet: розмір, типи й розбиття на папки</a><small>Просунутий · Завдань 5</small></div><div class="pc-actions"><a href="https://colab.research.google.com/github/NikoriakViktor/data-science-visualization/blob/main/docs/practice/05_duckdb/05_formats.ipynb" aria-label="Colab · CSV чи Parquet: розмір, типи й розбиття на папки">Colab</a><a href="https://github.com/NikoriakViktor/data-science-visualization/raw/refs/heads/main/docs/practice/05_duckdb/05_formats.ipynb" aria-label=".ipynb · CSV чи Parquet: розмір, типи й розбиття на папки">.ipynb</a></div></li>
+<li data-id="data-science-visualization/practice/05_duckdb/06_lake_layers" data-level="3"><div><a class="pc-name" href="/data-science-visualization/practice/05_duckdb/06_lake_layers/">Bronze, silver, gold: приклад data lake на DuckDB</a><small>Просунутий · Завдань 6</small></div><div class="pc-actions"><a href="https://colab.research.google.com/github/NikoriakViktor/data-science-visualization/blob/main/docs/practice/05_duckdb/06_lake_layers.ipynb" aria-label="Colab · Bronze, silver, gold: приклад data lake на DuckDB">Colab</a><a href="https://github.com/NikoriakViktor/data-science-visualization/raw/refs/heads/main/docs/practice/05_duckdb/06_lake_layers.ipynb" aria-label=".ipynb · Bronze, silver, gold: приклад data lake на DuckDB">.ipynb</a></div></li>
+<li data-id="data-science-visualization/practice/05_duckdb/07_star_schema" data-level="3"><div><a class="pc-name" href="/data-science-visualization/practice/05_duckdb/07_star_schema/">Star schema: зіркова схема даних на прикладі DuckDB</a><small>Просунутий · Завдань 6</small></div><div class="pc-actions"><a href="https://colab.research.google.com/github/NikoriakViktor/data-science-visualization/blob/main/docs/practice/05_duckdb/07_star_schema.ipynb" aria-label="Colab · Star schema: зіркова схема даних на прикладі DuckDB">Colab</a><a href="https://github.com/NikoriakViktor/data-science-visualization/raw/refs/heads/main/docs/practice/05_duckdb/07_star_schema.ipynb" aria-label=".ipynb · Star schema: зіркова схема даних на прикладі DuckDB">.ipynb</a></div></li>
+</ul></section>
+</div>
+
+  
 
 
 
@@ -1710,6 +882,8 @@
 
 
 
+
+  
 
 
 
@@ -1778,6 +952,8 @@
       
       
         <script src="../javascripts/share.js"></script>
+      
+        <script src="../javascripts/practice.js"></script>
       
     
   </body>
