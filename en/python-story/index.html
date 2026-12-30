@@ -82,7 +82,9 @@
     
     
 <link rel="stylesheet" href="/stylesheets/reading.css">
-<script defer src="/javascripts/reading.js"></script><meta property="og:type" content="website">
+<script defer src="/javascripts/reading.js"></script>
+<link rel="stylesheet" href="/stylesheets/python-lab.css">
+<script defer src="/javascripts/python-lab.js"></script><meta property="og:type" content="website">
 <meta property="og:site_name" content="Viktor Nikoriak">
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="uk_UA">
@@ -866,6 +868,12 @@
 <p>Maksym covers the middle row with his hand.</p>
 <p>“What do you see now?”</p>
 <p>Make a prediction before you run the code. What if a customer paid with a coupon and really did owe zero? Change one entry in the warm-up and see whether your rule still works.</p>
+<div class="highlight"><pre><span></span><code><span class="n">receipts</span> <span class="o">=</span> <span class="p">[</span><span class="mi">80</span><span class="p">,</span> <span class="kc">None</span><span class="p">,</span> <span class="mi">50</span><span class="p">]</span>
+<span class="n">paid</span> <span class="o">=</span> <span class="p">[</span><span class="n">price</span> <span class="k">for</span> <span class="n">price</span> <span class="ow">in</span> <span class="n">receipts</span> <span class="k">if</span> <span class="n">price</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">]</span>
+<span class="n">average</span> <span class="o">=</span> <span class="nb">sum</span><span class="p">(</span><span class="n">paid</span><span class="p">)</span> <span class="o">/</span> <span class="nb">len</span><span class="p">(</span><span class="n">paid</span><span class="p">)</span> <span class="k">if</span> <span class="n">paid</span> <span class="k">else</span> <span class="kc">None</span>
+<span class="nb">print</span><span class="p">(</span><span class="nb">sum</span><span class="p">(</span><span class="n">paid</span><span class="p">),</span> <span class="nb">len</span><span class="p">(</span><span class="n">paid</span><span class="p">),</span> <span class="n">average</span><span class="p">)</span>
+</code></pre></div>
+<p>Here None marks a cancellation. Change it to 0 for a purchase covered by a coupon. Which of the three numbers will stay the same?</p>
 <p><a href="https://nikoriak.dev/python-fundamentals/en/practice/02_basics/08_loops_for_while/">Try the loop warm-up</a> · <a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/en/practice/02_basics/08_loops_for_while.ipynb">Open in Colab</a></p>
 <h2 id="bread-basket-charity-two-lists">Bread Basket charity. Two lists<a class="headerlink" href="#bread-basket-charity-two-lists" title="Permanent link">&para;</a></h2>
 <p>Anna has typed a message to Marta Petrivna. Bread is up ten hryvnias. All she has to do is press Send.</p>
@@ -873,6 +881,14 @@
 <p>In January, North, Central and South reported 50, 40 and 60 hryvnias. In February, South, Station and North reported 60, 70 and 50. These are fictional prices for the same loaf.</p>
 <p><strong>What could you report if you compared only the markets Taras visited twice?</strong></p>
 <p>Anna slides the laptop to the middle of the table. This time it’s Solomiia who keeps her hand on the keyboard.</p>
+<div class="highlight"><pre><span></span><code><span class="n">jan</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"North"</span><span class="p">:</span> <span class="mi">50</span><span class="p">,</span> <span class="s2">"Central"</span><span class="p">:</span> <span class="mi">40</span><span class="p">,</span> <span class="s2">"South"</span><span class="p">:</span> <span class="mi">60</span><span class="p">}</span>
+<span class="n">feb</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"South"</span><span class="p">:</span> <span class="mi">60</span><span class="p">,</span> <span class="s2">"Station"</span><span class="p">:</span> <span class="mi">70</span><span class="p">,</span> <span class="s2">"North"</span><span class="p">:</span> <span class="mi">50</span><span class="p">}</span>
+<span class="n">both</span> <span class="o">=</span> <span class="n">jan</span><span class="o">.</span><span class="n">keys</span><span class="p">()</span> <span class="o">&amp;</span> <span class="n">feb</span><span class="o">.</span><span class="n">keys</span><span class="p">()</span>
+<span class="n">changes</span> <span class="o">=</span> <span class="p">[</span><span class="n">feb</span><span class="p">[</span><span class="n">m</span><span class="p">]</span> <span class="o">-</span> <span class="n">jan</span><span class="p">[</span><span class="n">m</span><span class="p">]</span> <span class="k">for</span> <span class="n">m</span> <span class="ow">in</span> <span class="n">both</span><span class="p">]</span>
+<span class="nb">print</span><span class="p">(</span><span class="nb">sum</span><span class="p">(</span><span class="n">feb</span><span class="o">.</span><span class="n">values</span><span class="p">())</span> <span class="o">/</span> <span class="nb">len</span><span class="p">(</span><span class="n">feb</span><span class="p">)</span> <span class="o">-</span> <span class="nb">sum</span><span class="p">(</span><span class="n">jan</span><span class="o">.</span><span class="n">values</span><span class="p">())</span> <span class="o">/</span> <span class="nb">len</span><span class="p">(</span><span class="n">jan</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="nb">sum</span><span class="p">(</span><span class="n">changes</span><span class="p">)</span> <span class="o">/</span> <span class="nb">len</span><span class="p">(</span><span class="n">changes</span><span class="p">)</span> <span class="k">if</span> <span class="n">changes</span> <span class="k">else</span> <span class="kc">None</span><span class="p">)</span>
+</code></pre></div>
+<p>Change the February price at South to 66. What does each number tell Marta Petrivna now?</p>
 <p><a href="https://nikoriak.dev/data-science-visualization/en/01_pandas_foundation/">The first day at the charity</a> · <a href="https://nikoriak.dev/data-science-visualization/en/practice/01_pandas/07_merge_concat/">Match the markets in pandas</a> · <a href="https://colab.research.google.com/github/NikoriakViktor/data-science-visualization/blob/main/docs/practice/01_pandas/07_merge_concat.en.ipynb">Open in Colab</a></p>
 <h2 id="heroes">Meet the characters<a class="headerlink" href="#heroes" title="Permanent link">&para;</a></h2>
 <p><strong>Anna</strong> manages a café in Lviv. She knows why orders get cancelled. Now she has to explain that to a program. Later she becomes an analyst and Solomiia’s mentor.</p>

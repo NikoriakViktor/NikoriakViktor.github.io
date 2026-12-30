@@ -82,7 +82,9 @@
     
     
 <link rel="stylesheet" href="/stylesheets/reading.css">
-<script defer src="/javascripts/reading.js"></script><meta property="og:type" content="website">
+<script defer src="/javascripts/reading.js"></script>
+<link rel="stylesheet" href="/stylesheets/python-lab.css">
+<script defer src="/javascripts/python-lab.js"></script><meta property="og:type" content="website">
 <meta property="og:site_name" content="Віктор Нікоряк">
 <meta property="og:locale" content="uk_UA">
 <meta property="og:locale:alternate" content="en_US">
@@ -866,6 +868,12 @@
 <p>Максим прикрив середній рядок долонею.</p>
 <p>— Що тепер бачиш?</p>
 <p>Спробуй відповісти, перш ніж відкриєш код. А якщо гість оплатив замовлення купоном і сума до сплати справді нульова? У розминці зміни один запис і перевір, чи втримається твоє правило.</p>
+<div class="highlight"><pre><span></span><code><span class="n">receipts</span> <span class="o">=</span> <span class="p">[</span><span class="mi">80</span><span class="p">,</span> <span class="kc">None</span><span class="p">,</span> <span class="mi">50</span><span class="p">]</span>
+<span class="n">paid</span> <span class="o">=</span> <span class="p">[</span><span class="n">price</span> <span class="k">for</span> <span class="n">price</span> <span class="ow">in</span> <span class="n">receipts</span> <span class="k">if</span> <span class="n">price</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">]</span>
+<span class="n">average</span> <span class="o">=</span> <span class="nb">sum</span><span class="p">(</span><span class="n">paid</span><span class="p">)</span> <span class="o">/</span> <span class="nb">len</span><span class="p">(</span><span class="n">paid</span><span class="p">)</span> <span class="k">if</span> <span class="n">paid</span> <span class="k">else</span> <span class="kc">None</span>
+<span class="nb">print</span><span class="p">(</span><span class="nb">sum</span><span class="p">(</span><span class="n">paid</span><span class="p">),</span> <span class="nb">len</span><span class="p">(</span><span class="n">paid</span><span class="p">),</span> <span class="n">average</span><span class="p">)</span>
+</code></pre></div>
+<p>Тут None означає скасування. Заміни його на 0 для покупки, оплаченої купоном. Яке з трьох чисел залишиться тим самим?</p>
 <p><a href="https://nikoriak.dev/python-fundamentals/practice/02_basics/08_loops_for_while/">Спробувати розминку з циклами</a> · <a href="https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/practice/02_basics/08_loops_for_while.ipynb">Відкрити в Colab</a></p>
 <h2 id="_2">Фонд «Хлібний кошик». Два списки<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
 <p>Анна вже написала Марті Петрівні, що хліб подорожчав на десять гривень. Залишилося натиснути «Надіслати».</p>
@@ -873,6 +881,14 @@
 <p>У січні на Північному, Центральному та Південному ринках хліб коштував 50, 40 і 60 гривень. У лютому з Південного, Вокзального й Північного надійшли ціни 60, 70 і 50 гривень. Це навчальний приклад для одного сорту хліба.</p>
 <p><strong>Що ти напишеш у звіті, якщо зможеш порівняти лише ті ринки, де Тарас був двічі?</strong></p>
 <p>Анна посунула ноутбук на середину столу. Цього разу клавіатуру притримала Соломія.</p>
+<div class="highlight"><pre><span></span><code><span class="n">jan</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"North"</span><span class="p">:</span> <span class="mi">50</span><span class="p">,</span> <span class="s2">"Central"</span><span class="p">:</span> <span class="mi">40</span><span class="p">,</span> <span class="s2">"South"</span><span class="p">:</span> <span class="mi">60</span><span class="p">}</span>
+<span class="n">feb</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"South"</span><span class="p">:</span> <span class="mi">60</span><span class="p">,</span> <span class="s2">"Station"</span><span class="p">:</span> <span class="mi">70</span><span class="p">,</span> <span class="s2">"North"</span><span class="p">:</span> <span class="mi">50</span><span class="p">}</span>
+<span class="n">both</span> <span class="o">=</span> <span class="n">jan</span><span class="o">.</span><span class="n">keys</span><span class="p">()</span> <span class="o">&amp;</span> <span class="n">feb</span><span class="o">.</span><span class="n">keys</span><span class="p">()</span>
+<span class="n">changes</span> <span class="o">=</span> <span class="p">[</span><span class="n">feb</span><span class="p">[</span><span class="n">m</span><span class="p">]</span> <span class="o">-</span> <span class="n">jan</span><span class="p">[</span><span class="n">m</span><span class="p">]</span> <span class="k">for</span> <span class="n">m</span> <span class="ow">in</span> <span class="n">both</span><span class="p">]</span>
+<span class="nb">print</span><span class="p">(</span><span class="nb">sum</span><span class="p">(</span><span class="n">feb</span><span class="o">.</span><span class="n">values</span><span class="p">())</span> <span class="o">/</span> <span class="nb">len</span><span class="p">(</span><span class="n">feb</span><span class="p">)</span> <span class="o">-</span> <span class="nb">sum</span><span class="p">(</span><span class="n">jan</span><span class="o">.</span><span class="n">values</span><span class="p">())</span> <span class="o">/</span> <span class="nb">len</span><span class="p">(</span><span class="n">jan</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="nb">sum</span><span class="p">(</span><span class="n">changes</span><span class="p">)</span> <span class="o">/</span> <span class="nb">len</span><span class="p">(</span><span class="n">changes</span><span class="p">)</span> <span class="k">if</span> <span class="n">changes</span> <span class="k">else</span> <span class="kc">None</span><span class="p">)</span>
+</code></pre></div>
+<p>Зміни лютневу ціну на Південному (South) на 66. Як тепер поясниш Марті Петрівні кожне з двох чисел?</p>
 <p><a href="https://nikoriak.dev/data-science-visualization/01_pandas_foundation/">Перший день у фонді</a> · <a href="https://nikoriak.dev/data-science-visualization/practice/01_pandas/07_merge_concat/">Зіставити ринки в pandas</a> · <a href="https://colab.research.google.com/github/NikoriakViktor/data-science-visualization/blob/main/docs/practice/01_pandas/07_merge_concat.ipynb">Відкрити в Colab</a></p>
 <h2 id="heroes">Хто є хто<a class="headerlink" href="#heroes" title="Permanent link">&para;</a></h2>
 <p><strong>Анна</strong> працює адміністраторкою львівського кафе. Вона знає, чому іноді доводиться скасовувати чек. Тепер їй треба навчитися пояснювати це програмі. Згодом вона стане аналітикинею й наставницею Соломії.</p>
