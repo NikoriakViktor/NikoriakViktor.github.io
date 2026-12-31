@@ -20,13 +20,14 @@ Follow Anna from her first program to SQL with Solomiia. The map tracks one sele
 <p>Maksym leaves two teas and three receipts on the table. Anna cancels one order. How can the till balance when the average is lower than either actual purchase?</p>
 <a class="km-read" href="/python-fundamentals/en/01_start/01_first_program/">Anna’s first program</a>
 <details><summary>Practice <span></span></summary><ul data-tasks="02_basics"></ul></details>
-<a class="km-exam" href="/en/shift-exam/">Exam · Closing the shift at Smachno</a>
+<a class="km-exam" data-exam="shift" href="/en/shift-exam/">Exam · Closing the shift at Smachno</a>
 </section>
 <section class="km-stage" id="03_functions" data-topic="03_functions">
 <h3><span>02</span> Functions and arguments</h3>
 <p>Anna works out revenue again, this time for deliveries. Which part of the calculation will stay the same if Iryna changes the delivery fee tomorrow?</p>
 <a class="km-read" href="/python-fundamentals/en/03_functions/01_functions/">Functions</a>
 <details><summary>Practice <span></span></summary><ul data-tasks="03_functions"></ul></details>
+<a class="km-exam" data-exam="delivery" href="/en/delivery-exam/">Exam · Calculating delivery costs</a>
 </section>
 <section class="km-stage" id="04_program" data-topic="04_program">
 <h3><span>03</span> Files, exceptions and tests</h3>
