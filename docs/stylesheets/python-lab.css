@@ -25,15 +25,19 @@
 .lab-guess button[aria-pressed=true] { color: white; background: #096653; outline: 2px solid currentColor; outline-offset: -4px; }
 .nk-lab div[role=status]:not(:empty) { margin: .6rem 0; padding-inline-start: .6rem; border-inline-start: .16rem solid #d99c32; overflow-wrap: anywhere; }
 
-.md-typeset :is(#shift-exam, #delivery-exam, #report-exam) { font-size: .8rem; }
-:is(#shift-exam, #delivery-exam, #report-exam) .sx-vote button { min-width: 3rem; }
-:is(#shift-exam, #delivery-exam, #report-exam) .sx-vote [aria-pressed=true] { background: #096653; color: white; }
-:is(#shift-exam, #delivery-exam, #report-exam) details { padding: .55rem; margin: .5rem 0; border: 1px solid var(--md-default-fg-color--lighter); border-radius: .5rem; }
-:is(#shift-exam, #delivery-exam, #report-exam) summary { cursor: pointer; font-weight: bold; }
-:is(#shift-exam, #delivery-exam, #report-exam) .sx-editor > code { display: block; padding: .55rem; margin-bottom: .35rem; }
-:is(#shift-exam, #delivery-exam, #report-exam) .sx-editor pre { max-height: none; }
-:is(#shift-exam, #delivery-exam, #report-exam) .sx-transfer { display: flex; gap: .6rem; align-items: end; flex-wrap: wrap; }
-:is(#shift-exam, #delivery-exam, #report-exam) .sx-transfer input { display: block; width: 8rem; font-size: 16px; border: 1px solid var(--md-default-fg-color--light); padding: .35rem; border-radius: .3rem; }
-:is(#shift-exam, #delivery-exam, #report-exam) .sx-history:empty { display: none; }
+.md-typeset .nk-lab[id$="-exam"] { font-size: .8rem; }
+.nk-lab[id$="-exam"] .sx-vote button { min-width: 3rem; }
+.nk-lab[id$="-exam"] .sx-vote [aria-pressed=true] { background: #096653; color: white; }
+.nk-lab[id$="-exam"] details { padding: .55rem; margin: .5rem 0; border: 1px solid var(--md-default-fg-color--lighter); border-radius: .5rem; }
+.nk-lab[id$="-exam"] summary { cursor: pointer; font-weight: bold; }
+.nk-lab[id$="-exam"] .sx-editor > code { display: block; padding: .55rem; margin-bottom: .35rem; }
+.nk-lab[id$="-exam"] .sx-editor pre { max-height: none; }
+.nk-lab[id$="-exam"] .sx-transfer { display: flex; gap: .6rem; align-items: end; flex-wrap: wrap; }
+.nk-lab[id$="-exam"] .sx-transfer input { display: block; width: 8rem; font-size: 16px; border: 1px solid var(--md-default-fg-color--light); padding: .35rem; border-radius: .3rem; }
+.nk-lab[id$="-exam"] .sx-history:empty { display: none; }
 
 #report-exam .sx-transfer select { display: block; margin-top: .25rem; padding: .4rem; border: 1px solid var(--md-default-fg-color--light); border-radius: .3rem; font-size: 16px; color: var(--md-default-fg-color); background: var(--md-default-bg-color); appearance: auto; }
+
+#order-exam .sx-editor > code { white-space: pre-wrap; }
+#order-exam table { display: block; max-width: 100%; overflow-x: auto; }
+#order-exam textarea { min-height: 18rem; }

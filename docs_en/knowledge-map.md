@@ -38,9 +38,10 @@ Follow Anna from her first program to SQL with Solomiia. The map tracks one sele
 </section>
 <section class="km-stage" id="05_oop" data-topic="05_oop">
 <h3><span>04</span> Object-oriented programming</h3>
-<p>Two guests order the same dinner. Anna cancels one delivery and both disappear. What must belong to each individual order?</p>
+<p>Two orders of two syrnyky each. Anna cancels one order, but both logs show a cancellation. How can she keep the histories separate?</p>
 <a class="km-read" href="/python-fundamentals/en/05_oop/01_classes/">Classes and objects</a>
 <details><summary>Practice <span></span></summary><ul data-tasks="05_oop"></ul></details>
+<a class="km-exam" data-exam="order" href="/en/order-exam/">Exam · Two identical orders</a>
 </section>
 <section class="km-stage" id="06_algorithms" data-topic="06_algorithms">
 <h3><span>05</span> Algorithms and data structures</h3>

@@ -38,9 +38,10 @@ hide:
 </section>
 <section class="km-stage" id="05_oop" data-topic="05_oop">
 <h3><span>04</span> Об’єктно-орієнтоване програмування</h3>
-<p>Двоє гостей замовили однакову вечерю. Анна скасовує одну доставку, а зникають обидві. Що має бути власним у кожного замовлення?</p>
+<p>Два замовлення по два сирники. Анна скасовує одне, але запис про скасування є в обох журналах. Як відокремити історії?</p>
 <a class="km-read" href="/python-fundamentals/05_oop/01_classes/">Класи й об’єкти</a>
 <details><summary>Практика <span></span></summary><ul data-tasks="05_oop"></ul></details>
+<a class="km-exam" data-exam="order" href="/order-exam/">Іспит · Два однакові замовлення</a>
 </section>
 <section class="km-stage" id="06_algorithms" data-topic="06_algorithms">
 <h3><span>05</span> Алгоритми та структури даних</h3>
