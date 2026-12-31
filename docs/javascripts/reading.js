@@ -87,6 +87,7 @@
     const en = current?.en ?? location.pathname.split('/').includes('en');
     const t = (uk, english) => en ? english : uk;
     const box = element('section', '', 'nk-reading');
+    if (home) box.classList.add('nk-reading--home','band','band-top');
     box.setAttribute('aria-label', t('Прогрес читання', 'Reading progress'));
     if (current) {
       const title = heading.cloneNode(true);
@@ -109,11 +110,14 @@
         const keys = new Set(items.map(item => item.key));
         if (active) keys.add(active.key);
         if (!items.length) {
+          if (home) return;
           stat.textContent = t('Загальна кількість глав недоступна', 'Chapter count unavailable');
           return;
         }
         const done = [...keys].filter(key => get(key) === '1').length;
-        stat.textContent = t('Прочитано сторінок · ', 'Pages read · ') + done + ' / ' + keys.size;
+        const fraction = done + ' / ' + keys.size;
+        stat.textContent = home ? fraction : t('Прочитано сторінок · ', 'Pages read · ') + fraction;
+        if (home) stat.title = t('Прочитано сторінок · ', 'Pages read · ') + fraction;
         bar.max = keys.size;
         bar.value = done;
         bar.hidden = false;
@@ -152,12 +156,25 @@
           .sort((a, b) => b.mark.time - a.mark.time);
         box.hidden = !recent.length;
         if (box.hidden) return;
-        const top = element(home ? 'a' : 'strong',
-          home ? t('Продовжити навчання →', 'Continue learning →') : t('Продовжити навчання', 'Continue learning'),
-          'nk-reading__continue');
-        if (home) top.href = recent[0].mark.path;
-        box.append(top);
-        for (const {book, mark} of home ? recent.slice(0, 1) : recent) {
+        if (home) {
+          const {book, mark} = recent[0];
+          const edition = chapter(mark.path).en;
+          const resume = element('a', '', 'nk-reading__bookmark');
+          resume.href = mark.path;
+          resume.title = mark.title;
+          resume.append(element('span', t('Продовжити', 'Continue') + ' · ' +
+            books.get(book)[Number(en)] + (edition ? ' · EN' : ' · UA'), 'nk-reading__meta'),
+            element('span', mark.title, 'nk-reading__title'));
+          const all = element('a', '', 'nk-reading__all');
+          all.href = en ? '/en/books/' : '/books/';
+          all.title = t('Прогрес за книгами', 'Progress by book');
+          all.append(element('span', t('Прогрес', 'Progress')));
+          progress(book, all, null, edition);
+          box.append(resume, all);
+          return;
+        }
+        box.append(element('strong', t('Продовжити навчання', 'Continue learning'), 'nk-reading__continue'));
+        for (const {book, mark} of recent) {
           const item = element('div', '', 'nk-reading__item');
           const link = element('a', mark.title, 'nk-reading__resume');
           link.href = mark.path;
@@ -166,11 +183,7 @@
           progress(book, item, null, chapter(mark.path).en);
           box.append(item);
         }
-        if (home) {
-          const all = element('a', t('Прогрес за книгами', 'Progress by book'));
-          all.href = en ? '/en/books/' : '/books/';
-          box.append(all);
-        }
+
       }
       box.append(element('small', temporary
         ? t('Сховище недоступне. Позначки тимчасові.', 'Storage unavailable. Marks are temporary.')
