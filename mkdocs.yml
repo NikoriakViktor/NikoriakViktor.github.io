@@ -72,6 +72,7 @@ nav:
       - Іспит із файлів і винятків: report-exam.md
       - Іспит з ООП: order-exam.md
       - Іспит з алгоритмів: voucher-exam.md
+      - Іспит з asyncio: async-exam.md
       - Словник Python та аналізу даних:
           - glossary.md
           - Змінна: glossary/variable.md

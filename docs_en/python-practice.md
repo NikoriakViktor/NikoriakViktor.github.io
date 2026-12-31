@@ -8,7 +8,7 @@ hide:
 
 # Python practice notebooks
 
-[Meet Anna and Solomiia](python-story.md) · [Knowledge map](knowledge-map.md) · [Python basics exam](shift-exam.md) · [Functions exam](delivery-exam.md) · [Files and exceptions exam](report-exam.md) · [OOP exam](order-exam.md) · [Algorithms exam](voucher-exam.md) · [All books](books.md)
+[Meet Anna and Solomiia](python-story.md) · [Knowledge map](knowledge-map.md) · [Python basics exam](shift-exam.md) · [Functions exam](delivery-exam.md) · [Files and exceptions exam](report-exam.md) · [OOP exam](order-exam.md) · [Algorithms exam](voucher-exam.md) · [Asyncio exam](async-exam.md) · [All books](books.md)
 
 Choose a title to read the exercises, **Colab** to run them or **.ipynb** to download a Jupyter notebook. Difficulty is a suggested level for each section.
 

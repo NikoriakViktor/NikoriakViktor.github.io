@@ -55,6 +55,7 @@ hide:
 <p>Кухня ще не відповіла. Чому через одну вечерю мають чекати всі кур’єри? Цього разу Анна сама ставить Максиму запитання.</p>
 <a class="km-read" href="/python-fundamentals/07_concurrency/06_asyncio/">Корутини та asyncio</a>
 <details><summary>Практика <span></span></summary><ul data-tasks="07_concurrency"></ul></details>
+<a class="km-exam" data-exam="async" href="/async-exam/">Іспит · Місто, яке не може чекати</a>
 </section>
 <h2 id="charity">Аналіз даних · Анна й Соломія</h2>
 <section class="km-stage" id="01_pandas" data-topic="01_pandas">
