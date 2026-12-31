@@ -63,6 +63,7 @@ hide:
 <p>Від Максима з фронту приходить коротке повідомлення. Анна перечитує його й підсуває Соломії ноутбук. У Тараса три відвідини ринку й лише дві ціни. Скільки спостережень у таблиці?</p>
 <a class="km-read" href="/data-science-visualization/01_pandas_foundation/">Перший день у фонді</a>
 <details><summary>Практика <span></span></summary><ul data-tasks="01_pandas"></ul></details>
+<a class="km-exam" data-exam="pandas" href="/pandas-exam/">Іспит · Перший звіт Соломії</a>
 </section>
 <section class="km-stage" id="02_matplotlib" data-topic="02_matplotlib">
 <h3><span>08</span> Графіки в Matplotlib</h3>

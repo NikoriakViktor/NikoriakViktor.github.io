@@ -63,6 +63,7 @@ Follow Anna from her first program to SQL with Solomiia. The map tracks one sele
 <p>A short message arrives from Maksym at the front. Anna reads it twice, then slides the laptop over to Solomiia. Taras made three market visits but recorded only two prices. How many observations are in the table?</p>
 <a class="km-read" href="/data-science-visualization/en/01_pandas_foundation/">First day at the charity</a>
 <details><summary>Practice <span></span></summary><ul data-tasks="01_pandas"></ul></details>
+<a class="km-exam" data-exam="pandas" href="/en/pandas-exam/">Exam · Solomiia’s first report</a>
 </section>
 <section class="km-stage" id="02_matplotlib" data-topic="02_matplotlib">
 <h3><span>08</span> Matplotlib charts</h3>

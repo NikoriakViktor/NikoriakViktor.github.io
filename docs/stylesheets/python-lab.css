@@ -36,10 +36,13 @@
 .nk-lab[id$="-exam"] .sx-transfer input { display: block; width: 8rem; font-size: 16px; border: 1px solid var(--md-default-fg-color--light); padding: .35rem; border-radius: .3rem; }
 .nk-lab[id$="-exam"] .sx-history:empty { display: none; }
 
-:is(#report-exam, #async-exam) .sx-transfer select { display: block; margin-top: .25rem; padding: .4rem; border: 1px solid var(--md-default-fg-color--light); border-radius: .3rem; font-size: 16px; color: var(--md-default-fg-color); background: var(--md-default-bg-color); appearance: auto; }
+:is(#report-exam, #async-exam, #pandas-exam) .sx-transfer select { display: block; margin-top: .25rem; padding: .4rem; border: 1px solid var(--md-default-fg-color--light); border-radius: .3rem; font-size: 16px; color: var(--md-default-fg-color); background: var(--md-default-bg-color); appearance: auto; }
 
 #order-exam .sx-editor > code { white-space: pre-wrap; }
 #order-exam table { display: block; max-width: 100%; overflow-x: auto; }
-:is(#order-exam, #voucher-exam, #async-exam) textarea { min-height: 18rem; }
+:is(#order-exam, #voucher-exam, #async-exam, #pandas-exam) textarea { min-height: 18rem; }
 
 :is(#voucher-exam, #async-exam) .sx-editor > code { white-space: normal; overflow-wrap: anywhere; }
+
+#pandas-exam pre { white-space: pre; overflow-x: auto; }
+#pandas-exam .sx-editor pre { white-space: pre-wrap; }
