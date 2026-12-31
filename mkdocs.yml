@@ -66,6 +66,16 @@ nav:
       - books.md
       - Історія та герої: python-story.md
       - Практичні ноутбуки: python-practice.md
+      - Словник Python та аналізу даних:
+          - glossary.md
+          - Змінна: glossary/variable.md
+          - Об’єкт: glossary/object.md
+          - Посилання на об’єкт: glossary/reference.md
+          - Ітератор: glossary/iterator.md
+          - Декоратор: glossary/decorator.md
+          - Корутина: glossary/coroutine.md
+          - DataFrame у pandas: glossary/dataframe.md
+          - Статистична значущість: glossary/statistical-significance.md
       - Як цитувати: cite.md
   - Про мене: about.md
   - Контакти: contact.md

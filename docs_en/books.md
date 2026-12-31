@@ -9,7 +9,7 @@ hide:
 <section class="mt-2 mb-14 max-w-2xl">
   <h1 class="font-sans text-4xl sm:text-5xl font-extrabold tracking-tight text-ink leading-[1.02] m-0 mb-5">Nikoriak DevBooks</h1>
   <p class="font-sans text-base leading-relaxed text-ink-soft m-0 mb-4">Open technical books, free to read in English and Ukrainian. Each one goes from the first line of code to a working project with tests and Docker, and clickable data-flow diagrams show what happens to a request at every step.</p>
-  <p class="font-sans text-xs text-ink-soft m-0"><a href="/en/python-story/">Meet Anna, Maksym and Solomiia</a> · <a href="/en/python-practice/">Explore the practice notebooks</a> · Free. Text under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, code under MIT. <a href="cite/">How to cite</a></p>
+  <p class="font-sans text-xs text-ink-soft m-0"><a href="/en/glossary/">Python and data analysis glossary</a><a href="/en/python-story/">Meet Anna, Maksym and Solomiia</a> · <a href="/en/python-practice/">Explore the practice notebooks</a> · Free. Text under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, code under MIT. <a href="cite/">How to cite</a></p>
 </section>
 
 <section class="mb-16" aria-label="Books">

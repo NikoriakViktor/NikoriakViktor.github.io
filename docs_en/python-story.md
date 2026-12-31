@@ -37,6 +37,35 @@ Here None marks a cancellation. Change it to 0 for a purchase covered by a coupo
 
 [Try the loop warm-up](https://nikoriak.dev/python-fundamentals/en/practice/02_basics/08_loops_for_while/) · [Open in Colab](https://colab.research.google.com/github/NikoriakViktor/python-fundamentals/blob/main/docs/en/practice/02_basics/08_loops_for_while.ipynb)
 
+## A report for two
+
+“Did you save the report?” Maksym was zipping up his jacket. Two cinema tickets peeked out of his pocket.
+
+“Of course. I gave it a name of its own. You can close the till.”
+
+“Then why did your report go blank yesterday the moment I cleared the orders?”
+
+Anna caught his sleeve. How could two different names lose the same three numbers at once?
+
+```python
+orders = [80, 120, 50]
+report = orders
+orders.clear()
+print(report)
+```
+
+“How many lists did you create with square brackets?” Maksym asked.
+
+Anna replaced `orders.clear()` with `orders = []` and ran the code again.
+
+“So it’s one object with two names! This time I made a new list. I can still reach the old one through report.”
+
+That’s an [object reference](glossary/reference.md). Bring back clear() and change only the report line. How can you preserve the amounts even when the cashier removes an order?
+
+“Will we make it?” she asked, still holding his sleeve.
+
+“As long as you saved both tickets.”
+
 ## Bread Basket charity. Two lists
 
 Anna has typed a message to Marta Petrivna. Bread is up ten hryvnias. All she has to do is press Send.
