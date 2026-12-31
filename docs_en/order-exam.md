@@ -84,7 +84,7 @@ second.log.append("Maksym")</code></pre>
 <p>“What about my calendar?” he asked.</p>
 <p>“Hand it over.” She smiled. “I know now I have to write in yours separately.”</p>
 <p>Meanwhile, the dispatch team was looking for a voucher. Thousands of entries, all sorted by time. How could they find one by number?</p>
-<a href="/python-fundamentals/en/06_algorithms/03_search_dispatcher/">Next · Searching the dispatch log</a>
+<a href="/python-fundamentals/en/06_algorithms/03_search_dispatcher/">Next · Searching the dispatch log</a> · <a href="/en/voucher-exam/">Exam · The lost voucher</a>
 </div>
 </div>
 </div>

@@ -45,9 +45,10 @@ hide:
 </section>
 <section class="km-stage" id="06_algorithms" data-topic="06_algorithms">
 <h3><span>05</span> Алгоритми та структури даних</h3>
-<p>Максим пам’ятає синій шарф, Анна — номер ваучера. Чи можна щоразу відкидати половину журналу, якщо записи впорядковані за часом, а шукаємо за номером?</p>
+<p>Максим пам’ятає синій шарф, а Ірина — першу пару поїздок на 500 гривень. Чому після сортування за номером Анна знайшла іншу пару?</p>
 <a class="km-read" href="/python-fundamentals/06_algorithms/03_search_dispatcher/">Пошук у диспетчерській</a>
 <details><summary>Практика <span></span></summary><ul data-tasks="06_algorithms"></ul></details>
+<a class="km-exam" data-exam="voucher" href="/voucher-exam/">Іспит · Загублений ваучер</a>
 </section>
 <section class="km-stage" id="07_concurrency" data-topic="07_concurrency">
 <h3><span>06</span> Потоки, процеси й asyncio</h3>
