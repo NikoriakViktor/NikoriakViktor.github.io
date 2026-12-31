@@ -74,9 +74,10 @@ Follow Anna from her first program to SQL with Solomiia. The map tracks one sele
 </section>
 <section class="km-stage" id="03_seaborn_plotly" data-topic="03_seaborn_plotly">
 <h3><span>09</span> Seaborn and Plotly</h3>
-<p>Taras asks Solomiia to stay after the meeting. She wants to check one more thing. Why does the price rise disappear when she selects a single market on the chart?</p>
+<p>Taras asks Solomiia to stay after the meeting. She wants to check one more thing. Why does the price drop disappear when she selects a single market on the chart?</p>
 <a class="km-read" href="/data-science-visualization/en/03_seaborn_plotly/">Seaborn and Plotly</a>
 <details><summary>Practice <span></span></summary><ul data-tasks="03_seaborn_plotly"></ul></details>
+<a class="km-exam" data-exam="seaborn" href="/en/seaborn-exam/">Exam · Two charts, two truths</a>
 </section>
 <section class="km-stage" id="04_real_datasets" data-topic="04_real_datasets">
 <h3><span>10</span> Real datasets</h3>

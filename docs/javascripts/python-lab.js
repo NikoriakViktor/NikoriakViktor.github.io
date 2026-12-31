@@ -3,7 +3,7 @@
 (() => {
   const cdn = 'https://cdn.jsdelivr.net/pyodide/v0.27.7/full/';
   function workerMain() {
-    let python;
+    let python, visualsReady;
     self.onmessage = async ({data: {code, stdin, base}}) => {
       try {
         if (!python) {
@@ -12,6 +12,15 @@
         }
         const packages = [...code.matchAll(/^\s*(?:from|import)\s+(numpy|pandas|matplotlib)\b/gm)].map(m => m[1]);
         if (packages.length) await python.loadPackage([...new Set(packages)]);
+        if (!visualsReady && code.startsWith('# seaborn-plotly-exam')) {
+          await python.loadPackage([
+            'https://files.pythonhosted.org/packages/83/11/00d3c3dfc25ad54e731d91449895a79e4bf2384dc3ac01809010ba88f6d5/seaborn-0.13.2-py3-none-any.whl',
+            'https://files.pythonhosted.org/packages/b6/cb/b86984bed139586d01532a587464b5805f12e397594f19f931c4c2fbfa61/tenacity-9.0.0-py3-none-any.whl',
+            'https://files.pythonhosted.org/packages/e5/ae/580600f441f6fc05218bd6c9d5794f4aef072a7d9093b291f1c50a9db8bc/plotly-5.24.1-py3-none-any.whl'
+          ]);
+          await python.runPythonAsync("import matplotlib; matplotlib.use('Agg')\nimport seaborn, plotly.express");
+          visualsReady = true;
+        }
         postMessage({stage:'running'});
         const lines = stdin ? stdin.split('\n') : [];
         python.setStdin({stdin: () => lines.shift()});
@@ -102,7 +111,7 @@
     target.onload = () => {
       if (frame === target) target.contentWindow.postMessage('(' + workerMain.toString() + ')()', '*', [channel.port2]);
     };
-    target.srcdoc = `<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' 'wasm-unsafe-eval' 'unsafe-eval' ${cdn}; worker-src blob:; connect-src ${cdn}"><script>(${bridge.toString()})()</script>`;
+    target.srcdoc = `<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' 'wasm-unsafe-eval' 'unsafe-eval' ${cdn}; worker-src blob:; connect-src ${cdn}${document.getElementById('seaborn-exam') ? ' https://files.pythonhosted.org/packages/' : ''}"><script>(${bridge.toString()})()</script>`;
     document.body.append(target);
   }
 
@@ -329,7 +338,7 @@
     if (!article || article.dataset.labReady) return;
     reset();
     article.dataset.labReady = '1';
-    const exam = article.querySelector('#shift-exam, #delivery-exam, #report-exam, #order-exam, #voucher-exam, #async-exam, #pandas-exam, #matplotlib-exam');
+    const exam = article.querySelector('#shift-exam, #delivery-exam, #report-exam, #order-exam, #voucher-exam, #async-exam, #pandas-exam, #matplotlib-exam, #seaborn-exam');
     if (exam) {
       import('/javascripts/' + exam.id + '.js').then(module => {
         if (exam.isConnected) module.mountExam(exam,execute,reset,el);

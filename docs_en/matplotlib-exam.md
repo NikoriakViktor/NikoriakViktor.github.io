@@ -72,7 +72,7 @@ hide:
 <p>Anna rested the phone against her cheek. Before pressing record, she typed a reply.</p>
 <p><strong>Anna</strong> · I do. But I want to hear you first. Even if it’s just your laugh.</p>
 <p>Two sheets remained on the desk. Tomorrow Solomiia would check whether the gap survived a smaller black-and-white printout.</p>
-<a href="/data-science-visualization/en/02a_visual_checks/">Next · Checking the chart on paper</a>
+<a href="/data-science-visualization/en/02a_visual_checks/">Next · Checking the chart on paper</a> · <a href="/en/seaborn-exam/">Exam · Two charts, two truths</a>
 </div>
 </div>
 </div>
