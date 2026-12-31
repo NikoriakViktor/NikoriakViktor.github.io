@@ -91,5 +91,6 @@ hide:
 <p>Марта Петрівна просить список громад, куди ще не доїхала допомога. Соломія бачить лише доставлені набори. З якої таблиці треба почати запит, щоб побачити й тих, кого тут немає?</p>
 <a class="km-read" href="/data-science-visualization/05_duckdb_data_lake/">SQL і DuckDB</a>
 <details><summary>Практика <span></span></summary><ul data-tasks="05_duckdb"></ul></details>
+<a class="km-exam" data-exam="duckdb" href="/duckdb-exam/">Іспит · Мільйон рядків за одну ніч</a>
 </section>
 </div>

@@ -91,5 +91,6 @@ Follow Anna from her first program to SQL with Solomiia. The map tracks one sele
 <p>Marta Petrivna asks which communities still need deliveries. Solomiia sees only delivered parcels. Which table should start the query so the missing communities appear too?</p>
 <a class="km-read" href="/data-science-visualization/en/05_duckdb_data_lake/">SQL and DuckDB</a>
 <details><summary>Practice <span></span></summary><ul data-tasks="05_duckdb"></ul></details>
+<a class="km-exam" data-exam="duckdb" href="/en/duckdb-exam/">Exam · A million rows overnight</a>
 </section>
 </div>
