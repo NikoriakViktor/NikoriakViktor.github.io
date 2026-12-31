@@ -56,7 +56,7 @@ hide:
 <p>The next morning Iryna asked for separate reports for two shifts. Anna copied yesterday’s code. Then a clarification about vouchers came in. She fixed one report and was about to send both when she spotted the old rule in the other.</p>
 <p>“What if there were ten cafés?” Maksym asked.</p>
 <p>“I want to write the rule once and just change the list. How do I do that?”</p>
-<a href="/python-fundamentals/en/03_functions/01_functions/">Next chapter · Functions</a>
+<a href="/python-fundamentals/en/03_functions/01_functions/">Next chapter · Functions</a> · <a href="/en/delivery-exam/">Exam · Calculating delivery costs</a>
 </div>
 </div>
 </div>

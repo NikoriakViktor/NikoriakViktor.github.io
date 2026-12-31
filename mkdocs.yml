@@ -68,6 +68,7 @@ nav:
       - Практичні ноутбуки: python-practice.md
       - Карта знань: knowledge-map.md
       - Іспит з основ Python: shift-exam.md
+      - Іспит із функцій: delivery-exam.md
       - Словник Python та аналізу даних:
           - glossary.md
           - Змінна: glossary/variable.md

@@ -34,10 +34,6 @@
     const summary = root.querySelector('.km-summary');
     const bar = summary.querySelector('progress');
     const next = summary.querySelector('a');
-    const exam = root.querySelector('.km-exam');
-    const examStatus = document.createElement('span');
-    examStatus.className = 'km-state';
-    exam?.after(examStatus);
     const stages = [...root.querySelectorAll('.km-stage')].map(stage => {
       const link = stage.querySelector('.km-read');
       const key = 'nikoriak.reading.v1/read/' + link.pathname.replace('/en/', '/').slice(1,-1);
@@ -56,16 +52,18 @@
         };
         return {box, link, id:row.dataset.id};
       });
-      return {stage, link, key, state, tasks};
+      const exam = stage.querySelector('.km-exam');
+      const examStatus = document.createElement('span');
+      examStatus.className = 'km-state';
+      exam?.after(examStatus);
+      return {stage, link, key, state, tasks, exam, examStatus};
+
     });
     function update() {
       if (!root.isConnected) return;
-      let passed = false;
-      try { passed = localStorage.getItem('nikoriak.exam.v1/shift') === '1'; }
-      catch { persistent = false; }
-      examStatus.textContent = passed ? t('✓ Складено','✓ Passed') : t('До проходження','To take');
+      let exams = 0, passed = 0;
       let first, chapters = 0, completed = 0, total = 0, finished = 0;
-      for (const {stage, link, key, state, tasks} of stages) {
+      for (const {stage, link, key, state, tasks, exam, examStatus} of stages) {
         let marked = false;
         try { marked = localStorage.getItem(key) === '1'; }
         catch { persistent = false; }
@@ -80,7 +78,15 @@
         }
         total += tasks.length;
         completed += done;
-        const needsExam = exam && stage.contains(exam) && !passed;
+        let needsExam = false;
+        if (exam) {
+          exams++;
+          needsExam = true;
+          try { needsExam = localStorage.getItem('nikoriak.exam.v1/' + exam.dataset.exam) !== '1'; }
+          catch { persistent = false; }
+          if (!needsExam) passed++;
+          examStatus.textContent = needsExam ? t('До проходження','To take') : t('✓ Складено','✓ Passed');
+        }
         if (needsExam) first ||= exam;
         const complete = marked && done === tasks.length && !needsExam;
         if (complete) finished++;
@@ -88,12 +94,12 @@
         stage.classList.toggle('km-current', stage.contains(first || null));
         stage.querySelector('summary span').textContent = done + ' / ' + tasks.length;
       }
-      bar.max = total + stages.length + Number(!!exam);
-      bar.value = chapters + completed + Number(!!exam && passed);
+      bar.max = total + stages.length + exams;
+      bar.value = chapters + completed + passed;
       summary.querySelector('strong').textContent =
         t('Теми ', 'Topics ') + finished + '/' + stages.length +
         t(' · Розділи ', ' · Chapters ') + chapters + '/' + stages.length +
-        t(' · Ноутбуки ', ' · Notebooks ') + completed + '/' + total + (exam ? t(' · Іспит ', ' · Exam ') + Number(passed) + '/1' : '');
+        t(' · Ноутбуки ', ' · Notebooks ') + completed + '/' + total + t(' · Іспити ', ' · Exams ') + passed + '/' + exams;
       next.textContent = first ? t('Далі → ', 'Next → ') + first.textContent :
         t('Маршрут завершено! Повернутися до історії', 'Route complete! Return to the story');
       next.href = first?.href || t('/python-story/', '/en/python-story/');

@@ -13,7 +13,7 @@ description: "Знайомся з героями книг Віктора Нік�
 
 — Зачекай. Я сама.
 
-[Читати з першої програми Анни](https://nikoriak.dev/python-fundamentals/01_start/01_first_program/) · [Перейти до героїв](#heroes) · [Карта знань](knowledge-map.md) · [Іспит з основ Python](shift-exam.md)
+[Читати з першої програми Анни](https://nikoriak.dev/python-fundamentals/01_start/01_first_program/) · [Перейти до героїв](#heroes) · [Карта знань](knowledge-map.md) · [Іспит з основ Python](shift-exam.md) · [Іспит із функцій](delivery-exam.md)
 
 ## Кафе «Смачно». Другий чек
 

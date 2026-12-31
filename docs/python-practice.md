@@ -8,7 +8,7 @@ hide:
 
 # Практичні завдання з Python українською
 
-[Історія Анни й Соломії](python-story.md) · [Карта знань](knowledge-map.md) · [Іспит з основ Python](shift-exam.md) · [Як запустити Colab](https://nikoriak.dev/python-fundamentals/01_start/colab/) · [Усі книги](books.md)
+[Історія Анни й Соломії](python-story.md) · [Карта знань](knowledge-map.md) · [Іспит з основ Python](shift-exam.md) · [Іспит із функцій](delivery-exam.md) · [Як запустити Colab](https://nikoriak.dev/python-fundamentals/01_start/colab/) · [Усі книги](books.md)
 
 Натисни назву, щоб прочитати вправи, **Colab** для запуску коду або **.ipynb** для завантаження в Jupyter. Рівень складності орієнтовний для кожного розділу.
 

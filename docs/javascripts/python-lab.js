@@ -324,9 +324,9 @@
     if (!article || article.dataset.labReady) return;
     reset();
     article.dataset.labReady = '1';
-    const exam = article.querySelector('#shift-exam');
+    const exam = article.querySelector('#shift-exam, #delivery-exam');
     if (exam) {
-      import('/javascripts/shift-exam.js').then(module => {
+      import('/javascripts/' + exam.id + '.js').then(module => {
         if (exam.isConnected) module.mountExam(exam,execute,reset,el);
       }).catch(() => {
         exam.querySelector('.sx-load').textContent = t('Не вдалося завантажити іспит. Онови сторінку.', 'Could not load the exam. Refresh the page.');
