@@ -89,7 +89,7 @@ jobs:
 
       - name: Build (UK at /, EN at /en/)
         env:
-          GA4_MEASUREMENT_ID: ${{ vars.GA4_MEASUREMENT_ID }}
+          GA4_MEASUREMENT_ID: ${{ vars.GA4_MEASUREMENT_ID || 'G-628LHXB287' }}
         run: python tools/build_site.py
 
       - name: Publish to GitHub Pages
