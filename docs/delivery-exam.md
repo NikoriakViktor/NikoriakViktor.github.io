@@ -69,7 +69,7 @@ total = small + large</code></pre>
 <p>— Бо дорогою додому ти весь час тягнеш його на себе.</p>
 <p>Він усміхнувся й посунувся ближче. У дверях з’явилася Ірина з новим тарифом на завтра.</p>
 <p>— Максе, якщо я зараз закрию програму, де зранку знайду ці тарифи?</p>
-<a href="/python-fundamentals/04_program/05_files_json/">Далі · Файли та JSON</a>
+<a href="/python-fundamentals/04_program/05_files_json/">Далі · Файли та JSON</a> · <a href="/report-exam/">Іспит · Втрачений звіт</a>
 </div>
 </div>
 </div>

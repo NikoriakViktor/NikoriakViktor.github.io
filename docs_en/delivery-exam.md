@@ -69,7 +69,7 @@ total = small + large</code></pre>
 <p>“You keep pulling it over to your side on the walk home.”</p>
 <p>He smiled and moved closer. Iryna appeared in the doorway with tomorrow’s rates.</p>
 <p>“Maksym, if I close the program now, where will I find these rates in the morning?”</p>
-<a href="/python-fundamentals/en/04_program/05_files_json/">Next · Files and JSON</a>
+<a href="/python-fundamentals/en/04_program/05_files_json/">Next · Files and JSON</a> · <a href="/en/report-exam/">Exam · The missing report</a>
 </div>
 </div>
 </div>

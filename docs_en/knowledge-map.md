@@ -34,6 +34,7 @@ Follow Anna from her first program to SQL with Solomiia. The map tracks one sele
 <p>Anna shows Maksym the report that evening. After a restart the next morning the screen is blank. How can she tell a shift with no sales from a missing file?</p>
 <a class="km-read" href="/python-fundamentals/en/04_program/05_files_json/">Files and JSON</a>
 <details><summary>Practice <span></span></summary><ul data-tasks="04_program"></ul></details>
+<a class="km-exam" data-exam="report" href="/en/report-exam/">Exam · The missing report</a>
 </section>
 <section class="km-stage" id="05_oop" data-topic="05_oop">
 <h3><span>04</span> Object-oriented programming</h3>

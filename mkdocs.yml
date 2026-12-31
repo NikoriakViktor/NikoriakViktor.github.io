@@ -69,6 +69,7 @@ nav:
       - Карта знань: knowledge-map.md
       - Іспит з основ Python: shift-exam.md
       - Іспит із функцій: delivery-exam.md
+      - Іспит із файлів і винятків: report-exam.md
       - Словник Python та аналізу даних:
           - glossary.md
           - Змінна: glossary/variable.md
