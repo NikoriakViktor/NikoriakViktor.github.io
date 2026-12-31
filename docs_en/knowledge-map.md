@@ -45,9 +45,10 @@ Follow Anna from her first program to SQL with Solomiia. The map tracks one sele
 </section>
 <section class="km-stage" id="06_algorithms" data-topic="06_algorithms">
 <h3><span>05</span> Algorithms and data structures</h3>
-<p>Maksym remembers the blue scarf. Anna remembers the voucher number. Can they discard half the log at each step if it is sorted by time and they are searching by number?</p>
+<p>Maksym remembers the blue scarf and Iryna remembers the first pair of rides worth 500 UAH. Why does Anna find a different pair after sorting by ID?</p>
 <a class="km-read" href="/python-fundamentals/en/06_algorithms/03_search_dispatcher/">Searching the dispatch log</a>
 <details><summary>Practice <span></span></summary><ul data-tasks="06_algorithms"></ul></details>
+<a class="km-exam" data-exam="voucher" href="/en/voucher-exam/">Exam · The lost voucher</a>
 </section>
 <section class="km-stage" id="07_concurrency" data-topic="07_concurrency">
 <h3><span>06</span> Threads, processes and asyncio</h3>
