@@ -1,6 +1,6 @@
 ---
 title: Python knowledge map — from Smachno café to data analysis
-description: "Follow Anna from her first program to Solomiia’s Streamlit dashboard. The map tracks one selected chapter per topic and all practice notebooks from both books."
+description: "Follow Anna from her first program to Solomiia’s interactive map in Dash. The map tracks one selected chapter per topic and all practice notebooks from both books."
 hide:
   - navigation
   - toc
@@ -8,7 +8,7 @@ hide:
 
 # Python knowledge map — from Smachno café to data analysis
 
-Follow Anna from her first program to Solomiia’s Streamlit dashboard. The map tracks one selected chapter per topic and all practice notebooks from both books.
+Follow Anna from her first program to Solomiia’s interactive map in Dash. The map tracks one selected chapter per topic and all practice notebooks from both books.
 
 [Python Fundamentals](#cafe) · [Data analysis](#charity) · [Story and characters](python-story.md) · [Practice catalogue](python-practice.md)
 
@@ -98,5 +98,11 @@ Follow Anna from her first program to Solomiia’s Streamlit dashboard. The map 
 <p>Dispatch filters the call list by zone. Why does the counter still show the whole network?</p>
 <a class="km-read" href="/data-science-visualization/en/dashboards/streamlit/">Streamlit in 13 steps</a>
 <a class="km-exam" data-exam="streamlit" href="/en/streamlit-exam/">Exam · A dashboard for Marta Petrivna</a>
+</section>
+<section class="km-stage" id="dash" data-practice="inline">
+<h3><span>13</span> Dash · Plotly</h3>
+<p>Two rows and two pins. Why is the driver heading for the wrong communities?</p>
+<a class="km-read" href="/data-science-visualization/en/dashboards/dash/">Dash in 12 steps</a>
+<a class="km-exam" data-exam="dash" href="/en/dash-exam/">Exam · One filter changes everything</a>
 </section>
 </div>
