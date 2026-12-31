@@ -1,6 +1,6 @@
 ---
 title: Python knowledge map — from Smachno café to data analysis
-description: "Follow Anna from her first program to SQL with Solomiia. The map tracks one selected chapter per topic and all practice notebooks from both books."
+description: "Follow Anna from her first program to Solomiia’s Streamlit dashboard. The map tracks one selected chapter per topic and all practice notebooks from both books."
 hide:
   - navigation
   - toc
@@ -8,7 +8,7 @@ hide:
 
 # Python knowledge map — from Smachno café to data analysis
 
-Follow Anna from her first program to SQL with Solomiia. The map tracks one selected chapter per topic and all practice notebooks from both books.
+Follow Anna from her first program to Solomiia’s Streamlit dashboard. The map tracks one selected chapter per topic and all practice notebooks from both books.
 
 [Python Fundamentals](#cafe) · [Data analysis](#charity) · [Story and characters](python-story.md) · [Practice catalogue](python-practice.md)
 
@@ -92,5 +92,11 @@ Follow Anna from her first program to SQL with Solomiia. The map tracks one sele
 <a class="km-read" href="/data-science-visualization/en/05_duckdb_data_lake/">SQL and DuckDB</a>
 <details><summary>Practice <span></span></summary><ul data-tasks="05_duckdb"></ul></details>
 <a class="km-exam" data-exam="duckdb" href="/en/duckdb-exam/">Exam · A million rows overnight</a>
+</section>
+<section class="km-stage" id="streamlit" data-practice="inline">
+<h3><span>12</span> Streamlit</h3>
+<p>Dispatch filters the call list by zone. Why does the counter still show the whole network?</p>
+<a class="km-read" href="/data-science-visualization/en/dashboards/streamlit/">Streamlit in 13 steps</a>
+<a class="km-exam" data-exam="streamlit" href="/en/streamlit-exam/">Exam · A dashboard for Marta Petrivna</a>
 </section>
 </div>

@@ -80,7 +80,7 @@ NULL          12       delivered
 <p><strong>Anna</strong> · You could have called without a report. You still can.</p>
 <p>The phone rang while her finger was still hovering over the screen.</p>
 <p>In the morning the fourth community confirmed receipt. Solomiia entered the time of the call. Marta Petrivna glanced at yesterday’s printout. “How could we give dispatch a list that updates after every call?”</p>
-<a href="/data-science-visualization/en/intro_duckdb/">Chapter review · DuckDB and the data lake</a>
+<a href="/data-science-visualization/en/intro_duckdb/">Chapter review · DuckDB and the data lake</a> · <a href="/en/streamlit-exam/">Exam · A dashboard for Marta Petrivna</a>
 </div>
 </div>
 </div>

@@ -174,7 +174,7 @@ def fill_maps() -> None:
         if 'data-tasks=' in html:
             raise ValueError(f"Knowledge map has a topic without practice in {docs}")
         readings = re.findall(r'class="km-read" href="([^"]+)"', html)
-        if len(readings) != len(groups):
+        if len(readings) != len(groups) + html.count('data-practice="inline"'):
             raise ValueError(f"Missing chapter link in {docs}")
         editions.append((ids, [url.replace("/en/", "/") for url in readings]))
         page.write_text(html, encoding="utf8")

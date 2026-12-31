@@ -1,6 +1,6 @@
 ---
 title: Карта знань Python — від кафе «Смачно» до аналізу даних
-description: "Пройди шлях від першої програми Анни до SQL із Соломією. Карта показує по одному ключовому розділу на тему та всі практичні ноутбуки двох книг."
+description: "Пройди шлях від першої програми Анни до панелі Соломії у Streamlit. Карта показує по одному ключовому розділу на тему та всі практичні ноутбуки двох книг."
 hide:
   - navigation
   - toc
@@ -8,7 +8,7 @@ hide:
 
 # Карта знань Python — від кафе «Смачно» до аналізу даних
 
-Пройди шлях від першої програми Анни до SQL із Соломією. Карта показує по одному ключовому розділу на тему та всі практичні ноутбуки двох книг.
+Пройди шлях від першої програми Анни до панелі Соломії у Streamlit. Карта показує по одному ключовому розділу на тему та всі практичні ноутбуки двох книг.
 
 [Основи Python](#cafe) · [Аналіз даних](#charity) · [Історія та герої](python-story.md) · [Каталог практики](python-practice.md)
 
@@ -92,5 +92,11 @@ hide:
 <a class="km-read" href="/data-science-visualization/05_duckdb_data_lake/">SQL і DuckDB</a>
 <details><summary>Практика <span></span></summary><ul data-tasks="05_duckdb"></ul></details>
 <a class="km-exam" data-exam="duckdb" href="/duckdb-exam/">Іспит · Мільйон рядків за одну ніч</a>
+</section>
+<section class="km-stage" id="streamlit" data-practice="inline">
+<h3><span>12</span> Streamlit</h3>
+<p>Диспетчер обирає зону. Чому над списком залишається кількість дзвінків для всієї мережі?</p>
+<a class="km-read" href="/data-science-visualization/dashboards/streamlit/">Streamlit за 13 кроків</a>
+<a class="km-exam" data-exam="streamlit" href="/streamlit-exam/">Іспит · Панель для Марти Петрівни</a>
 </section>
 </div>
