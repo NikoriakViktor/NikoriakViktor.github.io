@@ -1,5 +1,9 @@
 // One same-origin reader for the library and the five independent book sites.
 (() => {
+  // Shared by nikoriak.dev and the independently published books.
+  if (location.origin === 'https://nikoriak.dev') {
+    import('/javascripts/analytics.js').catch(() => {}); // optional, including with content blockers
+  }
   const books = new Map([
     ['python-fundamentals', ['Основи Python', 'Python Fundamentals']],
     ['data-science-visualization', ['Data Science і візуалізація', 'Data Science and Visualisation']],
@@ -147,6 +151,7 @@
         progress(current.book, box, current);
         check.addEventListener('change', () => {
           put(current.key, check.checked ? '1' : null);
+          if (check.checked) window.dispatchEvent(new CustomEvent('nk:read'));
           draw();
           box.querySelector('input').focus({preventScroll:true});
         });
