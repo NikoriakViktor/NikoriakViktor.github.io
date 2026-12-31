@@ -71,7 +71,7 @@ hide:
 <p>“Going to miss our stop again?”</p>
 <p>“Tonight I want to walk with you all the way to the end of the line.”</p>
 <p>On the next shift Anna noticed that while the dispatcher waited for one kitchen to reply, all the other couriers stood idle too. What work could continue during that wait?</p>
-<a href="/python-fundamentals/en/07_concurrency/06_asyncio/">Next · Coroutines and asyncio</a>
+<a href="/python-fundamentals/en/07_concurrency/06_asyncio/">Next · Coroutines and asyncio</a> · <a href="/en/async-exam/">Exam · The city that can’t wait</a>
 </div>
 </div>
 </div>

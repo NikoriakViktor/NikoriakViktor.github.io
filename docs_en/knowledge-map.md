@@ -55,6 +55,7 @@ Follow Anna from her first program to SQL with Solomiia. The map tracks one sele
 <p>The kitchen has yet to reply. Why should every courier wait for one dinner? This time Anna is the one asking Maksym.</p>
 <a class="km-read" href="/python-fundamentals/en/07_concurrency/06_asyncio/">Coroutines and asyncio</a>
 <details><summary>Practice <span></span></summary><ul data-tasks="07_concurrency"></ul></details>
+<a class="km-exam" data-exam="async" href="/en/async-exam/">Exam · The city that can’t wait</a>
 </section>
 <h2 id="charity">Data analysis · Anna and Solomiia</h2>
 <section class="km-stage" id="01_pandas" data-topic="01_pandas">
