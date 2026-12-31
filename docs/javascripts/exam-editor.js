@@ -81,6 +81,7 @@ export function mountExercise(root, execute, reset, el, config) {
       return;
     }
     find('ticket').textContent = success;
+    window.dispatchEvent(new CustomEvent('nk:passed',{detail:key.split('/').pop()}));
     try { localStorage.setItem(key,'1'); }
     catch { find('ticket').textContent += t(' Браузер не зберіг результат.', ' Your browser could not save this result.'); }
   };

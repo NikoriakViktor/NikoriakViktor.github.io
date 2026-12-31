@@ -17,6 +17,7 @@
   }
 
   function save(id, value) {
+    if (value) window.dispatchEvent(new CustomEvent('nk:practice', {detail:id}));
     memory.set(id, value);
     if (!persistent) return;
     try {

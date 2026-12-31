@@ -186,6 +186,15 @@ def main() -> None:
     shutil.rmtree(SITE, ignore_errors=True)
     for config in PASSES:
         build(config)
+    measurement_id = os.environ.get("GA4_MEASUREMENT_ID", "").strip()
+    if measurement_id:
+        if not re.fullmatch(r"G-[A-Z0-9]{6,20}", measurement_id):
+            raise ValueError("Invalid GA4_MEASUREMENT_ID")
+        script = SITE / "javascripts/analytics.js"
+        source = script.read_text(encoding="utf8")
+        if source.count("__GA4_ID__") != 1:
+            raise ValueError("Missing GA4 placeholder")
+        script.write_text(source.replace("__GA4_ID__", measurement_id), encoding="utf8")
     fill_maps()
     link_languages()
     write_graph(SITE)
