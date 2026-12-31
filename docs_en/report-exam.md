@@ -64,7 +64,7 @@ except FileNotFoundError:
 <p>“The copy doesn’t have your handwriting.”</p>
 <p>She turned it over and wrote “Tomorrow at eight. My treat this time.”</p>
 <p>The next morning Iryna brought over two orders. Two syrnyky each, for different guests. How could they keep each order together with its own status and cancellation rules?</p>
-<a href="/python-fundamentals/en/05_oop/01_classes/">Next · Classes and objects</a>
+<a href="/python-fundamentals/en/05_oop/01_classes/">Next · Classes and objects</a> · <a href="/en/order-exam/">Exam · Two identical orders</a>
 </div>
 </div>
 </div>
