@@ -36,6 +36,7 @@ export function mountExercise(root, execute, reset, el, config) {
     vote.append(button);
   }
   function clearAttempt() {
+    config.clearPreview?.();
     output.hidden = find('found').hidden = find('final').hidden = true;
     find('ticket').textContent = '';
     find('transfer').reset();
@@ -56,10 +57,10 @@ export function mountExercise(root, execute, reset, el, config) {
     clearAttempt();
     output.hidden = false;
     area.readOnly = check.disabled = true;
-    execute({run,stop,output,complete(raw) {
+    execute({run,stop,output,complete(raw, chart) {
       area.readOnly = check.disabled = false;
       if (raw === undefined) return;
-      try { output.textContent = report(raw,grading); }
+      try { output.textContent = report(raw,grading,chart); }
       catch { output.textContent = t('Не вдалося прочитати результат. Повтори запуск.', 'Could not read results. Try again.'); }
     }},program(area.value,grading),'');
   }
