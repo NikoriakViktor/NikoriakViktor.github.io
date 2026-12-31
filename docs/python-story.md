@@ -13,7 +13,7 @@ description: "Знайомся з героями книг Віктора Нік�
 
 — Зачекай. Я сама.
 
-[Читати з першої програми Анни](https://nikoriak.dev/python-fundamentals/01_start/01_first_program/) · [Перейти до героїв](#heroes) · [Карта знань](knowledge-map.md) · [Іспит з основ Python](shift-exam.md) · [Іспит із функцій](delivery-exam.md) · [Іспит із файлів і винятків](report-exam.md) · [Іспит з ООП](order-exam.md) · [Іспит з алгоритмів](voucher-exam.md) · [Іспит з asyncio](async-exam.md) · [Іспит із pandas](pandas-exam.md) · [Іспит із Matplotlib](matplotlib-exam.md) · [Іспит із Seaborn і Plotly](seaborn-exam.md) · [Іспит із SQL](sql-exam.md) · [Іспит із DuckDB](duckdb-exam.md) · [Іспит зі Streamlit](streamlit-exam.md) · [Іспит із Dash](dash-exam.md)
+[Читати з першої програми Анни](https://nikoriak.dev/python-fundamentals/01_start/01_first_program/) · [Перейти до героїв](#heroes) · [Карта знань](knowledge-map.md) · [Іспит з основ Python](shift-exam.md) · [Іспит із функцій](delivery-exam.md) · [Іспит із файлів і винятків](report-exam.md) · [Іспит з ООП](order-exam.md) · [Іспит з алгоритмів](voucher-exam.md) · [Іспит з asyncio](async-exam.md) · [Іспит із pandas](pandas-exam.md) · [Іспит із Matplotlib](matplotlib-exam.md) · [Іспит із Seaborn і Plotly](seaborn-exam.md) · [Іспит із SQL](sql-exam.md) · [Іспит із DuckDB](duckdb-exam.md) · [Іспит зі Streamlit](streamlit-exam.md) · [Іспит із Dash](dash-exam.md) · [Іспит з етики даних](ethics-exam.md)
 
 ## Кафе «Смачно». Другий чек
 
