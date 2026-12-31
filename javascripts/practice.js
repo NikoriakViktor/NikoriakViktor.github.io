@@ -34,6 +34,10 @@
     const summary = root.querySelector('.km-summary');
     const bar = summary.querySelector('progress');
     const next = summary.querySelector('a');
+    const exam = root.querySelector('.km-exam');
+    const examStatus = document.createElement('span');
+    examStatus.className = 'km-state';
+    exam?.after(examStatus);
     const stages = [...root.querySelectorAll('.km-stage')].map(stage => {
       const link = stage.querySelector('.km-read');
       const key = 'nikoriak.reading.v1/read/' + link.pathname.replace('/en/', '/').slice(1,-1);
@@ -56,6 +60,10 @@
     });
     function update() {
       if (!root.isConnected) return;
+      let passed = false;
+      try { passed = localStorage.getItem('nikoriak.exam.v1/shift') === '1'; }
+      catch { persistent = false; }
+      examStatus.textContent = passed ? t('✓ Складено','✓ Passed') : t('До проходження','To take');
       let first, chapters = 0, completed = 0, total = 0, finished = 0;
       for (const {stage, link, key, state, tasks} of stages) {
         let marked = false;
@@ -72,18 +80,20 @@
         }
         total += tasks.length;
         completed += done;
-        const complete = marked && done === tasks.length;
+        const needsExam = exam && stage.contains(exam) && !passed;
+        if (needsExam) first ||= exam;
+        const complete = marked && done === tasks.length && !needsExam;
         if (complete) finished++;
         stage.classList.toggle('km-done', complete);
         stage.classList.toggle('km-current', stage.contains(first || null));
         stage.querySelector('summary span').textContent = done + ' / ' + tasks.length;
       }
-      bar.max = total + stages.length;
-      bar.value = chapters + completed;
+      bar.max = total + stages.length + Number(!!exam);
+      bar.value = chapters + completed + Number(!!exam && passed);
       summary.querySelector('strong').textContent =
         t('Теми ', 'Topics ') + finished + '/' + stages.length +
         t(' · Розділи ', ' · Chapters ') + chapters + '/' + stages.length +
-        t(' · Ноутбуки ', ' · Notebooks ') + completed + '/' + total;
+        t(' · Ноутбуки ', ' · Notebooks ') + completed + '/' + total + (exam ? t(' · Іспит ', ' · Exam ') + Number(passed) + '/1' : '');
       next.textContent = first ? t('Далі → ', 'Next → ') + first.textContent :
         t('Маршрут завершено! Повернутися до історії', 'Route complete! Return to the story');
       next.href = first?.href || t('/python-story/', '/en/python-story/');
