@@ -53,6 +53,7 @@ nav:
       - SQL exam: sql-exam.md
       - DuckDB exam: duckdb-exam.md
       - Streamlit exam: streamlit-exam.md
+      - Dash exam: dash-exam.md
       - Python and data analysis glossary:
           - glossary.md
           - Variable: glossary/variable.md

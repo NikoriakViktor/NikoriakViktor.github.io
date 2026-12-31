@@ -66,7 +66,7 @@ hide:
 <p>“Now let me see you,” he said. “I know that cup from every angle by now.”</p>
 <p>Anna turned on the camera. She smiled first.</p>
 <p>After lunch the dispatcher asked for a map. “Could I select the zone once and have the count, table and points all change together?”</p>
-<a href="/data-science-visualization/en/dashboards/dash/">Next · Dash and Plotly</a>
+<a href="/data-science-visualization/en/dashboards/dash/">Next · Dash and Plotly</a> · <a href="/en/dash-exam/">Exam · One filter changes everything</a>
 </div>
 </div>
 </div>
