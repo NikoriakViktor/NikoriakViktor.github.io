@@ -8,7 +8,7 @@ hide:
 
 # Практичні завдання з Python українською
 
-[Історія Анни й Соломії](python-story.md) · [Карта знань](knowledge-map.md) · [Іспит з основ Python](shift-exam.md) · [Іспит із функцій](delivery-exam.md) · [Іспит із файлів і винятків](report-exam.md) · [Іспит з ООП](order-exam.md) · [Іспит з алгоритмів](voucher-exam.md) · [Іспит з asyncio](async-exam.md) · [Іспит із pandas](pandas-exam.md) · [Іспит із Matplotlib](matplotlib-exam.md) · [Іспит із Seaborn і Plotly](seaborn-exam.md) · [Як запустити Colab](https://nikoriak.dev/python-fundamentals/01_start/colab/) · [Усі книги](books.md)
+[Історія Анни й Соломії](python-story.md) · [Карта знань](knowledge-map.md) · [Іспит з основ Python](shift-exam.md) · [Іспит із функцій](delivery-exam.md) · [Іспит із файлів і винятків](report-exam.md) · [Іспит з ООП](order-exam.md) · [Іспит з алгоритмів](voucher-exam.md) · [Іспит з asyncio](async-exam.md) · [Іспит із pandas](pandas-exam.md) · [Іспит із Matplotlib](matplotlib-exam.md) · [Іспит із Seaborn і Plotly](seaborn-exam.md) · [Іспит із SQL](sql-exam.md) · [Як запустити Colab](https://nikoriak.dev/python-fundamentals/01_start/colab/) · [Усі книги](books.md)
 
 Натисни назву, щоб прочитати вправи, **Colab** для запуску коду або **.ipynb** для завантаження в Jupyter. Рівень складності орієнтовний для кожного розділу.
 
