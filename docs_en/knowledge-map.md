@@ -84,6 +84,7 @@ Follow Anna from her first program to SQL with Solomiia. The map tracks one sele
 <p>Anna is about to remove two identical rows. Solomiia stops her. How can they prove a record is duplicated if two families received identical parcels?</p>
 <a class="km-read" href="/data-science-visualization/en/04_real_datasets/">Checking real data</a>
 <details><summary>Practice <span></span></summary><ul data-tasks="04_real_datasets"></ul></details>
+<a class="km-exam" data-exam="sql" href="/en/sql-exam/">Exam · Where did the food go?</a>
 </section>
 <section class="km-stage" id="05_duckdb" data-topic="05_duckdb">
 <h3><span>11</span> SQL in DuckDB</h3>

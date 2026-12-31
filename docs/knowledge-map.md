@@ -84,6 +84,7 @@ hide:
 <p>Анна вже готова прибрати два однакові рядки. Соломія зупиняє її. Як довести, що це повтор запису, якщо двом родинам видали однакові набори?</p>
 <a class="km-read" href="/data-science-visualization/04_real_datasets/">Перевірка даних</a>
 <details><summary>Практика <span></span></summary><ul data-tasks="04_real_datasets"></ul></details>
+<a class="km-exam" data-exam="sql" href="/sql-exam/">Іспит · Куди зникли продукти?</a>
 </section>
 <section class="km-stage" id="05_duckdb" data-topic="05_duckdb">
 <h3><span>11</span> SQL у DuckDB</h3>

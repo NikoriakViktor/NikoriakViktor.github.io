@@ -64,7 +64,7 @@ B        60  60  60  62</code></pre>
 <p>That evening a voice note arrived from the front. Anna heard a coin land twice. “Once for me, once for you, just like we agreed. And now,” Maksym laughed, “now I just wanted you to hear my voice.” Anna pressed record. “I miss you.” This time she sent the first take.</p>
 <p>The next morning Anna spotted two identical rows in the distribution log. Solomiia covered the Delete key with her hand.</p>
 <p>“Wait. What if it’s two families?”</p>
-<a href="/data-science-visualization/en/04_real_datasets/">Next · Checking real data</a>
+<a href="/data-science-visualization/en/04_real_datasets/">Next · Checking real data</a> · <a href="/en/sql-exam/">Exam · Where did the food go?</a>
 </div>
 </div>
 </div>
