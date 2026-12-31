@@ -70,7 +70,7 @@ hide:
 <p>Anna leaned against the warm printer. “Home,” she typed. This time she didn’t delete it.</p>
 <p>Marta Petrivna came back with the keys. Solomiia put the sheet with the two counts in front of her.</p>
 <p>“So how many packs will fit in the first van?”</p>
-<a href="/data-science-visualization/en/07_briefing/">Next · Presenting findings. You have one minute</a>
+<a href="/data-science-visualization/en/07_briefing/">Next · Presenting findings. You have one minute</a> · <a href="/en/briefing-exam/">Exam · You have one minute</a>
 </div>
 </div>
 </div>

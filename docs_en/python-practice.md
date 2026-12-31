@@ -8,7 +8,7 @@ hide:
 
 # Python practice notebooks
 
-[Meet Anna and Solomiia](python-story.md) · [Knowledge map](knowledge-map.md) · [Python basics exam](shift-exam.md) · [Functions exam](delivery-exam.md) · [Files and exceptions exam](report-exam.md) · [OOP exam](order-exam.md) · [Algorithms exam](voucher-exam.md) · [Asyncio exam](async-exam.md) · [Pandas exam](pandas-exam.md) · [Matplotlib exam](matplotlib-exam.md) · [Seaborn and Plotly exam](seaborn-exam.md) · [SQL exam](sql-exam.md) · [DuckDB exam](duckdb-exam.md) · [Streamlit exam](streamlit-exam.md) · [Dash exam](dash-exam.md) · [Data ethics exam](ethics-exam.md) · [All books](books.md)
+[Meet Anna and Solomiia](python-story.md) · [Knowledge map](knowledge-map.md) · [Python basics exam](shift-exam.md) · [Functions exam](delivery-exam.md) · [Files and exceptions exam](report-exam.md) · [OOP exam](order-exam.md) · [Algorithms exam](voucher-exam.md) · [Asyncio exam](async-exam.md) · [Pandas exam](pandas-exam.md) · [Matplotlib exam](matplotlib-exam.md) · [Seaborn and Plotly exam](seaborn-exam.md) · [SQL exam](sql-exam.md) · [DuckDB exam](duckdb-exam.md) · [Streamlit exam](streamlit-exam.md) · [Dash exam](dash-exam.md) · [Data ethics exam](ethics-exam.md) · [Briefing exam](briefing-exam.md) · [All books](books.md)
 
 Choose a title to read the exercises, **Colab** to run them or **.ipynb** to download a Jupyter notebook. Difficulty is a suggested level for each section.
 

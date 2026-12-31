@@ -13,7 +13,7 @@ She slid the laptop to the middle of the table. Maksym pulled up a chair. A mont
 
 “Wait. Let me try.”
 
-[Start with Anna’s first program](https://nikoriak.dev/python-fundamentals/en/01_start/01_first_program/) · [Meet the characters](#heroes) · [Knowledge map](knowledge-map.md) · [Python basics exam](shift-exam.md) · [Functions exam](delivery-exam.md) · [Files and exceptions exam](report-exam.md) · [OOP exam](order-exam.md) · [Algorithms exam](voucher-exam.md) · [Asyncio exam](async-exam.md) · [Pandas exam](pandas-exam.md) · [Matplotlib exam](matplotlib-exam.md) · [Seaborn and Plotly exam](seaborn-exam.md) · [SQL exam](sql-exam.md) · [DuckDB exam](duckdb-exam.md) · [Streamlit exam](streamlit-exam.md) · [Dash exam](dash-exam.md) · [Data ethics exam](ethics-exam.md)
+[Start with Anna’s first program](https://nikoriak.dev/python-fundamentals/en/01_start/01_first_program/) · [Meet the characters](#heroes) · [Knowledge map](knowledge-map.md) · [Python basics exam](shift-exam.md) · [Functions exam](delivery-exam.md) · [Files and exceptions exam](report-exam.md) · [OOP exam](order-exam.md) · [Algorithms exam](voucher-exam.md) · [Asyncio exam](async-exam.md) · [Pandas exam](pandas-exam.md) · [Matplotlib exam](matplotlib-exam.md) · [Seaborn and Plotly exam](seaborn-exam.md) · [SQL exam](sql-exam.md) · [DuckDB exam](duckdb-exam.md) · [Streamlit exam](streamlit-exam.md) · [Dash exam](dash-exam.md) · [Data ethics exam](ethics-exam.md) · [Briefing exam](briefing-exam.md)
 
 ## Smachno café. The second receipt
 
