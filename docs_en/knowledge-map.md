@@ -20,6 +20,7 @@ Follow Anna from her first program to SQL with Solomiia. The map tracks one sele
 <p>Maksym leaves two teas and three receipts on the table. Anna cancels one order. How can the till balance when the average is lower than either actual purchase?</p>
 <a class="km-read" href="/python-fundamentals/en/01_start/01_first_program/">Anna’s first program</a>
 <details><summary>Practice <span></span></summary><ul data-tasks="02_basics"></ul></details>
+<a class="km-exam" href="/en/shift-exam/">Exam · Closing the shift at Smachno</a>
 </section>
 <section class="km-stage" id="03_functions" data-topic="03_functions">
 <h3><span>02</span> Functions and arguments</h3>

@@ -20,6 +20,7 @@ hide:
 <p>Максим залишає на столі два чаї й три чеки. Анна скасовує один чек. Чому каса сходиться, а середня покупка менша за кожну з двох справжніх?</p>
 <a class="km-read" href="/python-fundamentals/01_start/01_first_program/">Перша програма Анни</a>
 <details><summary>Практика <span></span></summary><ul data-tasks="02_basics"></ul></details>
+<a class="km-exam" href="/shift-exam/">Іспит · Закриття зміни у «Смачно»</a>
 </section>
 <section class="km-stage" id="03_functions" data-topic="03_functions">
 <h3><span>02</span> Функції та аргументи</h3>
