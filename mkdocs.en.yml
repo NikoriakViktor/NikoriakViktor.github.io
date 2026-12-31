@@ -47,6 +47,7 @@ nav:
       - OOP exam: order-exam.md
       - Algorithms exam: voucher-exam.md
       - Asyncio exam: async-exam.md
+      - Pandas exam: pandas-exam.md
       - Python and data analysis glossary:
           - glossary.md
           - Variable: glossary/variable.md
