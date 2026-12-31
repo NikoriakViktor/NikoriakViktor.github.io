@@ -92,7 +92,8 @@
         if (complete) finished++;
         stage.classList.toggle('km-done', complete);
         stage.classList.toggle('km-current', stage.contains(first || null));
-        stage.querySelector('summary span').textContent = done + ' / ' + tasks.length;
+        const counter = stage.querySelector('summary span');
+        if (counter) counter.textContent = done + ' / ' + tasks.length;
       }
       bar.max = total + stages.length + exams;
       bar.value = chapters + completed + passed;

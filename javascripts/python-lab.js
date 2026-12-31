@@ -10,7 +10,7 @@
           importScripts(base + 'pyodide.js');
           python = await loadPyodide({indexURL: base});
         }
-        const packages = [...code.matchAll(/^\s*(?:from|import)\s+(numpy|pandas|matplotlib|sqlite3)\b/gm)].map(m => m[1]);
+        const packages = [...code.matchAll(/^\s*(?:from|import)\s+(numpy|pandas|matplotlib|sqlite3|duckdb)\b/gm)].map(m => m[1]);
         if (packages.length) await python.loadPackage([...new Set(packages)]);
         if (!visualsReady && code.startsWith('# seaborn-plotly-exam')) {
           await python.loadPackage([
@@ -338,7 +338,7 @@
     if (!article || article.dataset.labReady) return;
     reset();
     article.dataset.labReady = '1';
-    const exam = article.querySelector('#shift-exam, #delivery-exam, #report-exam, #order-exam, #voucher-exam, #async-exam, #pandas-exam, #matplotlib-exam, #seaborn-exam, #sql-exam');
+    const exam = article.querySelector('#shift-exam, #delivery-exam, #report-exam, #order-exam, #voucher-exam, #async-exam, #pandas-exam, #matplotlib-exam, #seaborn-exam, #sql-exam, #duckdb-exam, #streamlit-exam');
     if (exam) {
       import('/javascripts/' + exam.id + '.js').then(module => {
         if (exam.isConnected) module.mountExam(exam,execute,reset,el);
