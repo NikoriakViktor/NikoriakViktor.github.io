@@ -80,6 +80,7 @@ nav:
       - Іспит із DuckDB: duckdb-exam.md
       - Іспит зі Streamlit: streamlit-exam.md
       - Іспит із Dash: dash-exam.md
+      - Іспит з етики даних: ethics-exam.md
       - Словник Python та аналізу даних:
           - glossary.md
           - Змінна: glossary/variable.md

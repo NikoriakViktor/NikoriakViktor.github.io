@@ -64,7 +64,7 @@ Map           ●  ●</code></pre>
 <p>Anna brought the phone to her lips.</p>
 <p>“Maksym, come to the kitchen. It’s getting cold.”</p>
 <p>In the morning Marta Petrivna asked for a slide for the board. Anna removed the names. Taras glanced at a dot by the road and named the family.</p>
-<a href="/data-science-visualization/en/06_ethics/">Next · Data ethics</a>
+<a href="/data-science-visualization/en/06_ethics/">Next · Data ethics</a> · <a href="/en/ethics-exam/">Exam · But I removed the names</a>
 </div>
 </div>
 </div>
