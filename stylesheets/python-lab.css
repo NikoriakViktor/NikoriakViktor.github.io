@@ -36,11 +36,11 @@
 .nk-lab[id$="-exam"] .sx-transfer input { display: block; width: 8rem; font-size: 16px; border: 1px solid var(--md-default-fg-color--light); padding: .35rem; border-radius: .3rem; }
 .nk-lab[id$="-exam"] .sx-history:empty { display: none; }
 
-:is(#report-exam, #async-exam, #pandas-exam, #matplotlib-exam, #seaborn-exam, #sql-exam, #duckdb-exam, #streamlit-exam, #dash-exam) .sx-transfer select { display: block; margin-top: .25rem; padding: .4rem; border: 1px solid var(--md-default-fg-color--light); border-radius: .3rem; font-size: 16px; color: var(--md-default-fg-color); background: var(--md-default-bg-color); appearance: auto; }
+:is(#report-exam, #async-exam, #pandas-exam, #matplotlib-exam, #seaborn-exam, #sql-exam, #duckdb-exam, #streamlit-exam, #dash-exam, #ethics-exam) .sx-transfer select { display: block; margin-top: .25rem; padding: .4rem; border: 1px solid var(--md-default-fg-color--light); border-radius: .3rem; font-size: 16px; color: var(--md-default-fg-color); background: var(--md-default-bg-color); appearance: auto; }
 
 #order-exam .sx-editor > code { white-space: pre-wrap; }
 #order-exam table { display: block; max-width: 100%; overflow-x: auto; }
-:is(#order-exam, #voucher-exam, #async-exam, #pandas-exam, #matplotlib-exam, #seaborn-exam, #sql-exam, #duckdb-exam, #streamlit-exam, #dash-exam) textarea { min-height: 18rem; }
+:is(#order-exam, #voucher-exam, #async-exam, #pandas-exam, #matplotlib-exam, #seaborn-exam, #sql-exam, #duckdb-exam, #streamlit-exam, #dash-exam, #ethics-exam) textarea { min-height: 18rem; }
 
 :is(#voucher-exam, #async-exam) .sx-editor > code { white-space: normal; overflow-wrap: anywhere; }
 
@@ -49,8 +49,8 @@
 :is(#matplotlib-exam, #seaborn-exam) .sx-chart { width: 100%; max-width: 32rem; height: auto; background: white; border-radius: .4rem; margin: .6rem auto; }
 :is(#matplotlib-exam, #seaborn-exam) .sx-chart:not([hidden]) { display: block; }
 #seaborn-exam iframe.sx-chart { height: 310px; border: 0; }
-:is(#seaborn-exam, #sql-exam, #duckdb-exam, #streamlit-exam, #dash-exam) .sx-transfer select { max-width: 100%; }
-:is(#seaborn-exam, #sql-exam, #duckdb-exam, #streamlit-exam, #dash-exam) .sx-transfer label { min-width: 0; }
+:is(#seaborn-exam, #sql-exam, #duckdb-exam, #streamlit-exam, #dash-exam, #ethics-exam) .sx-transfer select { max-width: 100%; }
+:is(#seaborn-exam, #sql-exam, #duckdb-exam, #streamlit-exam, #dash-exam, #ethics-exam) .sx-transfer label { min-width: 0; }
 
 :is(#streamlit-exam, #dash-exam) .sx-panel { margin: .7rem 0; padding: .7rem; border: 1px solid var(--md-default-fg-color--lighter); border-radius: .45rem; }
 :is(#streamlit-exam, #dash-exam) .sx-panel label { display: inline-flex; align-items: center; gap: .35rem; margin: 0 .75rem .5rem 0; }
