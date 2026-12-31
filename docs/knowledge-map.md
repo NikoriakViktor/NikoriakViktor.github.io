@@ -74,9 +74,10 @@ hide:
 </section>
 <section class="km-stage" id="03_seaborn_plotly" data-topic="03_seaborn_plotly">
 <h3><span>09</span> Seaborn і Plotly</h3>
-<p>Тарас просить Соломію залишитися після зустрічі. Вона ще хоче перевірити одну річ. Чому після вибору одного ринку на графіку зникає подорожчання?</p>
+<p>Тарас просить Соломію залишитися після зустрічі. Вона ще хоче перевірити одну річ. Чому після вибору одного ринку на графіку зникає здешевлення?</p>
 <a class="km-read" href="/data-science-visualization/03_seaborn_plotly/">Seaborn і Plotly</a>
 <details><summary>Практика <span></span></summary><ul data-tasks="03_seaborn_plotly"></ul></details>
+<a class="km-exam" data-exam="seaborn" href="/seaborn-exam/">Іспит · Два графіки — дві правди</a>
 </section>
 <section class="km-stage" id="04_real_datasets" data-topic="04_real_datasets">
 <h3><span>10</span> Реальні дані</h3>

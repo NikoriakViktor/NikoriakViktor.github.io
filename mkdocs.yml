@@ -75,6 +75,7 @@ nav:
       - Іспит з asyncio: async-exam.md
       - Іспит із pandas: pandas-exam.md
       - Іспит із Matplotlib: matplotlib-exam.md
+      - Іспит із Seaborn і Plotly: seaborn-exam.md
       - Словник Python та аналізу даних:
           - glossary.md
           - Змінна: glossary/variable.md
