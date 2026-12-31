@@ -8,7 +8,7 @@ hide:
 
 # Python practice notebooks
 
-[Meet Anna and Solomiia](python-story.md) · [Knowledge map](knowledge-map.md) · [All books](books.md)
+[Meet Anna and Solomiia](python-story.md) · [Knowledge map](knowledge-map.md) · [Python basics exam](shift-exam.md) · [All books](books.md)
 
 Choose a title to read the exercises, **Colab** to run them or **.ipynb** to download a Jupyter notebook. Difficulty is a suggested level for each section.
 

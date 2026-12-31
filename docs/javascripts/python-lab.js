@@ -245,6 +245,20 @@
     return {begin, refresh, feedback};
   }
 
+  function execute(job,code,stdin) {
+    const {run,stop,output} = job;
+    active = job;
+    run.disabled = true;
+    stop.hidden = false;
+    output.classList.remove('lab-error');
+    output.textContent = t('Готую Python…','Preparing Python…');
+    timer = setTimeout(() => reset(failed()), 90000);
+    try {
+      if (!port) start();
+      port.postMessage({code,stdin,base:cdn});
+    } catch { reset(failed()); }
+  }
+
   function editor(container, original, quiz) {
     const area = el('textarea');
     area.value = original;
@@ -280,16 +294,7 @@
         output.textContent = t('Дочекайся виконання іншої клітинки.', 'Wait for the other cell to finish.');
         return;
       }
-      active = {run,stop,output,complete:task.begin()};
-      run.disabled = true;
-      stop.hidden = false;
-      output.classList.remove('lab-error');
-      output.textContent = t('Готую Python…','Preparing Python…');
-      timer = setTimeout(() => reset(failed()), 90000);
-      try {
-        if (!port) start();
-        port.postMessage({code:area.value,stdin:input.value,base:cdn});
-      } catch { reset(failed()); }
+      execute({run,stop,output,complete:task.begin()},area.value,input.value);
     };
     area.onkeydown = e => {
       if (e.key === 'Enter' && (e.ctrlKey || e.metaKey)) { e.preventDefault(); run.click(); }
@@ -319,6 +324,15 @@
     if (!article || article.dataset.labReady) return;
     reset();
     article.dataset.labReady = '1';
+    const exam = article.querySelector('#shift-exam');
+    if (exam) {
+      import('/javascripts/shift-exam.js').then(module => {
+        if (exam.isConnected) module.mountExam(exam,execute,reset,el);
+      }).catch(() => {
+        exam.querySelector('.sx-load').textContent = t('Не вдалося завантажити іспит. Онови сторінку.', 'Could not load the exam. Refresh the page.');
+      });
+      return;
+    }
     const book = /^\/(python-fundamentals|data-science-visualization|notes_chat_app|news_hub|python-architecture-patterns)\//.test(location.pathname);
     const story = /\/python-story\/$/.test(location.pathname);
     if (!book && !story && !/\/glossary\//.test(location.pathname)) return;
