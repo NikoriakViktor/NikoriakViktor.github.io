@@ -1,6 +1,6 @@
 ---
 title: Python knowledge map — from Smachno café to data analysis
-description: "Follow Anna from her first program to data ethics with Solomiia. The map tracks one selected chapter per topic and all practice notebooks from both books."
+description: "Follow Anna from her first program to Solomiia’s board briefing. The map tracks one selected chapter per topic and all practice notebooks from both books."
 hide:
   - navigation
   - toc
@@ -8,7 +8,7 @@ hide:
 
 # Python knowledge map — from Smachno café to data analysis
 
-Follow Anna from her first program to data ethics with Solomiia. The map tracks one selected chapter per topic and all practice notebooks from both books.
+Follow Anna from her first program to Solomiia’s board briefing. The map tracks one selected chapter per topic and all practice notebooks from both books.
 
 [Python Fundamentals](#cafe) · [Data analysis](#charity) · [Story and characters](python-story.md) · [Practice catalogue](python-practice.md)
 
@@ -110,5 +110,11 @@ Follow Anna from her first program to data ethics with Solomiia. The map tracks 
 <p>Solomiia hides a row. What can a reader still work out by comparing two slides?</p>
 <a class="km-read" href="/data-science-visualization/en/06_ethics/">Who can recognise the family?</a>
 <a class="km-exam" data-exam="ethics" href="/en/ethics-exam/">Exam · But I removed the names</a>
+</section>
+<section class="km-stage" id="briefing" data-practice="inline">
+<h3><span>15</span> Presenting findings</h3>
+<p>Eight confirmations, four unresolved requests and ten spaces. What exactly should the board approve?</p>
+<a class="km-read" href="/data-science-visualization/en/07_briefing/">A decision under uncertainty</a>
+<a class="km-exam" data-exam="briefing" href="/en/briefing-exam/">Exam · You have one minute</a>
 </section>
 </div>

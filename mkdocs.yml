@@ -81,6 +81,7 @@ nav:
       - Іспит зі Streamlit: streamlit-exam.md
       - Іспит із Dash: dash-exam.md
       - Іспит з етики даних: ethics-exam.md
+      - Іспит із презентації результатів: briefing-exam.md
       - Словник Python та аналізу даних:
           - glossary.md
           - Змінна: glossary/variable.md
