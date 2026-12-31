@@ -74,7 +74,7 @@ calls = [("A", 0), ("A", 6), ("B", None)]</code></pre>
 <p><strong>Anna</strong> · She taught me. You should have seen her stop me.</p>
 <p>Anna added “I miss you” and sent it without reading it over this time.</p>
 <p>One question remained before the meeting. If they visited one market ten times and another only once, whose price does the overall mean represent?</p>
-<a href="/data-science-visualization/en/01a_statistics/">Next · Who does the mean represent?</a>
+<a href="/data-science-visualization/en/01a_statistics/">Next · Who does the mean represent?</a> · <a href="/en/matplotlib-exam/">Exam · The misleading chart</a>
 </div>
 </div>
 </div>

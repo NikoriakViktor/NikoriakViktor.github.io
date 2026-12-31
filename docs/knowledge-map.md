@@ -70,6 +70,7 @@ hide:
 <p>Соломія з’єднала дві ціни лінією. Марта Петрівна питає, скільки коштував хліб у середу. Що показати, якщо в середу Тарас на ринок не потрапив?</p>
 <a class="km-read" href="/data-science-visualization/02_matplotlib/">Перший графік</a>
 <details><summary>Практика <span></span></summary><ul data-tasks="02_matplotlib"></ul></details>
+<a class="km-exam" data-exam="matplotlib" href="/matplotlib-exam/">Іспит · Графік, який вводить в оману</a>
 </section>
 <section class="km-stage" id="03_seaborn_plotly" data-topic="03_seaborn_plotly">
 <h3><span>09</span> Seaborn і Plotly</h3>

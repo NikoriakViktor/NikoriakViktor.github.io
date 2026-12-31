@@ -10,7 +10,7 @@
           importScripts(base + 'pyodide.js');
           python = await loadPyodide({indexURL: base});
         }
-        const packages = [...code.matchAll(/^\s*(?:from|import)\s+(numpy|pandas)\b/gm)].map(m => m[1]);
+        const packages = [...code.matchAll(/^\s*(?:from|import)\s+(numpy|pandas|matplotlib)\b/gm)].map(m => m[1]);
         if (packages.length) await python.loadPackage([...new Set(packages)]);
         postMessage({stage:'running'});
         const lines = stdin ? stdin.split('\n') : [];
@@ -22,9 +22,14 @@
         };
         python.setStdout({write});
         python.setStderr({write});
-        let result, error = '';
+        let result, chart, error = '';
         try {
           result = await python.runPythonAsync(code);
+          if (packages.includes('matplotlib')) {
+            const png = python.globals.get('_nk_chart');
+            if (typeof png === 'string' && png.length <= 600000) chart = png;
+            python.globals.delete('_nk_chart');
+          }
           python.runPython("__import__('sys').stdout.flush()");
           if (result !== undefined) output += String(result);
         } catch (e) {
@@ -32,7 +37,7 @@
         } finally {
           result?.destroy?.();
         }
-        postMessage({stage:'done', output:output.slice(0,12000), truncated:output.length > 12000, error});
+        postMessage({stage:'done', chart, output:output.slice(0,12000), truncated:output.length > 12000, error});
       } catch (e) {
         postMessage({stage:'failed'});
       }
@@ -56,12 +61,12 @@
   const t = (uk, en) => english() ? en : uk;
   const failed = () => t('Не вдалося завантажити Python або пакет. Перевір інтернет і спробуй ще раз.',
     'Python or a package could not load. Check your connection and try again.');
-  function finish(message, error = false, result) {
+  function finish(message, error = false, result, chart) {
     clearTimeout(timer);
     if (!active) return;
     active.output.textContent = message;
     active.output.classList.toggle('lab-error', error);
-    active.complete(result);
+    active.complete(result, chart);
     active.run.disabled = false;
     active.stop.hidden = true;
     active = null;
@@ -90,7 +95,7 @@
       if (data.stage === 'done') {
         const text = String(data.output || '') + (data.truncated ? '\n…' : '') +
           (data.error ? '\n' + String(data.error) : '');
-        finish(text.trimEnd() || t('Виконано без виводу.', 'Completed without output.'), Boolean(data.error), data.error || data.truncated ? undefined : text);
+        finish(text.trimEnd() || t('Виконано без виводу.', 'Completed without output.'), Boolean(data.error), data.error || data.truncated ? undefined : text, data.chart);
       }
     };
     const target = frame;
@@ -324,7 +329,7 @@
     if (!article || article.dataset.labReady) return;
     reset();
     article.dataset.labReady = '1';
-    const exam = article.querySelector('#shift-exam, #delivery-exam, #report-exam, #order-exam, #voucher-exam, #async-exam, #pandas-exam');
+    const exam = article.querySelector('#shift-exam, #delivery-exam, #report-exam, #order-exam, #voucher-exam, #async-exam, #pandas-exam, #matplotlib-exam');
     if (exam) {
       import('/javascripts/' + exam.id + '.js').then(module => {
         if (exam.isConnected) module.mountExam(exam,execute,reset,el);

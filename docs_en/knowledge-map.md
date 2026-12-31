@@ -70,6 +70,7 @@ Follow Anna from her first program to SQL with Solomiia. The map tracks one sele
 <p>Solomiia connects two prices with a line. Marta Petrivna asks what bread cost on Wednesday. What should the chart show if Taras never made it to the market that day?</p>
 <a class="km-read" href="/data-science-visualization/en/02_matplotlib/">The first chart</a>
 <details><summary>Practice <span></span></summary><ul data-tasks="02_matplotlib"></ul></details>
+<a class="km-exam" data-exam="matplotlib" href="/en/matplotlib-exam/">Exam · The misleading chart</a>
 </section>
 <section class="km-stage" id="03_seaborn_plotly" data-topic="03_seaborn_plotly">
 <h3><span>09</span> Seaborn and Plotly</h3>
