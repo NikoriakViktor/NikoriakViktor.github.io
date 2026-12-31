@@ -27,7 +27,78 @@
 
   const normalise = s => s.toLowerCase().replace(/['’ʼ]/g, '').replace(/[_/-]/g, ' ');
   let sync = () => {};
+  function mountMap(root) {
+    if (root.dataset.ready) return;
+    root.dataset.ready = '1';
+    const t = (uk, en) => root.lang === 'uk' ? uk : en;
+    const summary = root.querySelector('.km-summary');
+    const bar = summary.querySelector('progress');
+    const next = summary.querySelector('a');
+    const stages = [...root.querySelectorAll('.km-stage')].map(stage => {
+      const link = stage.querySelector('.km-read');
+      const key = 'nikoriak.reading.v1/read/' + link.pathname.replace('/en/', '/').slice(1,-1);
+      const state = document.createElement('span');
+      state.className = 'km-state';
+      link.after(state);
+      const tasks = [...stage.querySelectorAll('li[data-id]')].map(row => {
+        const link = row.querySelector('a');
+        const box = document.createElement('input');
+        box.type = 'checkbox';
+        box.setAttribute('aria-label', t('Виконано · ', 'Completed · ') + link.textContent);
+        row.prepend(box);
+        box.onchange = () => {
+          save(row.dataset.id, box.checked);
+          update();
+        };
+        return {box, link, id:row.dataset.id};
+      });
+      return {stage, link, key, state, tasks};
+    });
+    function update() {
+      if (!root.isConnected) return;
+      let first, chapters = 0, completed = 0, total = 0, finished = 0;
+      for (const {stage, link, key, state, tasks} of stages) {
+        let marked = false;
+        try { marked = localStorage.getItem(key) === '1'; }
+        catch { persistent = false; }
+        state.textContent = marked ? t('✓ Прочитано','✓ Read') : t('До читання','To read');
+        if (marked) chapters++;
+        else first ||= link;
+        let done = 0;
+        for (const task of tasks) {
+          task.box.checked = read(task.id);
+          if (task.box.checked) done++;
+          else first ||= task.link;
+        }
+        total += tasks.length;
+        completed += done;
+        const complete = marked && done === tasks.length;
+        if (complete) finished++;
+        stage.classList.toggle('km-done', complete);
+        stage.classList.toggle('km-current', stage.contains(first || null));
+        stage.querySelector('summary span').textContent = done + ' / ' + tasks.length;
+      }
+      bar.max = total + stages.length;
+      bar.value = chapters + completed;
+      summary.querySelector('strong').textContent =
+        t('Теми ', 'Topics ') + finished + '/' + stages.length +
+        t(' · Розділи ', ' · Chapters ') + chapters + '/' + stages.length +
+        t(' · Ноутбуки ', ' · Notebooks ') + completed + '/' + total;
+      next.textContent = first ? t('Далі → ', 'Next → ') + first.textContent :
+        t('Маршрут завершено! Повернутися до історії', 'Route complete! Return to the story');
+      next.href = first?.href || t('/python-story/', '/en/python-story/');
+      summary.querySelector('small').textContent = persistent ?
+        t('Позначай прочитане у книзі, а виконані ноутбуки тут або в каталозі. Обидві мови мають спільний прогрес у цьому браузері.',
+          'Mark chapters in the book and notebooks here or in the catalogue. Both languages share progress in this browser.') :
+        t('Сховище недоступне. Позначки тимчасові.', 'Storage unavailable. Marks are temporary.');
+      summary.hidden = false;
+    }
+    sync = update;
+    update();
+  }
   function init() {
+    const map = document.getElementById('knowledge-map');
+    if (map) return mountMap(map);
     const root = document.getElementById('practice-catalog');
     if (!root || root.querySelector('.pc-tools')) return;
     const t = (uk, en) => root.lang === 'uk' ? uk : en;

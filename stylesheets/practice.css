@@ -58,3 +58,23 @@
   #practice-catalog .pc-fields { font-size: 16px; }
   #practice-catalog .pc-tools { padding: .6rem; }
 }
+
+#knowledge-map { --route: #117661; --line: var(--md-default-fg-color--lighter); }
+[data-md-color-scheme="slate"] #knowledge-map { --route: #78e1c6; }
+#knowledge-map .km-summary:not([hidden]) { display: grid; gap: .45rem; border: 1px solid var(--line); border-radius: .65rem; padding: .85rem; }
+#knowledge-map progress { width: 100%; accent-color: var(--route); height: .55rem; }
+#knowledge-map .km-next { color: var(--route); font-weight: 700; overflow-wrap: anywhere; }
+#knowledge-map .km-stage { margin-inline-start: .9rem; padding: .4rem 0 1.3rem 1.6rem; border-inline-start: 2px solid var(--line); }
+#knowledge-map h3 { position: relative; margin: 0; font-weight: 650; }
+#knowledge-map h3 span { position: absolute; inset-inline-start: -2.55rem; top: -.12rem; width: 1.8rem; line-height: 1.8rem; text-align: center; font-size: .75rem; border-radius: 50%; border: 1px solid var(--line); background: var(--md-default-bg-color); }
+#knowledge-map .km-done { border-color: var(--route); }
+#knowledge-map .km-done h3 span { background: var(--route); color: var(--md-default-bg-color); }
+#knowledge-map .km-current h3 span { outline: 2px solid var(--route); outline-offset: 2px; }
+#knowledge-map .km-state { margin-inline-start: .55rem; color: var(--route); font-size: .72rem; }
+#knowledge-map details { margin-top: .55rem; border: 1px solid var(--line); border-radius: .45rem; padding: .45rem .65rem; font-size: .75rem; }
+#knowledge-map summary { cursor: pointer; font-weight: 600; }
+#knowledge-map summary span { float: right; }
+#knowledge-map ul { margin: .5rem 0 0; }
+#knowledge-map li { margin: 0; display: flex; align-items: start; gap: .55rem; padding-block: .4rem; border-top: 1px solid var(--line); overflow-wrap: anywhere; }
+#knowledge-map input { appearance: auto; accent-color: var(--route); flex: none; width: 1rem; height: 1rem; cursor: pointer; }
+#knowledge-map input:checked + a { color: var(--route); }
