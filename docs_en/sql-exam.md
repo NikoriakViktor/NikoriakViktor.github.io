@@ -75,7 +75,7 @@ NULL    tea        3</code></pre>
 <p>He smiled. Her phone buzzed in her pocket. “How about now?”</p>
 <p>That evening, after Maksym’s brief call from the front, Anna washed the chipped blue plate. She took a picture of it next to hers on the drying rack. “Yours is right here.” A few minutes later Maksym replied. “Get yourself in the picture next time. Even just a little.”</p>
 <p>Before the weekend Marta Petrivna left them a question for Monday. “Which communities still haven’t received anything from us?” Solomiia opened the distribution log. Where would she find the names of places they’d never reached?</p>
-<a href="/data-science-visualization/en/05_duckdb_data_lake/">Next · SQL and DuckDB</a>
+<a href="/data-science-visualization/en/05_duckdb_data_lake/">Next · SQL and DuckDB</a> · <a href="/en/duckdb-exam/">Exam · A million rows overnight</a>
 </div>
 </div>
 </div>

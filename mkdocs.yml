@@ -77,6 +77,8 @@ nav:
       - Іспит із Matplotlib: matplotlib-exam.md
       - Іспит із Seaborn і Plotly: seaborn-exam.md
       - Іспит із SQL: sql-exam.md
+      - Іспит із DuckDB: duckdb-exam.md
+      - Іспит зі Streamlit: streamlit-exam.md
       - Словник Python та аналізу даних:
           - glossary.md
           - Змінна: glossary/variable.md
