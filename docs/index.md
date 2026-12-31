@@ -13,7 +13,7 @@ hide:
     <p class="font-sans text-lg sm:text-2xl font-semibold leading-snug text-ink m-0 mb-1">Python-розробник і геоінформатик</p>
     <p class="font-sans text-sm sm:text-base leading-snug text-ink-soft m-0 mb-5">Інженер-дослідник, гідролог, засновник GeoHydroAI</p>
     <p class="font-sans text-base leading-relaxed text-ink max-w-xl m-0 mb-7">Створюю відтворювані наукові та ШІ-системи, які поєднують польові спостереження, супутникові дані, фізичні моделі й практичні рішення. Понад 20 років у гідрології: від вимірювань витрат води на річках до геопросторової платформи GeoHydroAI. Пишу на Python, викладаю його й пишу книги українською. В них Анна вчиться програмувати на задачах львівського кафе, а ти запускаєш її код у браузері.</p>
-    <p class="m-0 flex flex-wrap gap-3 font-sans text-sm font-bold"><a class="cta cta-solid rounded-full px-5 py-2 no-underline" href="projects/">Проєкти</a><a class="cta cta-line rounded-full px-5 py-2 no-underline" href="books/">Книги з Python</a><a class="cta cta-line rounded-full px-5 py-2 no-underline" href="python-practice/">Практика в Colab</a></p>
+    <p class="m-0 flex flex-wrap gap-3 font-sans text-sm font-bold"><a class="cta cta-solid rounded-full px-5 py-2 no-underline" href="projects/">Проєкти</a><a class="cta cta-line rounded-full px-5 py-2 no-underline" href="books/">Книги з Python</a><a class="cta cta-line rounded-full px-5 py-2 no-underline" href="knowledge-map/">Карта знань</a><a class="cta cta-line rounded-full px-5 py-2 no-underline" href="python-practice/">Практика в Colab</a></p>
   </div>
   <figure class="m-0 w-full max-w-none dot-board rounded-2xl border border-grid p-3 sm:p-5">
     <svg viewBox="0 36 560 230" role="img" aria-labelledby="prof-title" class="block w-full h-auto font-sans">

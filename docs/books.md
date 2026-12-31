@@ -10,7 +10,7 @@ hide:
   <h1 class="font-sans text-4xl sm:text-5xl font-extrabold tracking-tight text-ink leading-[1.02] m-0 mb-5">Книги з Python українською</h1>
   <p class="font-sans text-base leading-relaxed text-ink-soft m-0 mb-4">Анна показує Максиму виторг кафе за вечір. Усе сходиться. Тоді він просить її скасувати другий чек. Що тепер зміниться у звіті?</p>
   <p class="font-sans text-base leading-relaxed text-ink-soft m-0 mb-4">Зупинись на мить і дай свою відповідь. Потім зміни дані в ноутбуці Jupyter та запусти код. Так влаштовані «Основи Python» Віктора Нікоряка. У наступній книзі Анна вже сама допомагає Соломії розібратися з цінами на продукти для благодійного фонду.</p>
-  <p class="m-0 mb-4 flex flex-wrap gap-3 font-sans text-sm font-bold"><a href="/glossary/">Словник Python та аналізу даних</a><a href="/python-story/">Історія та герої</a><a href="/python-fundamentals/01_start/01_first_program/">Читати першу главу</a><a href="/python-practice/">Задачі з Python у Google Colab</a><a href="/data-science-visualization/01_pandas_foundation/">Продовжити історію у фонді</a></p>
+  <p class="m-0 mb-4 flex flex-wrap gap-3 font-sans text-sm font-bold"><a href="/glossary/">Словник Python та аналізу даних</a><a href="/knowledge-map/">Карта знань</a><a href="/python-story/">Історія та герої</a><a href="/python-fundamentals/01_start/01_first_program/">Читати першу главу</a><a href="/python-practice/">Задачі з Python у Google Colab</a><a href="/data-science-visualization/01_pandas_foundation/">Продовжити історію у фонді</a></p>
   <p class="font-sans text-xs text-ink-soft m-0">Серія Nikoriak DevBooks. Безкоштовно. Текст під <a href="https://creativecommons.org/licenses/by/4.0/deed.uk">CC BY 4.0</a>, код під MIT. <a href="cite/">Як цитувати</a></p>
 </section>
 

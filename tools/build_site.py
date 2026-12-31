@@ -113,7 +113,7 @@ def date_sitemaps() -> None:
             if not source.exists():
                 sys.exit(f"{file}: no source page for {match.group(1)}")
             date = git_date(source)
-            if name == "python-practice" and (ROOT / ".books").is_dir():
+            if name in ("python-practice", "knowledge-map") and (ROOT / ".books").is_dir():
                 # Each sparse checkout provides its HEAD date even without history.
                 for book in ("python-fundamentals", "data-science-visualization"):
                     revision = subprocess.check_output(
@@ -149,10 +149,44 @@ def date_sitemaps() -> None:
     index.write_text(LOC.sub(dated_map, text), encoding="utf-8")
 
 
+def fill_maps() -> None:
+    """Reuse the generated catalogue, including notebook order and stable progress IDs."""
+    editions = []
+    for lang, docs in (("", "docs"), (EN, "docs_en")):
+        catalogue = (ROOT / docs / "python-practice.md").read_text(encoding="utf8")
+        page = SITE / lang / "knowledge-map/index.html"
+        html = page.read_text(encoding="utf8")
+        groups = {}
+        ids = []
+        for key, url, title in re.findall(
+            r'<li data-id="([^"]+)"[^>]*><div><a class="pc-name" href="([^"]+)">([^<]+)</a>', catalogue
+        ):
+            topic = key.split("/")[2]
+            ids.append(key)
+            groups.setdefault(topic, []).append(f'<li data-id="{key}"><a href="{url}">{title}</a></li>')
+        if not ids or len(set(ids)) != len(ids) or len(ids) != catalogue.count('<li data-id="'):
+            raise ValueError(f"Missing or duplicate map entries in {docs}")
+        for topic, items in groups.items():
+            slot = f'<ul data-tasks="{topic}"></ul>'
+            if html.count(slot) != 1:
+                raise ValueError(f"Expected one knowledge map section for {topic} in {docs}")
+            html = html.replace(slot, '<ul>' + '\n'.join(items) + '</ul>')
+        if 'data-tasks=' in html:
+            raise ValueError(f"Knowledge map has a topic without practice in {docs}")
+        readings = re.findall(r'class="km-read" href="([^"]+)"', html)
+        if len(readings) != len(groups):
+            raise ValueError(f"Missing chapter link in {docs}")
+        editions.append((ids, [url.replace("/en/", "/") for url in readings]))
+        page.write_text(html, encoding="utf8")
+    if editions[0] != editions[1]:
+        raise ValueError("Knowledge map paths differ between languages")
+
+
 def main() -> None:
     shutil.rmtree(SITE, ignore_errors=True)
     for config in PASSES:
         build(config)
+    fill_maps()
     link_languages()
     write_graph(SITE)
     verify(SITE)

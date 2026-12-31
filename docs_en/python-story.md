@@ -13,7 +13,7 @@ She slid the laptop to the middle of the table. Maksym pulled up a chair. A mont
 
 “Wait. Let me try.”
 
-[Start with Anna’s first program](https://nikoriak.dev/python-fundamentals/en/01_start/01_first_program/) · [Meet the characters](#heroes)
+[Start with Anna’s first program](https://nikoriak.dev/python-fundamentals/en/01_start/01_first_program/) · [Meet the characters](#heroes) · [Knowledge map](knowledge-map.md)
 
 ## Smachno café. The second receipt
 

@@ -1,0 +1,85 @@
+---
+title: Карта знань Python — від кафе «Смачно» до аналізу даних
+description: "Пройди шлях від першої програми Анни до SQL із Соломією. Карта показує по одному ключовому розділу на тему та всі практичні ноутбуки двох книг."
+hide:
+  - navigation
+  - toc
+---
+
+# Карта знань Python — від кафе «Смачно» до аналізу даних
+
+Пройди шлях від першої програми Анни до SQL із Соломією. Карта показує по одному ключовому розділу на тему та всі практичні ноутбуки двох книг.
+
+[Основи Python](#cafe) · [Аналіз даних](#charity) · [Історія та герої](python-story.md) · [Каталог практики](python-practice.md)
+
+<div id="knowledge-map" lang="uk">
+<div class="km-summary" hidden><strong role="status"></strong><progress aria-label="Карта знань"></progress><a class="km-next"></a><small></small></div>
+<h2 id="cafe">Основи Python · Анна й Максим</h2>
+<section class="km-stage" id="02_basics" data-topic="02_basics">
+<h3><span>01</span> Основи Python</h3>
+<p>Максим залишає на столі два чаї й три чеки. Анна скасовує один чек. Чому каса сходиться, а середня покупка менша за кожну з двох справжніх?</p>
+<a class="km-read" href="/python-fundamentals/01_start/01_first_program/">Перша програма Анни</a>
+<details><summary>Практика <span></span></summary><ul data-tasks="02_basics"></ul></details>
+</section>
+<section class="km-stage" id="03_functions" data-topic="03_functions">
+<h3><span>02</span> Функції та аргументи</h3>
+<p>Анна рахує виторг удруге, тепер для доставки. Яка частина розрахунку залишиться однаковою, якщо завтра Ірина змінить тариф?</p>
+<a class="km-read" href="/python-fundamentals/03_functions/01_functions/">Функції</a>
+<details><summary>Практика <span></span></summary><ul data-tasks="03_functions"></ul></details>
+</section>
+<section class="km-stage" id="04_program" data-topic="04_program">
+<h3><span>03</span> Файли, винятки та тести</h3>
+<p>Увечері Анна показує Максиму звіт. Вранці після перезапуску програми екран порожній. Як відрізнити зміну без продажів від загубленого файла?</p>
+<a class="km-read" href="/python-fundamentals/04_program/05_files_json/">Файли та JSON</a>
+<details><summary>Практика <span></span></summary><ul data-tasks="04_program"></ul></details>
+</section>
+<section class="km-stage" id="05_oop" data-topic="05_oop">
+<h3><span>04</span> Об’єктно-орієнтоване програмування</h3>
+<p>Двоє гостей замовили однакову вечерю. Анна скасовує одну доставку, а зникають обидві. Що має бути власним у кожного замовлення?</p>
+<a class="km-read" href="/python-fundamentals/05_oop/01_classes/">Класи й об’єкти</a>
+<details><summary>Практика <span></span></summary><ul data-tasks="05_oop"></ul></details>
+</section>
+<section class="km-stage" id="06_algorithms" data-topic="06_algorithms">
+<h3><span>05</span> Алгоритми та структури даних</h3>
+<p>Максим пам’ятає синій шарф, Анна — номер ваучера. Чи можна щоразу відкидати половину журналу, якщо записи впорядковані за часом, а шукаємо за номером?</p>
+<a class="km-read" href="/python-fundamentals/06_algorithms/03_search_dispatcher/">Пошук у диспетчерській</a>
+<details><summary>Практика <span></span></summary><ul data-tasks="06_algorithms"></ul></details>
+</section>
+<section class="km-stage" id="07_concurrency" data-topic="07_concurrency">
+<h3><span>06</span> Потоки, процеси й asyncio</h3>
+<p>Кухня ще не відповіла. Чому через одну вечерю мають чекати всі кур’єри? Цього разу Анна сама ставить Максиму запитання.</p>
+<a class="km-read" href="/python-fundamentals/07_concurrency/06_asyncio/">Корутини та asyncio</a>
+<details><summary>Практика <span></span></summary><ul data-tasks="07_concurrency"></ul></details>
+</section>
+<h2 id="charity">Аналіз даних · Анна й Соломія</h2>
+<section class="km-stage" id="01_pandas" data-topic="01_pandas">
+<h3><span>07</span> Аналіз даних у pandas</h3>
+<p>Від Максима з фронту приходить коротке повідомлення. Анна перечитує його й підсуває Соломії ноутбук. У Тараса три відвідини ринку й лише дві ціни. Скільки спостережень у таблиці?</p>
+<a class="km-read" href="/data-science-visualization/01_pandas_foundation/">Перший день у фонді</a>
+<details><summary>Практика <span></span></summary><ul data-tasks="01_pandas"></ul></details>
+</section>
+<section class="km-stage" id="02_matplotlib" data-topic="02_matplotlib">
+<h3><span>08</span> Графіки в Matplotlib</h3>
+<p>Соломія з’єднала дві ціни лінією. Марта Петрівна питає, скільки коштував хліб у середу. Що показати, якщо в середу Тарас на ринок не потрапив?</p>
+<a class="km-read" href="/data-science-visualization/02_matplotlib/">Перший графік</a>
+<details><summary>Практика <span></span></summary><ul data-tasks="02_matplotlib"></ul></details>
+</section>
+<section class="km-stage" id="03_seaborn_plotly" data-topic="03_seaborn_plotly">
+<h3><span>09</span> Seaborn і Plotly</h3>
+<p>Тарас просить Соломію залишитися після зустрічі. Вона ще хоче перевірити одну річ. Чому після вибору одного ринку на графіку зникає подорожчання?</p>
+<a class="km-read" href="/data-science-visualization/03_seaborn_plotly/">Seaborn і Plotly</a>
+<details><summary>Практика <span></span></summary><ul data-tasks="03_seaborn_plotly"></ul></details>
+</section>
+<section class="km-stage" id="04_real_datasets" data-topic="04_real_datasets">
+<h3><span>10</span> Реальні дані</h3>
+<p>Анна вже готова прибрати два однакові рядки. Соломія зупиняє її. Як довести, що це повтор запису, якщо двом родинам видали однакові набори?</p>
+<a class="km-read" href="/data-science-visualization/04_real_datasets/">Перевірка даних</a>
+<details><summary>Практика <span></span></summary><ul data-tasks="04_real_datasets"></ul></details>
+</section>
+<section class="km-stage" id="05_duckdb" data-topic="05_duckdb">
+<h3><span>11</span> SQL у DuckDB</h3>
+<p>Марта Петрівна просить список громад, куди ще не доїхала допомога. Соломія бачить лише доставлені набори. З якої таблиці треба почати запит, щоб побачити й тих, кого тут немає?</p>
+<a class="km-read" href="/data-science-visualization/05_duckdb_data_lake/">SQL і DuckDB</a>
+<details><summary>Практика <span></span></summary><ul data-tasks="05_duckdb"></ul></details>
+</section>
+</div>

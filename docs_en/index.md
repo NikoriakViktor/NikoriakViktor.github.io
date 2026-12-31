@@ -12,7 +12,7 @@ hide:
     <p class="font-sans text-lg sm:text-2xl font-semibold leading-snug text-ink m-0 mb-1">Python developer and GIS specialist</p>
     <p class="font-sans text-sm sm:text-base leading-snug text-ink-soft m-0 mb-5">Research engineer, hydrologist, founder of GeoHydroAI</p>
     <p class="font-sans text-base leading-relaxed text-ink max-w-xl m-0 mb-7">I build reproducible scientific and AI systems that connect field observations, satellite data, physical models and practical decisions. 20+ years in hydrology: from measuring river discharge to the GeoHydroAI geospatial platform. I write Python, teach it and write open books.</p>
-    <p class="m-0 flex flex-wrap gap-3 font-sans text-sm font-bold"><a class="cta cta-solid rounded-full px-5 py-2 no-underline" href="projects/">Projects</a><a class="cta cta-line rounded-full px-5 py-2 no-underline" href="books/">Books</a></p>
+    <p class="m-0 flex flex-wrap gap-3 font-sans text-sm font-bold"><a class="cta cta-solid rounded-full px-5 py-2 no-underline" href="projects/">Projects</a><a class="cta cta-line rounded-full px-5 py-2 no-underline" href="books/">Books</a><a class="cta cta-line rounded-full px-5 py-2 no-underline" href="knowledge-map/">Knowledge map</a></p>
   </div>
   <figure class="m-0 w-full max-w-none dot-board rounded-2xl border border-grid p-3 sm:p-5">
     <svg viewBox="0 36 560 230" role="img" aria-labelledby="prof-title" class="block w-full h-auto font-sans">
