@@ -15,3 +15,12 @@
 .nk-lab small { display: block; font-size: .68rem; line-height: 1.5; }
 @media(max-width: 600px) { .nk-lab textarea { font-size: 16px; } }
 @media print { .nk-lab { display: none; } }
+.md-typeset .nk-term { color: inherit; font: inherit; text-decoration: underline dotted var(--md-typeset-a-color); text-underline-offset: .18em; cursor: help; }
+.md-typeset .nk-definition { margin: auto; width: min(90vw,23rem); padding: 1.1rem; border: 0; border-radius: .55rem; color: var(--md-default-fg-color); background: var(--md-default-bg-color); }
+.nk-definition::backdrop { background: #10203088; }
+.nk-definition button { float: right; cursor: pointer; font-weight: bold; }
+.nk-lab .lab-guess { border: 0; padding: 0; min-width: 0; }
+.lab-guess legend { font-weight: bold; }
+.lab-guess input { width: 100%; padding: .4rem; font-size: 16px; border: 1px solid var(--md-default-fg-color--light); border-radius: .35rem; }
+.lab-guess button[aria-pressed=true] { color: white; background: #096653; outline: 2px solid currentColor; outline-offset: -4px; }
+.nk-lab div[role=status]:not(:empty) { margin: .6rem 0; padding-inline-start: .6rem; border-inline-start: .16rem solid #d99c32; overflow-wrap: anywhere; }
