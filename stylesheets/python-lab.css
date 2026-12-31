@@ -40,4 +40,6 @@
 
 #order-exam .sx-editor > code { white-space: pre-wrap; }
 #order-exam table { display: block; max-width: 100%; overflow-x: auto; }
-#order-exam textarea { min-height: 18rem; }
+:is(#order-exam, #voucher-exam) textarea { min-height: 18rem; }
+
+#voucher-exam .sx-editor > code { white-space: normal; overflow-wrap: anywhere; }
