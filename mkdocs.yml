@@ -66,6 +66,7 @@ nav:
       - books.md
       - Історія та герої: python-story.md
       - Практичні ноутбуки: python-practice.md
+      - Карта знань: knowledge-map.md
       - Словник Python та аналізу даних:
           - glossary.md
           - Змінна: glossary/variable.md

@@ -134,6 +134,11 @@
         const libraryLink = element('a', t('Мої книги', 'My books'));
         libraryLink.href = en ? '/en/books/' : '/books/';
         row.append(label, libraryLink);
+        if (['python-fundamentals','data-science-visualization'].includes(current.book)) {
+          const map = element('a', t('Карта знань', 'Knowledge map'));
+          map.href = en ? '/en/knowledge-map/' : '/knowledge-map/';
+          row.append(map);
+        }
         box.append(row);
         progress(current.book, box, current);
         check.addEventListener('change', () => {
