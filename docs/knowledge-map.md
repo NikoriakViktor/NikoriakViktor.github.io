@@ -34,6 +34,7 @@ hide:
 <p>Увечері Анна показує Максиму звіт. Вранці після перезапуску програми екран порожній. Як відрізнити зміну без продажів від загубленого файла?</p>
 <a class="km-read" href="/python-fundamentals/04_program/05_files_json/">Файли та JSON</a>
 <details><summary>Практика <span></span></summary><ul data-tasks="04_program"></ul></details>
+<a class="km-exam" data-exam="report" href="/report-exam/">Іспит · Втрачений звіт</a>
 </section>
 <section class="km-stage" id="05_oop" data-topic="05_oop">
 <h3><span>04</span> Об’єктно-орієнтоване програмування</h3>
