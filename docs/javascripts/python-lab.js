@@ -56,11 +56,12 @@
   const t = (uk, en) => english() ? en : uk;
   const failed = () => t('Не вдалося завантажити Python або пакет. Перевір інтернет і спробуй ще раз.',
     'Python or a package could not load. Check your connection and try again.');
-  function finish(message, error = false) {
+  function finish(message, error = false, result) {
     clearTimeout(timer);
     if (!active) return;
     active.output.textContent = message;
     active.output.classList.toggle('lab-error', error);
+    active.complete(result);
     active.run.disabled = false;
     active.stop.hidden = true;
     active = null;
@@ -89,7 +90,7 @@
       if (data.stage === 'done') {
         const text = String(data.output || '') + (data.truncated ? '\n…' : '') +
           (data.error ? '\n' + String(data.error) : '');
-        finish(text.trimEnd() || t('Виконано без виводу.', 'Completed without output.'), Boolean(data.error));
+        finish(text.trimEnd() || t('Виконано без виводу.', 'Completed without output.'), Boolean(data.error), data.error || data.truncated ? undefined : text);
       }
     };
     const target = frame;
@@ -108,7 +109,143 @@
     return node;
   }
 
-  function editor(container, original) {
+  const terms = [
+    ["variable", "Змінна", "Variable", "Змінна в Python — це ім’я, яке позначає об’єкт. Присвоєння може пов’язати це ім’я з іншим об’єктом.", "A Python variable is a name bound to an object. Assignment can bind that name to a different object."],
+    ["object", "Об’єкт", "Object", "Об’єкт у Python має тип, значення й ідентичність. Два списки можуть мати рівні значення й залишатися окремими об’єктами.", "A Python object has a type, a value and an identity. Two lists can hold equal values and still be distinct objects."],
+    ["reference", "Посилання на об’єкт", "Object reference", "Посилання на об’єкт дає доступ до нього. Коли два імені позначають один список, зміни його вмісту видно через обидва імені.", "An object reference gives access to an object. When two names refer to the same list, changes to its contents are visible through both."],
+    ["iterator", "Ітератор", "Iterator", "Ітератор видає елементи по черзі через next(). Коли він вичерпаний, наступний виклик next() без запасного значення викликає StopIteration.", "An iterator supplies one item per next() call. Once exhausted, it raises StopIteration on another next() call without a default."],
+    ["decorator", "Декоратор", "Decorator", "Декоратор функції отримує функцію й повертає значення, яке Python прив’язує до її імені. Часто це функція з додатковою поведінкою.", "A function decorator receives a function and returns the value Python binds to its name. Often this is a wrapper with extra behaviour."],
+    ["coroutine", "Корутина", "Coroutine", "Виклик функції async def без yield створює об’єкт корутини. Через await можна дочекатися результату й дати іншим задачам час на виконання, якщо корутина призупиниться.", "Calling an async def function without yield creates a coroutine object. Awaiting it lets you obtain its result and allows other tasks to run if it suspends."],
+    ["dataframe", "DataFrame у pandas", "pandas DataFrame", "DataFrame — двовимірна таблиця pandas із підписаними рядками та стовпцями. Стовпці можуть мати різні типи даних.", "A DataFrame is a two-dimensional pandas table with labelled rows and columns. Columns can have different data types."],
+    ["statistical-significance", "Статистична значущість", "Statistical significance", "Статистична значущість означає, що за правилами обраного тесту p-значення не перевищує заздалегідь заданий рівень α. Розмір ефекту оцінюють окремо.", "Statistical significance means the p-value meets the chosen test’s predeclared threshold α (here p ≤ α). Effect size is a separate question."]
+  ];
+  function glossary(article) {
+    const used = new Set();
+    const pattern = /(?<![\p{L}\p{N}_])(?:змінн(?:а|у|ої|ою|і|их|ими)|variables?|об[’'ʼ]єкт(?:и|а|ом|ів)?|objects?|посилання на об[’'ʼ]єкт|object references?|ітератор(?:а|и|ів|ом)?|iterators?|декоратор(?:а|и|ів|ом)?|decorators?|корутин(?:а|у|и|ою)?|coroutines?|dataframes?|статистичн(?:а значущість|ої значущості)|statistical significance)(?![\p{L}\p{N}_])/giu;
+    const prefixes = [/^(змін|var)/i,/^(об|object$|objects$)/i,/^(пос|object ref)/i,/^(ітер|iter)/i,/^(дек|dec)/i,/^(кор|cor)/i,/^data/i,/^стат|^stat/i];
+    const walker = document.createTreeWalker(article, NodeFilter.SHOW_TEXT);
+    const nodes = [];
+    while (walker.nextNode()) {
+      const p = walker.currentNode.parentElement;
+      if (p.closest('p,li,td') && !p.closest('a,button,code,pre,script,style,textarea,summary,.jp-OutputArea,.highlight,.nk-lab,nav,h1,h2,h3,h4,h5,h6')) nodes.push(walker.currentNode);
+    }
+    for (const node of nodes) {
+      const s = node.data;
+      let offset = 0;
+      const fragment = document.createDocumentFragment();
+      for (const match of s.matchAll(pattern)) {
+        const i = prefixes.findIndex(re => re.test(match[0]));
+        if (i < 0 || used.has(i)) continue;
+        used.add(i);
+        const [slug, uk, en, def, translation] = terms[i];
+        const link = el('button',match[0],'nk-term');
+        link.setAttribute('aria-haspopup','dialog');
+        link.onclick = () => {
+          const dialog = el('dialog','','nk-definition');
+          dialog.setAttribute('aria-label',t(uk,en));
+          const close = el('button',t('Закрити','Close'));
+          close.onclick = () => dialog.close();
+          dialog.onclose = () => dialog.remove();
+          const more = el('a',t('Перевірити на прикладі','Try an example'));
+          more.href = t('/','/en/') + 'glossary/' + slug + '/';
+          dialog.append(el('strong',t(uk,en)),el('p',t(def,translation)),more,close);
+          article.append(dialog);
+          dialog.showModal();
+        };
+        fragment.append(s.slice(offset,match.index),link);
+        offset = match.index + match[0].length;
+      }
+      if (offset) {
+        fragment.append(s.slice(offset));
+        node.replaceWith(fragment);
+      }
+    }
+  }
+
+  function question(code) {
+    const last = code.trim().split('\n').pop().trim();
+    switch (last) {
+      case 'print(report)':
+        if (!code.includes('orders.clear()')) return;
+        return [['[80, 120, 50]', '[]', 'None'], t('Скільки списків створено до clear()? Спробуй orders = [].','How many lists existed before clear()? Try orders = [].')];
+      case 'print(sum(paid), len(paid), average)':
+      case 'print(revenue, completed, average)':
+        return [['130 3 43.33','250 3 83.33','130 2 65.0'],t('Які чеки потрапили в знаменник? Додай оплачену покупку за 0 грн.','Which receipts entered the denominator? Add a paid purchase of 0 UAH.')];
+      case 'print(pairs["change"].mean())':
+      case 'print(sum(changes) / len(changes) if changes else None)':
+        return [['10.0 → 0.0','10.0 → 10.0','0.0 → 10.0'],t('Яких ринків немає в одному з місяців? Зміни лише ціну на Вокзальному.','Which markets are missing in one month? Change only the Station price.'),true];
+      case 'print(label, box)':
+        return [['9 9','7 9','7 7'],t('У якому рядку ім’я label отримало значення? Перенеси цей рядок нижче.','When was label assigned? Move that line down.')];
+      case 'print(daily["Mon"])':
+        return [['130','80','50'],t('Скільки ключів у daily? Надрукуй словник після кожного запису.','How many keys does daily have? Print it after each assignment.')];
+      case 'print(len(cups), len(set(cups)))':
+        return [['2 1','2 2','1 1'],t('Що рахує множина? Заміни другий чай на каву.','What does the set count? Replace the second tea with coffee.')];
+      case 'print(sum(tickets), sum(tickets))':
+        return [['130 130','130 0','0 130'],t('Що залишилося після першого проходу? Заміни генератор на список.','What remains after the first pass? Replace the generator with a list.')];
+      case 'print(prices.iloc[0], prices.loc["Lviv"])':
+        return [['59 42','42 42','42 59'],t('Де позиція, а де мітка? Поміняй місцями назви міст.','Which lookup uses position and which uses a label? Swap the city names.')];
+      case 'print(int(g.size().iloc[0]), int(g.count().iloc[0]))':
+        return [['3 2','2 2','3 3'],t('Тарас прийшов, але ціни немає. Що зміниться, якщо записати 0?','Taras visited but found no price. What changes if you enter 0?')];
+    }
+  }
+
+  function prediction(container, area, original, quiz) {
+    const group = el('fieldset','','lab-guess');
+    const feedback = el('div');
+    feedback.setAttribute('role','status');
+    const [choices, hint, pair] = quiz || [];
+    group.append(el('legend',pair ? t('Перше й останнє числа виводу?','First and last numbers in the output?') :
+      t('Що побачиш після запуску?','What will you see when it runs?')));
+    const guess = el('input');
+    guess.placeholder = t('Твій прогноз (необов’язково)','Your prediction (optional)');
+    guess.setAttribute('aria-label',guess.placeholder);
+    const options = el('div','','lab-tools');
+    for (const value of choices || []) {
+      const button = el('button',value);
+      button.setAttribute('aria-pressed','false');
+      button.onclick = () => {
+        const selected = button.getAttribute('aria-pressed') === 'true';
+        for (const b of options.children) b.setAttribute('aria-pressed',String(!selected && b === button));
+        feedback.textContent = '';
+      };
+      options.append(button);
+    }
+    group.append(options,guess);
+    container.prepend(group);
+    const refresh = () => {
+      feedback.textContent = guess.value = '';
+      options.hidden = !quiz || area.value !== original;
+      guess.hidden = !options.hidden;
+      for (const b of options.children) b.setAttribute('aria-pressed','false');
+    };
+    area.addEventListener('input',refresh);
+    guess.oninput = () => { feedback.textContent = ''; };
+    refresh();
+    function begin() {
+      feedback.textContent = '';
+      group.disabled = true;
+      const selected = options.querySelector('[aria-pressed=true]')?.textContent;
+      const expected = guess.hidden ? selected : guess.value.trim();
+      const guided = guess.hidden;
+      const source = area.value;
+      return result => {
+        group.disabled = false;
+        if (result === undefined || area.value !== source) return;
+        if (!guided) {
+          if (expected) feedback.textContent = t('Твій прогноз — ','Your prediction was ') + expected + t('. Що збіглося з виводом?', '. What matched the output?');
+          return;
+        }
+        const lines = result.trim().split('\n');
+        const actual = pair ? lines[0] + ' → ' + lines.at(-1) : result.trim();
+        if (!choices.includes(actual)) return;
+        feedback.textContent = (expected ? (expected === actual ? t('Збіглося. ','It matched. ') :
+          t('Твій прогноз — ','You predicted ') + expected + t(', отримано ', ', got ') + actual + '. ') : '') + hint;
+      };
+    }
+    return {begin, refresh, feedback};
+  }
+
+  function editor(container, original, quiz) {
     const area = el('textarea');
     area.value = original;
     area.spellcheck = false;
@@ -135,14 +272,15 @@
     const note = el('small',t('Зміни код і передбач результат. Запущені клітинки цієї сторінки мають спільні змінні. Перший запуск завантажить Python з CDN. Для файлів книги використовуй Colab.',
       'Edit the code and predict the result. Cells you run on this page share variables. The first run loads Python from a CDN. Use Colab for book data files.'));
     toolbar.append(run,stop,restore,clear);
-    container.append(area,inputs,toolbar,output,note);
+    const task = prediction(container,area,original,quiz);
+    container.append(area,inputs,toolbar,output,task.feedback,note);
     run.onclick = () => {
       output.hidden = false;
       if (active) {
         output.textContent = t('Дочекайся виконання іншої клітинки.', 'Wait for the other cell to finish.');
         return;
       }
-      active = {run,stop,output};
+      active = {run,stop,output,complete:task.begin()};
       run.disabled = true;
       stop.hidden = false;
       output.classList.remove('lab-error');
@@ -159,12 +297,14 @@
     stop.onclick = () => reset();
     clear.onclick = () => {
       reset();
+      task.refresh();
       output.hidden = false;
       output.textContent = t('Змінні сторінки очищено.', 'Page variables cleared.');
     };
     restore.onclick = () => {
       if (active?.output === output) reset();
       area.value = original;
+      task.refresh();
       area.scrollTop = 0;
       input.value = '';
       output.hidden = true;
@@ -180,12 +320,14 @@
     reset();
     article.dataset.labReady = '1';
     const book = /^\/(python-fundamentals|data-science-visualization|notes_chat_app|news_hub|python-architecture-patterns)\//.test(location.pathname);
-    if (!book && !/\/python-story\/$/.test(location.pathname)) return;
+    const story = /\/python-story\/$/.test(location.pathname);
+    if (!book && !story && !/\/glossary\//.test(location.pathname)) return;
+    if (book || story) glossary(article);
     for (const pre of article.querySelectorAll('.highlight > pre, pre > code.language-python')) {
       const block = pre.closest('.highlight') || pre.closest('pre');
       const code = pre.textContent.trimEnd();
       if (block.dataset.labAttached || !code || code.length > 4500 || block.closest('.jp-OutputArea, .jp-OutputArea-output') ||
-          !(block.matches('.hl-python,.language-python') || pre.matches('.language-python') ||
+          !(location.pathname.includes("/glossary/") || block.matches('.hl-python,.language-python') || pre.matches('.language-python') ||
             /^(?:print\(|from \w+ import |def \w+\(|class \w+[(:]|import (?:pandas|numpy)\b)/m.test(code))) continue;
       if (/^\s*(?:[%!]|>>>|\.\.\. |from (?:django|fastapi|sqlalchemy|streamlit|dash|flask|matplotlib|plotly|seaborn|pydantic|requests|duckdb|subprocess|multiprocessing)\b|import (?:django|fastapi|sqlalchemy|multiprocessing|subprocess|requests|streamlit|plotly|matplotlib|seaborn|duckdb)\b)|pip install|pd\.read_\w+\s*\(|\b(?:subprocess|requests)\./m.test(code)) continue;
       block.dataset.labAttached = 'true';
@@ -201,15 +343,17 @@
 
   function attach(anchor, code) {
     const panel = el('div','','nk-lab');
-    const toggle = el('button', t('Спробувати Python','Try Python'),'lab-toggle');
+    const quiz = question(code);
+    const label = quiz ? t('Передбач результат і перевір','Predict and check') : t('Спробувати Python','Try Python');
+    const toggle = el('button',label,'lab-toggle');
     const content = el('div','','lab-editor');
     content.hidden = true;
     toggle.setAttribute('aria-expanded','false');
     toggle.onclick = () => {
       content.hidden = !content.hidden;
       toggle.setAttribute('aria-expanded', String(!content.hidden));
-      toggle.textContent = content.hidden ? t('Спробувати Python','Try Python') : t('Згорнути редактор','Close editor');
-      if (!content.childElementCount) editor(content,code);
+      toggle.textContent = content.hidden ? label : t('Згорнути редактор','Close editor');
+      if (!content.childElementCount) editor(content,code,quiz);
     };
     panel.append(toggle,content);
     anchor.after(panel);
