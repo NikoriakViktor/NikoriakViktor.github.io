@@ -51,7 +51,8 @@ Leave diagnosis, injury details, discharge date and relationship status open. Gi
 6. **Monday.** Maksym goes to a matinée alone. See the film and photograph notes below.
 7. **Tuesday at Bread Basket.** Solomiia helps Anna see two rules behind one price.
 8. **Wednesday.** Daytime rain, order 73, five kilometres. Iryna confirms the entire delivery charge goes to this driver. The driver accepted at 90 UAH but saw 60 on completion. Payroll caught it before payment. Anna checks the acceptance log with Ihor and the corrected pay sheet. No claim of payment or a deployed fix. Keep the 132 UAH Thursday estimate for dry conditions separate.
-9. **One month later.** Iryna confirms 102 for the combined night and rain case. Anna had 108. The later 40 and 50% are teaching figures.
+9. **Thursday.** Both dry trips cost 132 UAH together (72 + 60). Rain starts after the vans return. Iryna wants a currency label and a preview. The 360 example is independent of driver order 73. A voucher and a café-paid delivery both show zero but need different text.
+10. **One month later.** Iryna confirms 102 for the combined night and rain case. Anna had 108. The later 40 and 50% are teaching figures.
 
 **Wednesday’s dialogue.** Passing tests → conflicting views → Anna cannot prove there is no fourth calculation → Maksym recalls order 42 → Anna separates rate selection from the agreed amount → Strategy at confirmation and separate reasons to change (SRP, OCP) → change the rate and reprint the old receipt. Maksym would have missed the call. He plans to buy a frame for the kitchen and save the nail for Friday. Whether he bought it remains open.
 
@@ -87,6 +88,12 @@ Leave diagnosis, injury details, discharge date and relationship status open. Gi
 - **[Tuesday at Bread Basket](https://nikoriak.dev/python-architecture-patterns/en/tuesday/).** Anna tells Solomiia about Sunday’s kiss and Friday’s date. Solomiia read subtitles to Taras on Sunday. Maksym picked up his print and wants a larger one. He invites Anna over before Friday’s film. She offers the spirit level. The photograph is still private. The bakery opposite the cinema is the one mentioned on Sunday.
 - **The question changes hands.** Two receipts, UAH 60 each for 5 km. Solomiia’s 7 km partner receipt breaks Anna’s assumption. Pause before the hint. Dividing by distance gives an average. Dispatch confirms order 41 by distance and 42 at the partner rate, unchanged for Thursday. The dry daytime estimate is UAH 72 + 60 = 132. Ihor confirms the export loses the selected rate. Keep the historical charge distinct from the next quote. The hypothetical 65 is an exercise.
 - **Friday.** Two seats together in row seven for the same mystery. They explicitly call it a date. He may leave early and wait at the bakery opposite. She may stay for the ending. Neither outcome is fixed. Don’t treat staying through the credits as a test of recovery.
+
+## Thursday · Anna’s review
+
+Shared wording seems worth the whole design → no order exists for the preview → Anna fears copying text if she drops the service → Maksym asks about the napkin → Anna tries two amounts and asks Iryna who pays → she rejects the fake channel and separates rendering from sending → test ten previews, one confirmation and a chat button. Use all five SOLID principles as questions. The example sends no real messages.
+
+Maksym bought the frame, still empty on Thursday evening. Friday dinner at his place at 17:30 before the film. He bought a whole lemon. Leave the picture, the spirit level and the cinema for Friday.
 
 ## Session queue
 
