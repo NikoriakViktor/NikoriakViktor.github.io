@@ -338,13 +338,19 @@
     if (!article || article.dataset.labReady) return;
     reset();
     article.dataset.labReady = '1';
-    const exam = article.querySelector('#shift-exam, #delivery-exam, #report-exam, #order-exam, #voucher-exam, #async-exam, #pandas-exam, #matplotlib-exam, #seaborn-exam, #sql-exam, #duckdb-exam, #streamlit-exam, #dash-exam, #ethics-exam, #briefing-exam');
+    const exam = article.querySelector('#shift-exam, #delivery-exam, #report-exam, #order-exam, #voucher-exam, #async-exam, #pandas-exam, #matplotlib-exam, #seaborn-exam, #sql-exam, #duckdb-exam, #streamlit-exam, #dash-exam, #ethics-exam, #briefing-exam, #django-exam, #fastapi-exam, #architecture-exam');
     if (exam) {
       import('/javascripts/' + exam.id + '.js').then(module => {
         if (exam.isConnected) module.mountExam(exam,execute,reset,el);
       }).catch(() => {
         exam.querySelector('.sx-load').textContent = t('Не вдалося завантажити іспит. Онови сторінку.', 'Could not load the exam. Refresh the page.');
       });
+      return;
+    }
+    if (article.querySelector('.book-exercises')) {
+      for (const pre of article.querySelectorAll('.book-exercises pre > code.language-python')) {
+        attach(pre.parentElement, pre.textContent.trimEnd());
+      }
       return;
     }
     const book = /^\/(python-fundamentals|data-science-visualization|notes_chat_app|news_hub|python-architecture-patterns)\//.test(location.pathname);

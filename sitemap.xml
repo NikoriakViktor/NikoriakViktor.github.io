@@ -7,6 +7,12 @@
         <loc>https://nikoriak.dev/about/</loc><lastmod>2026-12-29T20:52:42+02:00</lastmod>
       </url>
       <url>
+        <loc>https://nikoriak.dev/architecture-exam/</loc><lastmod>2027-01-01T09:56:44+02:00</lastmod>
+      </url>
+      <url>
+        <loc>https://nikoriak.dev/architecture-practice/</loc><lastmod>2027-01-01T09:56:44+02:00</lastmod>
+      </url>
+      <url>
         <loc>https://nikoriak.dev/async-exam/</loc><lastmod>2026-12-31T13:26:56+02:00</lastmod>
       </url>
       <url>
@@ -28,10 +34,22 @@
         <loc>https://nikoriak.dev/delivery-exam/</loc><lastmod>2026-12-31T09:22:06+02:00</lastmod>
       </url>
       <url>
+        <loc>https://nikoriak.dev/django-exam/</loc><lastmod>2027-01-01T09:56:44+02:00</lastmod>
+      </url>
+      <url>
+        <loc>https://nikoriak.dev/django-practice/</loc><lastmod>2027-01-01T09:56:44+02:00</lastmod>
+      </url>
+      <url>
         <loc>https://nikoriak.dev/duckdb-exam/</loc><lastmod>2026-12-31T15:26:25+02:00</lastmod>
       </url>
       <url>
         <loc>https://nikoriak.dev/ethics-exam/</loc><lastmod>2026-12-31T17:08:36+02:00</lastmod>
+      </url>
+      <url>
+        <loc>https://nikoriak.dev/fastapi-exam/</loc><lastmod>2027-01-01T09:56:44+02:00</lastmod>
+      </url>
+      <url>
+        <loc>https://nikoriak.dev/fastapi-practice/</loc><lastmod>2027-01-01T09:56:44+02:00</lastmod>
       </url>
       <url>
         <loc>https://nikoriak.dev/glossary/</loc><lastmod>2026-12-31T05:02:23+02:00</lastmod>
@@ -61,22 +79,22 @@
         <loc>https://nikoriak.dev/glossary/variable/</loc><lastmod>2026-12-31T05:02:23+02:00</lastmod>
       </url>
       <url>
-        <loc>https://nikoriak.dev/knowledge-map-architecture/</loc><lastmod>2027-01-01T09:48:12+02:00</lastmod>
+        <loc>https://nikoriak.dev/knowledge-map-architecture/</loc><lastmod>2027-01-01T09:56:44+02:00</lastmod>
       </url>
       <url>
         <loc>https://nikoriak.dev/knowledge-map-data/</loc><lastmod>2027-01-01T09:48:12+02:00</lastmod>
       </url>
       <url>
-        <loc>https://nikoriak.dev/knowledge-map-django/</loc><lastmod>2027-01-01T09:48:12+02:00</lastmod>
+        <loc>https://nikoriak.dev/knowledge-map-django/</loc><lastmod>2027-01-01T09:56:44+02:00</lastmod>
       </url>
       <url>
-        <loc>https://nikoriak.dev/knowledge-map-fastapi/</loc><lastmod>2027-01-01T09:48:12+02:00</lastmod>
+        <loc>https://nikoriak.dev/knowledge-map-fastapi/</loc><lastmod>2027-01-01T09:56:44+02:00</lastmod>
       </url>
       <url>
         <loc>https://nikoriak.dev/knowledge-map-python/</loc><lastmod>2027-01-01T09:48:12+02:00</lastmod>
       </url>
       <url>
-        <loc>https://nikoriak.dev/knowledge-map/</loc><lastmod>2027-01-01T09:48:12+02:00</lastmod>
+        <loc>https://nikoriak.dev/knowledge-map/</loc><lastmod>2027-01-01T09:56:44+02:00</lastmod>
       </url>
       <url>
         <loc>https://nikoriak.dev/matplotlib-exam/</loc><lastmod>2026-12-31T14:24:10+02:00</lastmod>

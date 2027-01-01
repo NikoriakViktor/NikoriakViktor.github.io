@@ -119,7 +119,7 @@
       summary.querySelector('strong').textContent =
         t('Теми ', 'Topics ') + finished + '/' + stages.length +
         (total || exams ? t(' · Розділи ', ' · Chapters ') + chapters + '/' + stages.length : '') +
-        (total ? t(' · Ноутбуки ', ' · Notebooks ') + completed + '/' + total : '') +
+        (total ? (root.dataset.exercises ? t(' · Вправи ', ' · Exercises ') : t(' · Ноутбуки ', ' · Notebooks ')) + completed + '/' + total : '') +
         (exams ? t(' · Іспити ', ' · Exams ') + passed + '/' + exams : '');
       next.textContent = first ? t('Далі → ', 'Next → ') + first.textContent :
         t('Маршрут завершено! Обрати іншу книгу', 'Route complete! Choose another book');
@@ -146,6 +146,19 @@
   window.addEventListener('hashchange', followOldMapLink);
   function init() {
     followOldMapLink();
+    const practice = document.querySelector('.book-exercises');
+    if (practice) {
+      const boxes = [...practice.querySelectorAll('input[data-exercise]')];
+      sync = () => {
+        for (const box of boxes) box.checked = read(box.dataset.exercise);
+      };
+      for (const box of boxes) {
+        box.disabled = false;
+        box.onchange = () => save(box.dataset.exercise, box.checked);
+      }
+      sync();
+      return;
+    }
     const map = document.getElementById('knowledge-map');
     if (map) return mountMap(map);
     const root = document.getElementById('practice-catalog');
