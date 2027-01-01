@@ -142,6 +142,17 @@ Maksym bought the frame, still empty on Thursday evening. Friday dinner at his p
 - The bakery collects the crates at ten. The driver is unnamed. Quantities in the exercise are fictional. Anna starts with Thursday’s fixed handlers → a temporary listener → moving the list leaves the same problem → lunch sheet → change membership independently → Observer → unsubscribe a display, keep the count check and transfer to a river gauge.
 - Editable totals → different requests yield 90 → adding a count still loses identity → where does Marta Petrivna sign? → separate overview and specific decision → CQRS → approve C only and try a repeat, then consider a daily mean. A–D are exercises, not charity payments. Iryna appears in old café material only.
 
+### Tuesday after CQRS · foundations/four_questions.md
+
+Anna already knows the vocabulary. She has to find the boundaries herself. Each line tracks conviction → contradiction → impasse → hint → discovery → name → transfer.
+
+- Both bodies measure 72 → one trolley hits the frame → both measurements check out → paint on the tyre → choose a dimension for the decision → abstraction → clearance and turns.
+- Call the attendant → his phone rings in the drawer → a test has to wait for lunch → Solomiia answers a banana → ask for centimetres or unknown → dependency injection → date of a fare discount.
+- Each lunch inherits the previous extras → tea and map are wanted separately → reversing the order fails too → separate trays → combine independent parts → composition → caption and crop.
+- Check the form → phone bypasses it → the answer survives erasing all four boxes → six beans → separate rule, procedure and channels → layers → last violin at a music school.
+
+The six kits are a paper exercise. No actual issue, reserve policy or warehouse measurement is confirmed. The seven-step structure applies to this chapter only.
+
 ## Session queue
 
 - [ ] **01 · news_hub.** Frame the present day after Dmytro’s story. Resolve Maksym’s role, access and schedule. Keep his return out of the 2022 origin scene.
