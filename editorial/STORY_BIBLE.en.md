@@ -100,7 +100,7 @@ Maksym bought the frame, still empty on Thursday evening. Friday dinner at his p
 - At 17:30 Anna brings the spirit level. Maksym cooks hake and mash. Roman belongs to the neighbour. They hang the photograph at seated eye level on the kitchen wall. The smiling reflection stays in the print.
 - They see the man step over Sunday’s puddle and into another. Maksym sits on the aisle, leaves early, waits in the foyer, then goes to the bakery. Anna stays to see the ending. Both wanted to walk out together. Neither has to pretend it was easy.
 - They catch the tram. A station plan goes on the paper bag. They acknowledge being together. Maksym counts from Sunday’s kiss, Anna from Saturday’s invitation. Neither calls this a first date retroactively.
-- **Open promise.** Next Friday Anna chooses the film. No medical conclusion or new living arrangement follows from the date.
+- **Promise kept.** The following Friday Anna chooses the film. No medical conclusion or new living arrangement follows from the date.
 
 ## After the date · a paid review
 
@@ -120,6 +120,11 @@ Maksym bought the frame, still empty on Thursday evening. Friday dinner at his p
 - The carrier moves the bread pickup from 10:00 to 11:00 at 09:04 and to noon at 09:37. Solomiia tells Taras eleven at 09:15. Anna reaches him by phone after the connection returns at ten. Only the replay uses a test inbox. Marta Petrivna needs the history for a review with the carrier.
 - Anna trusts the agent’s latest-only filter → Solomiia cannot justify her answer → restoring the entry sends both times, deleting it loses the evidence → folder and noticeboard → Anna separates what happened from what to do → domain event, command and handlers → replay 3, 2, 3 and check both history and inbox.
 - Friday morning Anna wants to learn Solomiia’s way of recording calls. Anna still owes Maksym a film choice. Iryna belongs to the old café exercise.
+
+### The following Friday · domain_events.md#friday
+
+- At Bread Basket Solomiia asks Anna what she would say to Petro. The bakery promised to ask him, and he made no promise. Anna calls back, reads her note aloud and agrees on a call by one. At 12:48 the bakery arranges Monday collection. Anna keeps the first note and adds a line. Monday pickup remains to be confirmed after the fact.
+- At 17:30 Anna invites Maksym to a seven o’clock musical she has seen about eight times. Green dress, white shirt with a double crease. He asks her to leave the auditorium with him. She asks him to dance in the foyer. He asks for another dance to her singing. End there. No assumption about the rest of the night, their living arrangements or his recovery.
 
 ## Session queue
 
