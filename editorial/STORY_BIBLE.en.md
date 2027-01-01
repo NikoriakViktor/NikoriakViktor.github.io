@@ -50,7 +50,10 @@ Leave diagnosis, injury details, discharge date and relationship status open. Gi
 5. **Sunday.** Maksym brings the buns to Anna’s. See the two cinema plans below.
 6. **Monday.** Maksym goes to a matinée alone. See the film and photograph notes below.
 7. **Tuesday at Bread Basket.** Solomiia helps Anna see two rules behind one price.
-8. **Dispatch.** On Wednesday Anna catches a mismatch between the agent’s receipt and the courier app. She recognises Strategy. A month later Iryna confirms 102 UAH for five kilometres in the rain at night. Anna had calculated 108. The later 40 and 50% are sample figures.
+8. **Wednesday.** Daytime rain, order 73, five kilometres. Iryna confirms the entire delivery charge goes to this driver. The driver accepted at 90 UAH but saw 60 on completion. Payroll caught it before payment. Anna checks the acceptance log with Ihor and the corrected pay sheet. No claim of payment or a deployed fix. Keep the 132 UAH Thursday estimate for dry conditions separate.
+9. **One month later.** Iryna confirms 102 for the combined night and rain case. Anna had 108. The later 40 and 50% are teaching figures.
+
+**Wednesday’s dialogue.** Passing tests → conflicting views → Anna cannot prove there is no fourth calculation → Maksym recalls order 42 → Anna separates rate selection from the agreed amount → Strategy at confirmation and separate reasons to change (SRP, OCP) → change the rate and reprint the old receipt. Maksym would have missed the call. He plans to buy a frame for the kitchen and save the nail for Friday. Whether he bought it remains open.
 
 ## Maieutics · the correction
 
