@@ -43,7 +43,7 @@ def check_book(browser, base, lang, book):
         area = item.locator(".lab-editor textarea").first
         run = item.locator(".lab-run")
         output = item.locator("pre[role=status]")
-        before, after = item.locator("details").first.locator("code").all_text_contents()
+        before, after = item.locator(":scope > details code").all_text_contents()
         original = area.input_value()
         assert before in original, original
         msg = run_code(run, output)
