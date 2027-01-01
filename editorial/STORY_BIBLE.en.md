@@ -187,7 +187,13 @@ The six kits are a paper exercise. No actual issue, reserve policy or warehouse 
 
 - Marta Petrivna needs a call sheet for Wednesday. In the exercise B precedes A because of the gate. Tuesday’s two and four kits and signature are illustrative. Solomiia only pretends to dial. Whether B or just its gate is closed remains unresolved.
 - Anna would keep all five proposals → three green checks conceal prefilled answers → a full copy invents consent, a blank sheet loses order → Taras covers the quantities with a ruler, Solomiia points at the signature → copy the ordered stops only → selective Prototype in one function → reverse the order, test zero versus unknown, reconsider Builder for a final route.
-- No global current sheet, inherited print process or family of labels is required. No delivery or approval for Wednesday. Next possible topic: structural patterns.
+- No global current sheet, inherited print process or family of labels is required. No delivery or approval for Wednesday.
+
+### Wednesday at 08:40 · structural/adapter.md#gate
+
+- Solomiia calls B. Hinges on the vehicle gate are being replaced. The point is open and requests two kits. Someone will meet them at the side gate by the pharmacy. No final approval or delivery is shown. Solomiia marks coffee for two on Taras’s sketch.
+- Anna trusts the zero → the call yields two → yesterday’s two would pass by luck and the same gate status admits three answers → Taras asks only about driving through → separate access from demand → Adapter translates known fields, the use case chooses the next step → try a second source, a renamed key, ticket availability, gauge zeros and map distances.
+- B in the example is the partner record before the call. X, Y and Z are synthetic. The side gate note remains on paper. The old map price is a café exercise.
 
 ## Session queue
 
