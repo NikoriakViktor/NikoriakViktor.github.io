@@ -157,7 +157,13 @@ The six kits are a paper exercise. No actual issue, reserve policy or warehouse 
 
 - Taras spills tea on B7’s label. Preview says VAN, reprint says SHELF. Anna wants to copy three lines → Solomiia mentions the log → Anna cannot prove she found every caller → one address stamp → centralise object creation → simple factory → train label and exact historical reprints. For a prefix alone, a dictionary suffices. B7 leaves before lunch ends.
 - In a partner’s exercise Anna tries to pass a function → no parameter → rewriting the job drops validation → three slips and the middle line → the inherited procedure asks the actual instance → Factory Method → reject blank IDs, then compare lab and museum. No partner deployment. Iryna’s five minutes belong to the café notebook. At 6 km the corrected times are 29 and 14 minutes.
-- Next question for Anna: what if two parts have to match, such as a label and a scanner’s code format? This remains a proposal.
+
+
+### Thursday · creational/abstract_factory.md#b7
+
+- B7 left on Wednesday. Solomiia writes on the back of a spare copy. Marta Petrivna asks about exchanging labels. North and South are exercise layouts, no deployment or missing goods.
+- Anna blames the reader → both components match their samples → changing either breaks its own warehouse’s check → keys and locks → choose the source convention once → Abstract Factory → test both directions, a symmetric address and an unknown source. Print and frame sizes, gauge units and Tuesday’s tea and map test the limits of the analogy.
+- Separate checks for the agreed printed sample and for the recovered address. Two mutually consistent errors can fool a round trip. Next lesson can explore assembling one object in steps (Builder).
 
 ## Session queue
 
