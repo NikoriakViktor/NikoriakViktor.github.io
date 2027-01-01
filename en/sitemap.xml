@@ -10,7 +10,7 @@
         <loc>https://nikoriak.dev/en/async-exam/</loc><lastmod>2026-12-31T13:26:56+02:00</lastmod>
       </url>
       <url>
-        <loc>https://nikoriak.dev/en/books/</loc><lastmod>2026-12-31T05:08:31+02:00</lastmod>
+        <loc>https://nikoriak.dev/en/books/</loc><lastmod>2027-01-01T09:48:12+02:00</lastmod>
       </url>
       <url>
         <loc>https://nikoriak.dev/en/briefing-exam/</loc><lastmod>2026-12-31T17:08:36+02:00</lastmod>
@@ -61,7 +61,22 @@
         <loc>https://nikoriak.dev/en/glossary/variable/</loc><lastmod>2026-12-31T05:02:23+02:00</lastmod>
       </url>
       <url>
-        <loc>https://nikoriak.dev/en/knowledge-map/</loc><lastmod>2026-12-31T17:08:36+02:00</lastmod>
+        <loc>https://nikoriak.dev/en/knowledge-map-architecture/</loc><lastmod>2027-01-01T09:48:12+02:00</lastmod>
+      </url>
+      <url>
+        <loc>https://nikoriak.dev/en/knowledge-map-data/</loc><lastmod>2027-01-01T09:48:12+02:00</lastmod>
+      </url>
+      <url>
+        <loc>https://nikoriak.dev/en/knowledge-map-django/</loc><lastmod>2027-01-01T09:48:12+02:00</lastmod>
+      </url>
+      <url>
+        <loc>https://nikoriak.dev/en/knowledge-map-fastapi/</loc><lastmod>2027-01-01T09:48:12+02:00</lastmod>
+      </url>
+      <url>
+        <loc>https://nikoriak.dev/en/knowledge-map-python/</loc><lastmod>2027-01-01T09:48:12+02:00</lastmod>
+      </url>
+      <url>
+        <loc>https://nikoriak.dev/en/knowledge-map/</loc><lastmod>2027-01-01T09:48:12+02:00</lastmod>
       </url>
       <url>
         <loc>https://nikoriak.dev/en/matplotlib-exam/</loc><lastmod>2026-12-31T14:24:10+02:00</lastmod>
@@ -76,7 +91,7 @@
         <loc>https://nikoriak.dev/en/projects/</loc><lastmod>2026-12-27T18:05:50Z</lastmod>
       </url>
       <url>
-        <loc>https://nikoriak.dev/en/python-practice/</loc><lastmod>2026-12-31T17:08:36+02:00</lastmod>
+        <loc>https://nikoriak.dev/en/python-practice/</loc><lastmod>2027-01-01T08:54:09+02:00</lastmod>
       </url>
       <url>
         <loc>https://nikoriak.dev/en/python-story/</loc><lastmod>2026-12-31T17:08:36+02:00</lastmod>

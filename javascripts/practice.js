@@ -38,7 +38,22 @@
     const stages = [...root.querySelectorAll('.km-stage')].map(stage => {
       const link = stage.querySelector('.km-read');
       const key = 'nikoriak.reading.v1/read/' + link.pathname.replace('/en/', '/').slice(1,-1);
-      const state = document.createElement('span');
+      const state = document.createElement('label');
+      const toggle = document.createElement('input');
+      toggle.type = 'checkbox';
+      toggle.setAttribute('aria-label', t('Прочитано · ', 'Read · ') + link.textContent);
+      const caption = document.createElement('span');
+      state.append(toggle, caption);
+      toggle.onchange = () => {
+        memory.set(key, toggle.checked);
+        if (persistent) {
+          try {
+            if (toggle.checked) localStorage.setItem(key, '1');
+            else localStorage.removeItem(key);
+          } catch { persistent = false; }
+        }
+        update();
+      };
       state.className = 'km-state';
       link.after(state);
       const tasks = [...stage.querySelectorAll('li[data-id]')].map(row => {
@@ -57,18 +72,21 @@
       const examStatus = document.createElement('span');
       examStatus.className = 'km-state';
       exam?.after(examStatus);
-      return {stage, link, key, state, tasks, exam, examStatus};
+      return {stage, link, key, toggle, caption, tasks, exam, examStatus};
 
     });
     function update() {
       if (!root.isConnected) return;
       let exams = 0, passed = 0;
       let first, chapters = 0, completed = 0, total = 0, finished = 0;
-      for (const {stage, link, key, state, tasks, exam, examStatus} of stages) {
-        let marked = false;
-        try { marked = localStorage.getItem(key) === '1'; }
-        catch { persistent = false; }
-        state.textContent = marked ? t('✓ Прочитано','✓ Read') : t('До читання','To read');
+      for (const {stage, link, key, toggle, caption, tasks, exam, examStatus} of stages) {
+        let marked = memory.get(key) || false;
+        if (persistent) {
+          try { marked = localStorage.getItem(key) === '1'; }
+          catch { persistent = false; }
+        }
+        toggle.checked = marked;
+        caption.textContent = marked ? t('✓ Прочитано','✓ Read') : t('До читання','To read');
         if (marked) chapters++;
         else first ||= link;
         let done = 0;
@@ -100,21 +118,34 @@
       bar.value = chapters + completed + passed;
       summary.querySelector('strong').textContent =
         t('Теми ', 'Topics ') + finished + '/' + stages.length +
-        t(' · Розділи ', ' · Chapters ') + chapters + '/' + stages.length +
-        t(' · Ноутбуки ', ' · Notebooks ') + completed + '/' + total + t(' · Іспити ', ' · Exams ') + passed + '/' + exams;
+        (total || exams ? t(' · Розділи ', ' · Chapters ') + chapters + '/' + stages.length : '') +
+        (total ? t(' · Ноутбуки ', ' · Notebooks ') + completed + '/' + total : '') +
+        (exams ? t(' · Іспити ', ' · Exams ') + passed + '/' + exams : '');
       next.textContent = first ? t('Далі → ', 'Next → ') + first.textContent :
-        t('Маршрут завершено! Повернутися до історії', 'Route complete! Return to the story');
-      next.href = first?.href || t('/python-story/', '/en/python-story/');
+        t('Маршрут завершено! Обрати іншу книгу', 'Route complete! Choose another book');
+      next.href = first?.href || t('/knowledge-map/', '/en/knowledge-map/');
       summary.querySelector('small').textContent = persistent ?
-        t('Позначай прочитане у книзі, а виконані ноутбуки тут або в каталозі. Обидві мови мають спільний прогрес у цьому браузері.',
-          'Mark chapters in the book and notebooks here or in the catalogue. Both languages share progress in this browser.') :
+        t('Позначай прочитані розділи на карті. Обидві мови мають спільний прогрес у цьому браузері.',
+          'Mark chapters as read on the map. Both languages share progress in this browser.') :
         t('Сховище недоступне. Позначки тимчасові.', 'Storage unavailable. Marks are temporary.');
       summary.hidden = false;
     }
     sync = update;
     update();
   }
+  function followOldMapLink() {
+    const id = location.hash.slice(1);
+    if (!id) return;
+    for (const card of document.querySelectorAll('#km-books a[data-anchors]')) {
+      if (card.dataset.anchors.split(' ').includes(id)) {
+        location.replace(card.href + location.hash);
+        return;
+      }
+    }
+  }
+  window.addEventListener('hashchange', followOldMapLink);
   function init() {
+    followOldMapLink();
     const map = document.getElementById('knowledge-map');
     if (map) return mountMap(map);
     const root = document.getElementById('practice-catalog');
