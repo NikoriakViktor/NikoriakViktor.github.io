@@ -37,26 +37,48 @@ Anna remains the protagonist. Maksym has come home from the front because he was
 
 Leave diagnosis, injury details, discharge date and relationship status open. Give Maksym room to close the laptop, decline a conversation, joke and ask for help. The filter reduces notifications. Recovery continues outside the software story.
 
-## Homecoming · proposed text awaiting merge
+## Homecoming · published opening and proposed continuation
 
-[News Hub #75](https://github.com/NikoriakViktor/news_hub/pull/75) · [Architecture #29](https://github.com/NikoriakViktor/python-architecture-patterns/pull/29)
+[News Hub #75 · merged](https://github.com/NikoriakViktor/news_hub/pull/75) · [Architecture #29](https://github.com/NikoriakViktor/python-architecture-patterns/pull/29)
 
 **Author decision.** Dmytro and Maksym are university friends. The scenes put their first meeting in first year. Dmytro created News Hub. Maksym already knows programming and is learning FastAPI.
 
 1. **Table seven.** Several days after his return Maksym arrives at opening for a ten o’clock breakfast. Anna resists offering him a desk at the charity. He makes room on the bench, remembers the five hundred loaves and interrupts her again. They plan breakfast at eight. Leave his recovery open.
 2. **Six and two.** Olena’s cabbage buns give Maksym a way to reply. In the evening he calls Dmytro, agrees to help with a shelf on Saturday and gets tutorial code. A single time fails for two readers. Olena keeps 08:00, Maksym chooses 18:00. Moving to 19:00 is an exercise. Anna asked to see the service and never subscribed. Dmytro has the drill, Maksym has the old disc.
-3. **Dispatch.** A few days later Anna catches a mismatch between the agent’s receipt and the courier app. She recognises Strategy. A month later Iryna confirms 102 UAH for five kilometres in the rain at night. Anna had calculated 108. The later 40 and 50% are sample figures.
-4. **Next scene, still open.** Maksym shows Anna the service. Test corrections to a headline using the sketch below. A future breakfast and Saturday’s visit are promises, not yet scenes.
+3. **One minute to eight.** [News Hub #76](https://github.com/NikoriakViktor/news_hub/pull/76). Anna has been inside since 07:30. Maksym arrived ten minutes early and waited outside. Two plates of syrnyky. As they leave he photographs the back of her receipt, Anna keeps the original. The bus is fictional.
+4. **Saturday.** See the scene at Olena’s and the Sunday invitation below.
+5. **Sunday.** Maksym brings the buns to Anna’s. See the two cinema plans below.
+6. **Dispatch.** A few days later Anna catches a mismatch between the agent’s receipt and the courier app. She recognises Strategy. A month later Iryna confirms 102 UAH for five kilometres in the rain at night. Anna had calculated 108. The later 40 and 50% are sample figures.
 
-## Maieutics · working sketch
+## Maieutics · the correction
 
-1. **Conviction.** Anna trusts the agent’s passing tests. “Two identical headlines. One is enough.”
-2. **Contradiction.** The first report says departure at nine. The correction says eight. The reader received only the first.
-3. **Aporia.** “Keep the first and he’ll be late. Send both every time and Maksym will mute the feed again. How did I even decide this was a repeat?” Pause. Give readers both texts before the hint.
-4. **Hint.** “What did you ask Solomiia to show you under the map?”
-5. **Discovery.** Anna lays the versions side by side and underlines the time. “Same event. What the person needs to do has changed.”
-6. **Name.** Separate event identity, message version and delivery policy. Ask whether a function suffices. Avoid forcing a GoF pattern.
-7. **Transfer.** Another outlet has a different headline and the same time. How can we establish event identity? What if the sources disagree?
+1. Conviction. Same headline and one surviving message look sufficient.
+2. Contradiction. Anna would arrive at 08:45 for a bus now leaving at 08:00.
+3. Aporia. The archived original arrives again. Both first and last are wrong. Pause before the hint.
+4. Hint. Maksym recalls the note under the map.
+5. Discovery. Anna asks whose clock the log uses. Revisions 1, 2, 1 identify the replay.
+6. Name. Event identity, source revision and delivery policy. Olena has seen 09:00. Maksym needs only 08:00. An early alert needs consent.
+7. Transfer. Another publisher gives no service ID. Compare sources before merging. On the tram Anna tests the empty-message case, then asks what the driver will see.
+
+## Saturday at Olena’s · while you’re still here
+
+1. Conviction. Anna promises a queued correction will survive a connection outage.
+2. Contradiction. Olena returns her imaginary ticket and switches off the trip alert. The paused sender resumes and delivers it anyway.
+3. Aporia. Anna fought to keep the correction and now wants delivery stopped. The job alone cannot tell her what Olena wants now.
+4. Hint. Olena moves Anna’s two buns beside Maksym’s six. Anna can change her mind while he’s still here.
+5. Discovery. Anna asks what the worker checks when collecting the job. The timetable keeps the correction even when the worker skips the alert.
+6. Name. Recheck the subscription before handoff. A separate decision function takes the job, current subscriptions and timetable. No promise of recalling an accepted message.
+7. Transfer. Olena signs up again for the same trip. The old job carries subscription ID 41, 42 is the new subscription ID. Then the timetable changes again. Test each case independently.
+
+**Continuity.** The shelf is level. Olena chooses for herself. This is a simulation for the following Saturday, the eight o’clock edition remains separate. No production bot changes. Dmytro sketches boxes on the shelf instructions. Maksym carries both bags and walks Anna home. She has invited him over on Sunday. He accepts.
+
+## Sunday at Anna’s · until the credits roll
+
+- Sunday morning in News Hub. Maksym asks Dmytro about warming the buns. The visit itself is in Architecture, between the two bags and the fourth tariff.
+- Both buns arrive. Anna shares one. Maksym chooses to close the drawer. The cupboard hinge stays as it was. Anna brings up the kiss she wanted yesterday. He asks about today. She nods and initiates the second kiss. Leave their relationship label open.
+- They pause a mystery 23 minutes in. The spoon belonged to a different old voice message, separate from the eight-second film club question. He asks her to lie beside him. The missing sock is under the sofa. His difficulty with unstructured time continues. Keep this interlude free of lessons.
+- **Monday.** He bought one ticket to restored footage of Lviv. Anna asks him to look for their street. Whether he goes and what he sees are open.
+- **Friday.** Two seats together in row seven for the same mystery. They explicitly call it a date. He may leave early and wait at the bakery opposite. She may stay for the ending. Neither outcome is fixed. Don’t treat staying through the credits as a test of recovery.
 
 ## Session queue
 
@@ -72,4 +94,4 @@ Start by checking current main and open PRs, then read the scenes on either side
 
 ### Log
 
-- 2027-01-01 · audit and first two sessions. Check both merges before ticking the boxes.
+- 2027-01-01 · audit and first two sessions. The opening scenes have merged. Check the breakfast PRs before closing the continuation.
