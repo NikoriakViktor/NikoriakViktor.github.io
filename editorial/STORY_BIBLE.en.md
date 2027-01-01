@@ -102,6 +102,12 @@ Maksym bought the frame, still empty on Thursday evening. Friday dinner at his p
 - They catch the tram. A station plan goes on the paper bag. They acknowledge being together. Maksym counts from Sunday’s kiss, Anna from Saturday’s invitation. Neither calls this a first date retroactively.
 - **Open promise.** Next Friday Anna chooses the film. No medical conclusion or new living arrangement follows from the date.
 
+## After the date · a paid review
+
+- Saturday. Dmytro offers Maksym his first paid assignment since coming home. They agree on one review on Monday, 09:00–12:00. No standing commitment or admin page. His fee stays private. He may show Anna the fictional example.
+- Monday. Anna asks for a counterexample to the agent’s passing test. Previewing a current job triggers delivery in the simulation. Anna proposes copying the rule. Maksym recalls order 73. She cannot safely run the worker or keep two rules in sync. The station plan on the bakery bag helps her separate facts from storage. She states a port, he supplies an adapter. Transfer the exercise to a changed revision.
+- 11:52. Maksym sends his review, declines Tuesday and offers Wednesday at nine to examine how jobs are claimed. Dmytro has yet to confirm. No real messages, deployment or payment confirmed. Anna still chooses Friday’s film.
+
 ## Session queue
 
 - [ ] **01 · news_hub.** Frame the present day after Dmytro’s story. Resolve Maksym’s role, access and schedule. Keep his return out of the 2022 origin scene.
