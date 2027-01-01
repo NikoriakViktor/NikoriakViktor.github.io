@@ -163,7 +163,13 @@ The six kits are a paper exercise. No actual issue, reserve policy or warehouse 
 
 - B7 left on Wednesday. Solomiia writes on the back of a spare copy. Marta Petrivna asks about exchanging labels. North and South are exercise layouts, no deployment or missing goods.
 - Anna blames the reader → both components match their samples → changing either breaks its own warehouse’s check → keys and locks → choose the source convention once → Abstract Factory → test both directions, a symmetric address and an unknown source. Print and frame sizes, gauge units and Tuesday’s tea and map test the limits of the analogy.
-- Separate checks for the agreed printed sample and for the recovered address. Two mutually consistent errors can fool a round trip. Next lesson can explore assembling one object in steps (Builder).
+- Separate checks for the agreed printed sample and for the recovered address. Two mutually consistent errors can fool a round trip.
+
+### Friday after the label exercise · creational/builder.md#route
+
+- Marta Petrivna runs a paper exercise before Taras leaves. Six kits, stops A and B. No real load or delivery is confirmed. Solomiia brings out her project defence notes.
+- Validate all six immediately → four cannot be saved → disabling validation lets Taras leave with an incomplete sheet → notes versus the slide → keep a draft and issue an independent sheet → Builder → revise 4+2 to 3+3, then try a map, photo book and cinema ticket.
+- A new route does not replace the sheet already in the driver’s pocket. Maksym suggests a programme of five short films. Anna accepts. Whether they attend or stay is open. The old café order belongs to the teaching example.
 
 ## Session queue
 
