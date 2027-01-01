@@ -70,8 +70,14 @@ nav:
       - "Основи Python · карта": knowledge-map-python.md
       - "Аналіз даних і візуалізація · карта": knowledge-map-data.md
       - "Django · карта": knowledge-map-django.md
+      - "Django · практика": django-practice.md
+      - "Django · іспит": django-exam.md
       - "FastAPI · карта": knowledge-map-fastapi.md
+      - "FastAPI · практика": fastapi-practice.md
+      - "FastAPI · іспит": fastapi-exam.md
       - "Архітектура та патерни Python · карта": knowledge-map-architecture.md
+      - "Архітектура Python · практика": architecture-practice.md
+      - "Архітектура Python · іспит": architecture-exam.md
       - Іспит з основ Python: shift-exam.md
       - Іспит із функцій: delivery-exam.md
       - Іспит із файлів і винятків: report-exam.md

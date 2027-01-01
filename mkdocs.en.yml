@@ -44,8 +44,14 @@ nav:
       - "Python Fundamentals · map": knowledge-map-python.md
       - "Data Science and Visualization · map": knowledge-map-data.md
       - "Django · map": knowledge-map-django.md
+      - "Django · practice": django-practice.md
+      - "Django · exam": django-exam.md
       - "FastAPI · map": knowledge-map-fastapi.md
+      - "FastAPI · practice": fastapi-practice.md
+      - "FastAPI · exam": fastapi-exam.md
       - "Python Architecture and Patterns · map": knowledge-map-architecture.md
+      - "Python Architecture · practice": architecture-practice.md
+      - "Python Architecture · exam": architecture-exam.md
       - Python basics exam: shift-exam.md
       - Functions exam: delivery-exam.md
       - Files and exceptions exam: report-exam.md
