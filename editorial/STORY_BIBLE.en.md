@@ -133,6 +133,15 @@ Maksym bought the frame, still empty on Thursday evening. Friday dinner at his p
 - Anna tells him about following a stranger to the market while Maksym was at the front. The familiar gesture was a thumb under a watch strap. The stranger needed a key cut. Keep the blue kiosk and yellow key in the memory.
 - By the pharmacy she sees the smile and walks towards him, leaving her phone in her bag. She keeps the posed photo. No new arrangements for Sunday. Monday’s crate pickup is still pending.
 
+### Sunday after the walk · sunday.md
+
+- Maksym brings bread and eggs to Anna’s. He fears she is still waiting for his former self and quietly giving up her own plans. Anna admits she misses spontaneous trips. They imagine a train to Stryi. No tickets bought. The snow is a shared memory. Anna goes to the exhibition with Solomiia as planned. No diagnosis or promise of recovery.
+
+### Monday at Bread Basket · Observer → CQRS
+
+- The bakery collects the crates at ten. The driver is unnamed. Quantities in the exercise are fictional. Anna starts with Thursday’s fixed handlers → a temporary listener → moving the list leaves the same problem → lunch sheet → change membership independently → Observer → unsubscribe a display, keep the count check and transfer to a river gauge.
+- Editable totals → different requests yield 90 → adding a count still loses identity → where does Marta Petrivna sign? → separate overview and specific decision → CQRS → approve C only and try a repeat, then consider a daily mean. A–D are exercises, not charity payments. Iryna appears in old café material only.
+
 ## Session queue
 
 - [ ] **01 · news_hub.** Frame the present day after Dmytro’s story. Resolve Maksym’s role, access and schedule. Keep his return out of the 2022 origin scene.
