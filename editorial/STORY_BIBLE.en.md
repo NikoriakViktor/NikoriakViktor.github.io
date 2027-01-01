@@ -181,7 +181,13 @@ The six kits are a paper exercise. No actual issue, reserve policy or warehouse 
 
 - On Friday Anna and Maksym watched two of the five shorts. Anna suggested leaving to talk about the second. On Monday Maksym sends two views of a bench to continue their argument. The second photo is taken sitting down. No conclusion about his recovery.
 - At Bread Basket Anna wants one rule for the screen and printout → the regular test sees five instead of six → two identical calls need a history to explain them → Solomiia tares the kitchen scales → the reserve survives the test → Singleton, hidden dependency and shared mutable state → pass a policy explicitly, reverse the tests and transfer to printer, rainfall maps and ticket sales.
-- Both reserve settings are exercises. No kits were issued. The café rates are from an old example. Next possible lesson: compare all five creational patterns on one task.
+- Both reserve settings are exercises. No kits were issued. The café rates are from an old example.
+
+### Tuesday after Singleton · creational/comparison.md#repeat
+
+- Marta Petrivna needs a call sheet for Wednesday. In the exercise B precedes A because of the gate. Tuesday’s two and four kits and signature are illustrative. Solomiia only pretends to dial. Whether B or just its gate is closed remains unresolved.
+- Anna would keep all five proposals → three green checks conceal prefilled answers → a full copy invents consent, a blank sheet loses order → Taras covers the quantities with a ruler, Solomiia points at the signature → copy the ordered stops only → selective Prototype in one function → reverse the order, test zero versus unknown, reconsider Builder for a final route.
+- No global current sheet, inherited print process or family of labels is required. No delivery or approval for Wednesday. Next possible topic: structural patterns.
 
 ## Session queue
 
