@@ -106,7 +106,14 @@ Maksym bought the frame, still empty on Thursday evening. Friday dinner at his p
 
 - Saturday. Dmytro offers Maksym his first paid assignment since coming home. They agree on one review on Monday, 09:00–12:00. No standing commitment or admin page. His fee stays private. He may show Anna the fictional example.
 - Monday. Anna asks for a counterexample to the agent’s passing test. Previewing a current job triggers delivery in the simulation. Anna proposes copying the rule. Maksym recalls order 73. She cannot safely run the worker or keep two rules in sync. The station plan on the bakery bag helps her separate facts from storage. She states a port, he supplies an adapter. Transfer the exercise to a changed revision.
-- 11:52. Maksym sends his review, declines Tuesday and offers Wednesday at nine to examine how jobs are claimed. Dmytro has yet to confirm. No real messages, deployment or payment confirmed. Anna still chooses Friday’s film.
+- 11:52. Maksym sends his review, declines Tuesday and offers Wednesday at nine to examine how jobs are claimed. Dmytro agrees that afternoon. No real messages, deployment or payment confirmed. Anna still chooses Friday’s film.
+
+### Wednesday at nine · News Hub #two-workers → Unit of Work #olena
+
+- Maksym takes Tuesday off. On Wednesday Dmytro brings buns to Maksym’s kitchen. Olena sees a screenshot of a test inbox and wonders which bus to take. The practice queue is separate from the morning digest. No live delivery.
+- Dmytro trusts a check → two workers see “ready” → even ten checks leave a gap → the poppy seed bun → claim in one step → atomic conditional update → test rollback and retry with SQLite.
+- A transaction can cover the claim and the outbox entry. A lost acknowledgement still requires an idempotent receiver. Next question for Anna at the charity: what if a newer correction arrives before dispatch?
+- Maksym stops work at noon and asks his university friend to stay for borshch.
 
 ## Session queue
 
