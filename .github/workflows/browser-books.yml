@@ -1,5 +1,6 @@
 name: Browser tests for book exercises
 on:
+  workflow_dispatch:
   pull_request:
     paths:
       - 'docs/**-practice.md'
@@ -58,3 +59,19 @@ jobs:
         run: |
           pip install playwright==1.51.0
           python tools/browser_books.py
+
+  published:
+    if: github.event_name == 'workflow_dispatch' || github.head_ref == 'books/django-fastapi-architecture-practice'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check published pages on nikoriak.dev
+        run: |
+          pip install playwright==1.51.0
+          python tools/browser_books.py --published
