@@ -61,7 +61,7 @@ jobs:
           python tools/browser_books.py
 
   published:
-    if: github.event_name == 'workflow_dispatch' || github.event.pull_request.number == 44
+    if: github.event_name == 'workflow_dispatch' || github.head_ref == 'books/django-fastapi-architecture-practice'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
