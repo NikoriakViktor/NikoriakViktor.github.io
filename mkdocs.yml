@@ -67,6 +67,11 @@ nav:
       - Історія та герої: python-story.md
       - Практичні ноутбуки: python-practice.md
       - Карта знань: knowledge-map.md
+      - "Основи Python · карта": knowledge-map-python.md
+      - "Аналіз даних і візуалізація · карта": knowledge-map-data.md
+      - "Django · карта": knowledge-map-django.md
+      - "FastAPI · карта": knowledge-map-fastapi.md
+      - "Архітектура та патерни Python · карта": knowledge-map-architecture.md
       - Іспит з основ Python: shift-exam.md
       - Іспит із функцій: delivery-exam.md
       - Іспит із файлів і винятків: report-exam.md

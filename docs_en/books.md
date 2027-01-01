@@ -22,7 +22,7 @@ hide:
       </a>
       <p class="m-0 font-sans text-xs font-semibold text-ink-soft">Python Fundamentals<br><span lang="uk">Основи Python</span></p>
       <p class="m-0 mt-1 mb-3 font-sans text-sm leading-relaxed text-ink">From the first program to classes, algorithms and concurrency. Every chapter is a Jupyter notebook that opens in Colab.</p>
-      <p class="m-0 mt-auto flex flex-wrap items-center gap-4 font-sans text-xs font-bold"><a class="rounded-full px-4 py-1.5 text-white no-underline hover:opacity-90" style="background:#2f6df0" href="/python-fundamentals/en/">Read</a><a class="text-ink-soft no-underline hover:underline" href="/python-fundamentals/">Ukrainian</a><a class="text-ink-soft no-underline hover:underline" href="https://github.com/NikoriakViktor/python-fundamentals">GitHub</a></p>
+      <p class="m-0 mt-auto flex flex-wrap items-center gap-4 font-sans text-xs font-bold"><a class="rounded-full px-4 py-1.5 text-white no-underline hover:opacity-90" style="background:#2f6df0" href="/python-fundamentals/en/">Read</a><a class="text-ink-soft no-underline hover:underline" href="/python-fundamentals/">Ukrainian</a><a class="text-ink-soft no-underline hover:underline" href="https://github.com/NikoriakViktor/python-fundamentals">GitHub</a><a href="/en/knowledge-map-python/">Knowledge map</a></p>
     </article>
     <article class="flex flex-col items-start">
       <a href="/notes_chat_app/en/" class="book-cover relative mb-5 flex aspect-[3/4] w-full max-w-[15rem] flex-col justify-between overflow-hidden rounded-r-lg rounded-l-sm p-5 pl-7 text-white no-underline" style="background:linear-gradient(160deg,#1f9457,#0d5c38)">
@@ -32,7 +32,7 @@ hide:
       </a>
       <p class="m-0 font-sans text-xs font-semibold text-ink-soft">Notes Chat App — Django book<br><span lang="uk">Notes Chat App — книга Django</span></p>
       <p class="m-0 mt-1 mb-3 font-sans text-sm leading-relaxed text-ink">A notes app with group chat, from HTTP to production: ORM, forms, services, REST API, WebSocket, Celery, Docker.</p>
-      <p class="m-0 mt-auto flex flex-wrap items-center gap-4 font-sans text-xs font-bold"><a class="rounded-full px-4 py-1.5 text-white no-underline hover:opacity-90" style="background:#1f9457" href="/notes_chat_app/en/">Read</a><a class="text-ink-soft no-underline hover:underline" href="/notes_chat_app/">Ukrainian</a><a class="text-ink-soft no-underline hover:underline" href="https://github.com/NikoriakViktor/notes_chat_app">GitHub</a></p>
+      <p class="m-0 mt-auto flex flex-wrap items-center gap-4 font-sans text-xs font-bold"><a class="rounded-full px-4 py-1.5 text-white no-underline hover:opacity-90" style="background:#1f9457" href="/notes_chat_app/en/">Read</a><a class="text-ink-soft no-underline hover:underline" href="/notes_chat_app/">Ukrainian</a><a class="text-ink-soft no-underline hover:underline" href="https://github.com/NikoriakViktor/notes_chat_app">GitHub</a><a href="/en/knowledge-map-django/">Knowledge map</a></p>
     </article>
     <article class="flex flex-col items-start">
       <a href="/news_hub/en/" class="book-cover relative mb-5 flex aspect-[3/4] w-full max-w-[15rem] flex-col justify-between overflow-hidden rounded-r-lg rounded-l-sm p-5 pl-7 text-white no-underline" style="background:linear-gradient(160deg,#6157d6,#3b2fa8)">
@@ -42,7 +42,7 @@ hide:
       </a>
       <p class="m-0 font-sans text-xs font-semibold text-ink-soft">News Hub — a FastAPI book<br><span lang="uk">News Hub — книга про FastAPI</span></p>
       <p class="m-0 mt-1 mb-3 font-sans text-sm leading-relaxed text-ink">A news aggregator in 12 steps: Pydantic, async SQLAlchemy, Redis, tests, LLMs, security, Compose and CI/CD.</p>
-      <p class="m-0 mt-auto flex flex-wrap items-center gap-4 font-sans text-xs font-bold"><a class="rounded-full px-4 py-1.5 text-white no-underline hover:opacity-90" style="background:#6157d6" href="/news_hub/en/">Read</a><a class="text-ink-soft no-underline hover:underline" href="/news_hub/">Ukrainian</a><a class="text-ink-soft no-underline hover:underline" href="https://github.com/NikoriakViktor/news_hub">GitHub</a></p>
+      <p class="m-0 mt-auto flex flex-wrap items-center gap-4 font-sans text-xs font-bold"><a class="rounded-full px-4 py-1.5 text-white no-underline hover:opacity-90" style="background:#6157d6" href="/news_hub/en/">Read</a><a class="text-ink-soft no-underline hover:underline" href="/news_hub/">Ukrainian</a><a class="text-ink-soft no-underline hover:underline" href="https://github.com/NikoriakViktor/news_hub">GitHub</a><a href="/en/knowledge-map-fastapi/">Knowledge map</a></p>
     </article>
     <article class="flex flex-col items-start">
       <a href="/data-science-visualization/en/" class="book-cover relative mb-5 flex aspect-[3/4] w-full max-w-[15rem] flex-col justify-between overflow-hidden rounded-r-lg rounded-l-sm p-5 pl-7 text-white no-underline" style="background:linear-gradient(160deg,#c98a26,#8a540f)">
@@ -52,7 +52,7 @@ hide:
       </a>
       <p class="m-0 font-sans text-xs font-semibold text-ink-soft">Data Science and Visualization: from pandas to a Dash dashboard<br><span lang="uk">Data Science і візуалізація: від pandas до дашборда на Dash</span></p>
       <p class="m-0 mt-1 mb-3 font-sans text-sm leading-relaxed text-ink">Open data about Ukraine: Pandas, Matplotlib, Seaborn, Plotly, DuckDB, Streamlit and Dash.</p>
-      <p class="m-0 mt-auto flex flex-wrap items-center gap-4 font-sans text-xs font-bold"><a class="rounded-full px-4 py-1.5 text-white no-underline hover:opacity-90" style="background:#c98a26" href="/data-science-visualization/en/">Read</a><a class="text-ink-soft no-underline hover:underline" href="/data-science-visualization/">Ukrainian</a><a class="text-ink-soft no-underline hover:underline" href="https://github.com/NikoriakViktor/data-science-visualization">GitHub</a></p>
+      <p class="m-0 mt-auto flex flex-wrap items-center gap-4 font-sans text-xs font-bold"><a class="rounded-full px-4 py-1.5 text-white no-underline hover:opacity-90" style="background:#c98a26" href="/data-science-visualization/en/">Read</a><a class="text-ink-soft no-underline hover:underline" href="/data-science-visualization/">Ukrainian</a><a class="text-ink-soft no-underline hover:underline" href="https://github.com/NikoriakViktor/data-science-visualization">GitHub</a><a href="/en/knowledge-map-data/">Knowledge map</a></p>
     </article>
     <article class="flex flex-col items-start">
       <a href="/python-architecture-patterns/en/" class="book-cover relative mb-5 flex aspect-[3/4] w-full max-w-[15rem] flex-col justify-between overflow-hidden rounded-r-lg rounded-l-sm p-5 pl-7 text-white no-underline" style="background:linear-gradient(160deg,#c2414f,#7a1f35)">
@@ -62,7 +62,7 @@ hide:
       </a>
       <p class="m-0 font-sans text-xs font-semibold text-ink-soft">Architecture and Patterns in Python<br><span lang="uk">Архітектура і патерни на Python</span></p>
       <p class="m-0 mt-1 mb-3 font-sans text-sm leading-relaxed text-ink">One delivery service from a tangled function to clear layers: clean architecture, SOLID, UML, the 23 GoF patterns and refactoring.</p>
-      <p class="m-0 mt-auto flex flex-wrap items-center gap-4 font-sans text-xs font-bold"><a class="rounded-full px-4 py-1.5 text-white no-underline hover:opacity-90" style="background:#b23a48" href="/python-architecture-patterns/en/">Read</a><a class="text-ink-soft no-underline hover:underline" href="/python-architecture-patterns/">Ukrainian</a><a class="text-ink-soft no-underline hover:underline" href="https://github.com/NikoriakViktor/python-architecture-patterns">GitHub</a></p>
+      <p class="m-0 mt-auto flex flex-wrap items-center gap-4 font-sans text-xs font-bold"><a class="rounded-full px-4 py-1.5 text-white no-underline hover:opacity-90" style="background:#b23a48" href="/python-architecture-patterns/en/">Read</a><a class="text-ink-soft no-underline hover:underline" href="/python-architecture-patterns/">Ukrainian</a><a class="text-ink-soft no-underline hover:underline" href="https://github.com/NikoriakViktor/python-architecture-patterns">GitHub</a><a href="/en/knowledge-map-architecture/">Knowledge map</a></p>
     </article>
   </div>
 </section>
