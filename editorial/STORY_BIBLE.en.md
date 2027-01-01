@@ -153,6 +153,12 @@ Anna already knows the vocabulary. She has to find the boundaries herself. Each 
 
 The six kits are a paper exercise. No actual issue, reserve policy or warehouse measurement is confirmed. The seven-step structure applies to this chapter only.
 
+### Wednesday after the four decisions · creational/index.md#labels → factory_method.md#partner
+
+- Taras spills tea on B7’s label. Preview says VAN, reprint says SHELF. Anna wants to copy three lines → Solomiia mentions the log → Anna cannot prove she found every caller → one address stamp → centralise object creation → simple factory → train label and exact historical reprints. For a prefix alone, a dictionary suffices. B7 leaves before lunch ends.
+- In a partner’s exercise Anna tries to pass a function → no parameter → rewriting the job drops validation → three slips and the middle line → the inherited procedure asks the actual instance → Factory Method → reject blank IDs, then compare lab and museum. No partner deployment. Iryna’s five minutes belong to the café notebook. At 6 km the corrected times are 29 and 14 minutes.
+- Next question for Anna: what if two parts have to match, such as a label and a scanner’s code format? This remains a proposal.
+
 ## Session queue
 
 - [ ] **01 · news_hub.** Frame the present day after Dmytro’s story. Resolve Maksym’s role, access and schedule. Keep his return out of the 2022 origin scene.
