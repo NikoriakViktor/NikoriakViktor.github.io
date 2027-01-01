@@ -12,7 +12,7 @@ Editorial handoff with spoilers. **On the page** means that the audit links to a
 2. On Friday Solomiia calls from the next room. Her note says there was bread at 07:10 and none at 10:00. Anna stops writing halfway through “Keep the last…”. That evening Maksym asks for a long voice message. The pandas opening continues the same sentence. On Monday Solomiia brings her notebook. She was already taking calls before that meeting.
 3. Anna becomes a mentor who can still make mistakes. Solomiia goes from asking where her words went to deliberately leaving Dnipro’s August price blank. Today’s quote of UAH 30.50 per 600 g goes in the call log. Five hundred loaves would cost UAH 15,250, leaving UAH 3. The bulk price needs confirmation. Marta Petrivna hands her the phone. Anna closes her notebook.
 4. Taras asks Solomiia out. Saturday coffee at 11, he promised to arrive at 10:30, she aims for 10:25. The sugar packet and the address on the receipt carry history. That evening table seven is taken. Anna sits by the window. Maksym calls, interrupts and apologises. “Do it again, please” closes their conversation. They have yet to meet in person again.
-5. In Architecture, Anna and Maksym work together again on Smachno + Taxi. Iryna asks for a fourth tariff, then a month later for a night surcharge applicable to any tariff. The return that connects the books still needs a scene.
+5. In Architecture, Anna is a data analyst at Bread Basket and Solomiia works alongside her. Marta Petrivna sets the charity’s requirements and approves expenses. Ihor represents the delivery partner. Iryna owns the café. Earlier Smachno examples are teaching material. Maksym works with Dmytro on News Hub.
 
 **Dmytro.** Django in 2021. Scattered notes → shopping with his mother Olena → chat, reminders and permissions → his friend Taras asks for JSON for a mobile app. In late 2021 Dmytro learns FastAPI through the familiar notes. By February 2022 he has a plan for an aggregator. After 24 February the need changes. Dmytro wants fewer repeats at a time he chooses. Olena is the first user of the filter. At the end of the cloud tutorial her regular feed stays on the server. Taras gets a separate temporary copy.
 
@@ -50,9 +50,9 @@ Leave diagnosis, injury details, discharge date and relationship status open. Gi
 5. **Sunday.** Maksym brings the buns to Anna’s. See the two cinema plans below.
 6. **Monday.** Maksym goes to a matinée alone. See the film and photograph notes below.
 7. **Tuesday at Bread Basket.** Solomiia helps Anna see two rules behind one price.
-8. **Wednesday.** Daytime rain, order 73, five kilometres. Iryna confirms the entire delivery charge goes to this driver. The driver accepted at 90 UAH but saw 60 on completion. Payroll caught it before payment. Anna checks the acceptance log with Ihor and the corrected pay sheet. No claim of payment or a deployed fix. Keep the 132 UAH Thursday estimate for dry conditions separate.
-9. **Thursday.** Both dry trips cost 132 UAH together (72 + 60). Rain starts after the vans return. Iryna wants a currency label and a preview. The 360 example is independent of driver order 73. A voucher and a café-paid delivery both show zero but need different text.
-10. **One month later.** Iryna confirms 102 for the combined night and rain case. Anna had 108. The later 40 and 50% are teaching figures.
+8. **Wednesday.** Marta Petrivna asks Anna to reconcile order 73. Solomiia checks the agreement. The carrier corrects 60 to 90 UAH before payment. The charity approves the expense. No actual payment or deployment is confirmed.
+9. **Thursday.** The two dry trips cost UAH 132 together. Marta Petrivna asks for a preview of the charity’s SMS to community coordinators. A zero can mean the charity paid or a voucher was used. Solomiia reviews Anna’s reasoning.
+10. **One month later.** Marta Petrivna checks the agreement and confirms 102 for the combined night and rain case. Anna had 108. The later 40 and 50% are teaching figures.
 
 **Wednesday’s dialogue.** Passing tests → conflicting views → Anna cannot prove there is no fourth calculation → Maksym recalls order 42 → Anna separates rate selection from the agreed amount → Strategy at confirmation and separate reasons to change (SRP, OCP) → change the rate and reprint the old receipt. Maksym would have missed the call. He plans to buy a frame for the kitchen and save the nail for Friday. Whether he bought it remains open.
 
@@ -91,7 +91,7 @@ Leave diagnosis, injury details, discharge date and relationship status open. Gi
 
 ## Thursday · Anna’s review
 
-Shared wording seems worth the whole design → no order exists for the preview → Anna fears copying text if she drops the service → Maksym asks about the napkin → Anna tries two amounts and asks Iryna who pays → she rejects the fake channel and separates rendering from sending → test ten previews, one confirmation and a chat button. Use all five SOLID principles as questions. The example sends no real messages.
+Shared wording seems worth the whole design → no order exists for the preview → Anna fears copying text if she drops the service → Maksym asks about the napkin → Anna tries two amounts and asks Marta Petrivna who pays → she rejects the fake channel and separates rendering from sending → test ten previews, one confirmation and a chat button. Use all five SOLID principles as questions. The example sends no real messages.
 
 Maksym bought the frame, still empty on Thursday evening. Friday dinner at his place at 17:30 before the film. He bought a whole lemon.
 
