@@ -112,8 +112,14 @@ Maksym bought the frame, still empty on Thursday evening. Friday dinner at his p
 
 - Maksym takes Tuesday off. On Wednesday Dmytro brings buns to Maksym’s kitchen. Olena sees a screenshot of a test inbox and wonders which bus to take. The practice queue is separate from the morning digest. No live delivery.
 - Dmytro trusts a check → two workers see “ready” → even ten checks leave a gap → the poppy seed bun → claim in one step → atomic conditional update → test rollback and retry with SQLite.
-- A transaction can cover the claim and the outbox entry. A lost acknowledgement still requires an idempotent receiver. Next question for Anna at the charity: what if a newer correction arrives before dispatch?
+- A transaction can cover the claim and the outbox entry. A lost acknowledgement still requires an idempotent receiver. Question for Anna at the charity: what if a newer correction arrives before dispatch?
 - Maksym stops work at noon and asks his university friend to stay for borshch.
+
+### Thursday at Bread Basket · domain_events.md#correction
+
+- The carrier moves the bread pickup from 10:00 to 11:00 at 09:04 and to noon at 09:37. Solomiia tells Taras eleven at 09:15. Anna reaches him by phone after the connection returns at ten. Only the replay uses a test inbox. Marta Petrivna needs the history for a review with the carrier.
+- Anna trusts the agent’s latest-only filter → Solomiia cannot justify her answer → restoring the entry sends both times, deleting it loses the evidence → folder and noticeboard → Anna separates what happened from what to do → domain event, command and handlers → replay 3, 2, 3 and check both history and inbox.
+- Friday morning Anna wants to learn Solomiia’s way of recording calls. Anna still owes Maksym a film choice. Iryna belongs to the old café exercise.
 
 ## Session queue
 
