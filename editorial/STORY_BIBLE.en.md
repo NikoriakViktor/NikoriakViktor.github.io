@@ -45,8 +45,9 @@ Leave diagnosis, injury details, discharge date and relationship status open. Gi
 
 1. **Table seven.** Several days after his return Maksym arrives at opening for a ten o’clock breakfast. Anna resists offering him a desk at the charity. He makes room on the bench, remembers the five hundred loaves and interrupts her again. They plan breakfast at eight. Leave his recovery open.
 2. **Six and two.** Olena’s cabbage buns give Maksym a way to reply. In the evening he calls Dmytro, agrees to help with a shelf on Saturday and gets tutorial code. A single time fails for two readers. Olena keeps 08:00, Maksym chooses 18:00. Moving to 19:00 is an exercise. Anna asked to see the service and never subscribed. Dmytro has the drill, Maksym has the old disc.
-3. **One minute to eight.** [News Hub #76](https://github.com/NikoriakViktor/news_hub/pull/76). Anna has been inside since 07:30. Maksym arrived ten minutes early and waited outside. Two plates of syrnyky. As they leave he photographs the back of her receipt, Anna keeps the original. The Saturday visit to Olena is still ahead. The bus is fictional.
-4. **Dispatch.** A few days later Anna catches a mismatch between the agent’s receipt and the courier app. She recognises Strategy. A month later Iryna confirms 102 UAH for five kilometres in the rain at night. Anna had calculated 108. The later 40 and 50% are sample figures.
+3. **One minute to eight.** [News Hub #76](https://github.com/NikoriakViktor/news_hub/pull/76). Anna has been inside since 07:30. Maksym arrived ten minutes early and waited outside. Two plates of syrnyky. As they leave he photographs the back of her receipt, Anna keeps the original. The bus is fictional.
+4. **Saturday.** See the scene at Olena’s and the Sunday invitation below.
+5. **Dispatch.** A few days later Anna catches a mismatch between the agent’s receipt and the courier app. She recognises Strategy. A month later Iryna confirms 102 UAH for five kilometres in the rain at night. Anna had calculated 108. The later 40 and 50% are sample figures.
 
 ## Maieutics · the correction
 
@@ -58,7 +59,17 @@ Leave diagnosis, injury details, discharge date and relationship status open. Gi
 6. Name. Event identity, source revision and delivery policy. Olena has seen 09:00. Maksym needs only 08:00. An early alert needs consent.
 7. Transfer. Another publisher gives no service ID. Compare sources before merging. On the tram Anna tests the empty-message case, then asks what the driver will see.
 
-**Next promise.** Saturday, the shelf and Olena’s buns. Give Olena a chance to decide when she wants corrections. No live subscription was changed.
+## Saturday at Olena’s · while you’re still here
+
+1. Conviction. Anna promises a queued correction will survive a connection outage.
+2. Contradiction. Olena returns her imaginary ticket and switches off the trip alert. The paused sender resumes and delivers it anyway.
+3. Aporia. Anna fought to keep the correction and now wants delivery stopped. The job alone cannot tell her what Olena wants now.
+4. Hint. Olena moves Anna’s two buns beside Maksym’s six. Anna can change her mind while he’s still here.
+5. Discovery. Anna asks what the worker checks when collecting the job. The timetable keeps the correction even when the worker skips the alert.
+6. Name. Recheck the subscription before handoff. A separate decision function takes the job, current subscriptions and timetable. No promise of recalling an accepted message.
+7. Transfer. Olena signs up again for the same trip. The old job carries subscription ID 41, 42 is the new subscription ID. Then the timetable changes again. Test each case independently.
+
+**Continuity.** The shelf is level. Olena chooses for herself. This is a simulation for the following Saturday, the eight o’clock edition remains separate. No production bot changes. Dmytro sketches boxes on the shelf instructions. Maksym carries both bags and walks Anna home. She has invited him over on Sunday. The invitation is accepted, the visit is unwritten. Keep the meeting ordinary and let Maksym make his own plans.
 
 ## Session queue
 
