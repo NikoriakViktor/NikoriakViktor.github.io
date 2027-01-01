@@ -195,6 +195,12 @@ The six kits are a paper exercise. No actual issue, reserve policy or warehouse 
 - Anna trusts the zero → the call yields two → yesterday’s two would pass by luck and the same gate status admits three answers → Taras asks only about driving through → separate access from demand → Adapter translates known fields, the use case chooses the next step → try a second source, a renamed key, ticket availability, gauge zeros and map distances.
 - B in the example is the partner record before the call. X, Y and Z are synthetic. The side gate note remains on paper. The old map price is a café exercise.
 
+### Thursday · structural/bridge.md#gate-notices
+
+- Solomiia keeps two cardboard sleeves from coffee with Taras. He drew the side gate on one. She asks him to show her the café again on Friday even though she knows the way. The Friday meeting remains open.
+- Anna trusts a class per pair → chat and paper disagree → organising by rows scatters column changes and vice versa → read the same directions aloud and text them → slide the two strips independently → Bridge via composition → add the board and quantity, check nine combinations and try a photo studio, a basin map and a one-off note.
+- The demo uses three internal preview channels only. The time is fictional, nothing is sent. The corridor board is a separate permissions question. No new approval or delivery is implied.
+
 ## Session queue
 
 - [ ] **01 · news_hub.** Frame the present day after Dmytro’s story. Resolve Maksym’s role, access and schedule. Keep his return out of the 2022 origin scene.
