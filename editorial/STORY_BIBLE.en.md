@@ -171,6 +171,12 @@ The six kits are a paper exercise. No actual issue, reserve policy or warehouse 
 - Validate all six immediately → four cannot be saved → disabling validation lets Taras leave with an incomplete sheet → notes versus the slide → keep a draft and issue an independent sheet → Builder → revise 4+2 to 3+3, then try a map, photo book and cinema ticket.
 - A new route does not replace the sheet already in the driver’s pocket. Maksym suggests a programme of five short films. Anna accepts. Whether they attend or stay is open. The old café order belongs to the teaching example.
 
+### Friday before the cinema · creational/prototype.md#week
+
+- The morning’s immutable Route remains intact. Anna and Solomiia work on a test version of the weekly plan with nested lists. No actual route, approval or delivery record changes.
+- Different week numbers prove independence to Anna → C appears in both Fridays → two plans but how many Fridays? → two keys open one storeroom → trace references to the point of mutation → shallow and deep copying, then Prototype → isolate the stop lists, reset approval and test maps, shared captions and ticket reuse.
+- Marta Petrivna never approved next week. The copied tick is the error. Check the signed record before reconstructing the old plan. Maksym has arrived and offers tea. Anna asks for no lemon. Whether they see any of the five films remains open.
+
 ## Session queue
 
 - [ ] **01 · news_hub.** Frame the present day after Dmytro’s story. Resolve Maksym’s role, access and schedule. Keep his return out of the 2022 origin scene.
