@@ -24,7 +24,7 @@ hide:
       </a>
       <p class="m-0 font-sans text-xs font-semibold text-ink-soft">Основи Python<br><span lang="en">Python Fundamentals</span></p>
       <p class="m-0 mt-1 mb-3 font-sans text-sm leading-relaxed text-ink">Анна пише першу програму для кафе «Смачно». Максим ставить запитання, а ти перевіряєш свої відповіді в Jupyter. Від змінних до ООП, алгоритмів та asyncio.</p>
-      <p class="m-0 mt-auto flex flex-wrap items-center gap-4 font-sans text-xs font-bold"><a class="rounded-full px-4 py-1.5 text-white no-underline hover:opacity-90" style="background:#2f6df0" href="/python-fundamentals/">Читати</a><a class="text-ink-soft no-underline hover:underline" href="/python-fundamentals/en/">English</a><a class="text-ink-soft no-underline hover:underline" href="https://github.com/NikoriakViktor/python-fundamentals">GitHub</a></p>
+      <p class="m-0 mt-auto flex flex-wrap items-center gap-4 font-sans text-xs font-bold"><a class="rounded-full px-4 py-1.5 text-white no-underline hover:opacity-90" style="background:#2f6df0" href="/python-fundamentals/">Читати</a><a class="text-ink-soft no-underline hover:underline" href="/python-fundamentals/en/">English</a><a class="text-ink-soft no-underline hover:underline" href="https://github.com/NikoriakViktor/python-fundamentals">GitHub</a><a href="/knowledge-map-python/">Карта знань</a></p>
     </article>
     <article class="flex flex-col items-start">
       <a href="/notes_chat_app/" class="book-cover relative mb-5 flex aspect-[3/4] w-full max-w-[15rem] flex-col justify-between overflow-hidden rounded-r-lg rounded-l-sm p-5 pl-7 text-white no-underline" style="background:linear-gradient(160deg,#1f9457,#0d5c38)">
@@ -34,7 +34,7 @@ hide:
       </a>
       <p class="m-0 font-sans text-xs font-semibold text-ink-soft">Notes Chat App — книга Django<br><span lang="en">Notes Chat App — Django book</span></p>
       <p class="m-0 mt-1 mb-3 font-sans text-sm leading-relaxed text-ink">Нотатки з груповим чатом від HTTP до production: ORM, форми, сервіси, REST API, WebSocket, Celery, Docker.</p>
-      <p class="m-0 mt-auto flex flex-wrap items-center gap-4 font-sans text-xs font-bold"><a class="rounded-full px-4 py-1.5 text-white no-underline hover:opacity-90" style="background:#1f9457" href="/notes_chat_app/">Читати</a><a class="text-ink-soft no-underline hover:underline" href="/notes_chat_app/en/">English</a><a class="text-ink-soft no-underline hover:underline" href="https://github.com/NikoriakViktor/notes_chat_app">GitHub</a></p>
+      <p class="m-0 mt-auto flex flex-wrap items-center gap-4 font-sans text-xs font-bold"><a class="rounded-full px-4 py-1.5 text-white no-underline hover:opacity-90" style="background:#1f9457" href="/notes_chat_app/">Читати</a><a class="text-ink-soft no-underline hover:underline" href="/notes_chat_app/en/">English</a><a class="text-ink-soft no-underline hover:underline" href="https://github.com/NikoriakViktor/notes_chat_app">GitHub</a><a href="/knowledge-map-django/">Карта знань</a></p>
     </article>
     <article class="flex flex-col items-start">
       <a href="/news_hub/" class="book-cover relative mb-5 flex aspect-[3/4] w-full max-w-[15rem] flex-col justify-between overflow-hidden rounded-r-lg rounded-l-sm p-5 pl-7 text-white no-underline" style="background:linear-gradient(160deg,#6157d6,#3b2fa8)">
@@ -44,7 +44,7 @@ hide:
       </a>
       <p class="m-0 font-sans text-xs font-semibold text-ink-soft">News Hub — книга про FastAPI<br><span lang="en">News Hub — a FastAPI book</span></p>
       <p class="m-0 mt-1 mb-3 font-sans text-sm leading-relaxed text-ink">Новинний агрегатор за 12 кроків: Pydantic, SQLAlchemy async, Redis, тести, LLM, безпека, Compose і CI/CD.</p>
-      <p class="m-0 mt-auto flex flex-wrap items-center gap-4 font-sans text-xs font-bold"><a class="rounded-full px-4 py-1.5 text-white no-underline hover:opacity-90" style="background:#6157d6" href="/news_hub/">Читати</a><a class="text-ink-soft no-underline hover:underline" href="/news_hub/en/">English</a><a class="text-ink-soft no-underline hover:underline" href="https://github.com/NikoriakViktor/news_hub">GitHub</a></p>
+      <p class="m-0 mt-auto flex flex-wrap items-center gap-4 font-sans text-xs font-bold"><a class="rounded-full px-4 py-1.5 text-white no-underline hover:opacity-90" style="background:#6157d6" href="/news_hub/">Читати</a><a class="text-ink-soft no-underline hover:underline" href="/news_hub/en/">English</a><a class="text-ink-soft no-underline hover:underline" href="https://github.com/NikoriakViktor/news_hub">GitHub</a><a href="/knowledge-map-fastapi/">Карта знань</a></p>
     </article>
     <article class="flex flex-col items-start">
       <a href="/data-science-visualization/" class="book-cover relative mb-5 flex aspect-[3/4] w-full max-w-[15rem] flex-col justify-between overflow-hidden rounded-r-lg rounded-l-sm p-5 pl-7 text-white no-underline" style="background:linear-gradient(160deg,#c98a26,#8a540f)">
@@ -54,7 +54,7 @@ hide:
       </a>
       <p class="m-0 font-sans text-xs font-semibold text-ink-soft">Data Science і візуалізація: від pandas до дашборда на Dash<br><span lang="en">Data Science and Visualization: from pandas to a Dash dashboard</span></p>
       <p class="m-0 mt-1 mb-3 font-sans text-sm leading-relaxed text-ink">Чи подорожчав хліб? Анна й Соломія перевіряють ціни для благодійного фонду. Разом із ними опануй pandas, Matplotlib, Seaborn, Plotly, DuckDB, Streamlit і Dash.</p>
-      <p class="m-0 mt-auto flex flex-wrap items-center gap-4 font-sans text-xs font-bold"><a class="rounded-full px-4 py-1.5 text-white no-underline hover:opacity-90" style="background:#c98a26" href="/data-science-visualization/">Читати</a><a class="text-ink-soft no-underline hover:underline" href="/data-science-visualization/en/">English</a><a class="text-ink-soft no-underline hover:underline" href="https://github.com/NikoriakViktor/data-science-visualization">GitHub</a></p>
+      <p class="m-0 mt-auto flex flex-wrap items-center gap-4 font-sans text-xs font-bold"><a class="rounded-full px-4 py-1.5 text-white no-underline hover:opacity-90" style="background:#c98a26" href="/data-science-visualization/">Читати</a><a class="text-ink-soft no-underline hover:underline" href="/data-science-visualization/en/">English</a><a class="text-ink-soft no-underline hover:underline" href="https://github.com/NikoriakViktor/data-science-visualization">GitHub</a><a href="/knowledge-map-data/">Карта знань</a></p>
     </article>
     <article class="flex flex-col items-start">
       <a href="/python-architecture-patterns/" class="book-cover relative mb-5 flex aspect-[3/4] w-full max-w-[15rem] flex-col justify-between overflow-hidden rounded-r-lg rounded-l-sm p-5 pl-7 text-white no-underline" style="background:linear-gradient(160deg,#c2414f,#7a1f35)">
@@ -64,7 +64,7 @@ hide:
       </a>
       <p class="m-0 font-sans text-xs font-semibold text-ink-soft">Архітектура і патерни на Python<br><span lang="en">Architecture and Patterns in Python</span></p>
       <p class="m-0 mt-1 mb-3 font-sans text-sm leading-relaxed text-ink">Один сервіс доставки від заплутаної функції до ясних шарів: чиста архітектура, SOLID, UML, 23 патерни GoF і рефакторинг.</p>
-      <p class="m-0 mt-auto flex flex-wrap items-center gap-4 font-sans text-xs font-bold"><a class="rounded-full px-4 py-1.5 text-white no-underline hover:opacity-90" style="background:#b23a48" href="/python-architecture-patterns/">Читати</a><a class="text-ink-soft no-underline hover:underline" href="/python-architecture-patterns/en/">English</a><a class="text-ink-soft no-underline hover:underline" href="https://github.com/NikoriakViktor/python-architecture-patterns">GitHub</a></p>
+      <p class="m-0 mt-auto flex flex-wrap items-center gap-4 font-sans text-xs font-bold"><a class="rounded-full px-4 py-1.5 text-white no-underline hover:opacity-90" style="background:#b23a48" href="/python-architecture-patterns/">Читати</a><a class="text-ink-soft no-underline hover:underline" href="/python-architecture-patterns/en/">English</a><a class="text-ink-soft no-underline hover:underline" href="https://github.com/NikoriakViktor/python-architecture-patterns">GitHub</a><a href="/knowledge-map-architecture/">Карта знань</a></p>
     </article>
   </div>
 </section>

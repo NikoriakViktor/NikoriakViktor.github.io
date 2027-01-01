@@ -41,6 +41,11 @@ nav:
       - Story and characters: python-story.md
       - Practice notebooks: python-practice.md
       - Knowledge map: knowledge-map.md
+      - "Python Fundamentals · map": knowledge-map-python.md
+      - "Data Science and Visualization · map": knowledge-map-data.md
+      - "Django · map": knowledge-map-django.md
+      - "FastAPI · map": knowledge-map-fastapi.md
+      - "Python Architecture and Patterns · map": knowledge-map-architecture.md
       - Python basics exam: shift-exam.md
       - Functions exam: delivery-exam.md
       - Files and exceptions exam: report-exam.md

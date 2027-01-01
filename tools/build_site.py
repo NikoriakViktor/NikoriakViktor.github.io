@@ -113,7 +113,7 @@ def date_sitemaps() -> None:
             if not source.exists():
                 sys.exit(f"{file}: no source page for {match.group(1)}")
             date = git_date(source)
-            if name in ("python-practice", "knowledge-map") and (ROOT / ".books").is_dir():
+            if name in ("python-practice", "knowledge-map-python", "knowledge-map-data") and (ROOT / ".books").is_dir():
                 # Each sparse checkout provides its HEAD date even without history.
                 for book in ("python-fundamentals", "data-science-visualization"):
                     revision = subprocess.check_output(
@@ -149,35 +149,54 @@ def date_sitemaps() -> None:
     index.write_text(LOC.sub(dated_map, text), encoding="utf-8")
 
 
+MAP_BOOKS = {
+    "python": "python-fundamentals",
+    "data": "data-science-visualization",
+    "django": "notes_chat_app",
+    "fastapi": "news_hub",
+    "architecture": "python-architecture-patterns"
+}
+
+
 def fill_maps() -> None:
     """Reuse the generated catalogue, including notebook order and stable progress IDs."""
     editions = []
     for lang, docs in (("", "docs"), (EN, "docs_en")):
         catalogue = (ROOT / docs / "python-practice.md").read_text(encoding="utf8")
-        page = SITE / lang / "knowledge-map/index.html"
-        html = page.read_text(encoding="utf8")
         groups = {}
         ids = []
         for key, url, title in re.findall(
             r'<li data-id="([^"]+)"[^>]*><div><a class="pc-name" href="([^"]+)">([^<]+)</a>', catalogue
         ):
-            topic = key.split("/")[2]
+            book, _, topic, _ = key.split("/", 3)
             ids.append(key)
-            groups.setdefault(topic, []).append(f'<li data-id="{key}"><a href="{url}">{title}</a></li>')
+            groups.setdefault((book, topic), []).append(f'<li data-id="{key}"><a href="{url}">{title}</a></li>')
         if not ids or len(set(ids)) != len(ids) or len(ids) != catalogue.count('<li data-id="'):
             raise ValueError(f"Missing or duplicate map entries in {docs}")
-        for topic, items in groups.items():
-            slot = f'<ul data-tasks="{topic}"></ul>'
-            if html.count(slot) != 1:
-                raise ValueError(f"Expected one knowledge map section for {topic} in {docs}")
-            html = html.replace(slot, '<ul>' + '\n'.join(items) + '</ul>')
-        if 'data-tasks=' in html:
-            raise ValueError(f"Knowledge map has a topic without practice in {docs}")
-        readings = re.findall(r'class="km-read" href="([^"]+)"', html)
-        if len(readings) != len(groups) + html.count('data-practice="inline"'):
-            raise ValueError(f"Missing chapter link in {docs}")
-        editions.append((ids, [url.replace("/en/", "/") for url in readings]))
-        page.write_text(html, encoding="utf8")
+        readings = []
+        hub = (SITE / lang / "knowledge-map/index.html").read_text(encoding="utf8")
+        for slug, book in MAP_BOOKS.items():
+            path = f"knowledge-map-{slug}/"
+            if f'/{path}"' not in hub:
+                raise ValueError(f"Missing map link for {book} in {docs}")
+            page = SITE / lang / path / "index.html"
+            html = page.read_text(encoding="utf8")
+            slots = re.findall(r'<ul data-tasks="([^"]+)"></ul>', html)
+            for topic in slots:
+                items = groups.pop((book, topic), None)
+                if not items:
+                    raise ValueError(f"Unknown or duplicate practice group {book}/{topic}")
+                html = html.replace(f'<ul data-tasks="{topic}"></ul>', '<ul>' + '\n'.join(items) + '</ul>')
+            links = re.findall(r'class="km-read" href="([^"]+)"', html)
+            prefix = f"/{book}/" + ("en/" if lang else "")
+            if (not links or len(links) != len(slots) + html.count('data-practice="inline"')
+                    or any(not url.startswith(prefix) for url in links) or 'data-tasks=' in html):
+                raise ValueError(f"Invalid chapters or tasks on {page}")
+            readings.extend(url.replace("/en/", "/") for url in links)
+            page.write_text(html, encoding="utf8")
+        if groups:
+            raise ValueError(f"Practice groups without a map in {docs}: {list(groups)}")
+        editions.append((ids, readings))
     if editions[0] != editions[1]:
         raise ValueError("Knowledge map paths differ between languages")
 
