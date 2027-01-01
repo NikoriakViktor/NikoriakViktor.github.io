@@ -207,6 +207,12 @@ The six kits are a paper exercise. No actual issue, reserve policy or warehouse 
 - Anna trusts one envelope per book → repacking leaves four on paper and five in her hand → flattening loses the librarian’s box, handling each level requires opening it → Taras only needs a number → a book answers one and a group adds the same answers → Anna recognises Composite in Maksym’s old notes → tasting menu, file sizes, concert transitions and a guest who belongs to two groups.
 - On the reverse of the menu page Anna finds a night fare and a note to ask her about dogs. Maksym asks if he can ask now. Her answer is open.
 
+### Friday evening · structural/decorator.md#night-fare · [#49](https://github.com/NikoriakViktor/python-architecture-patterns/pull/49)
+
+- Anna loves dogs. Maksym promised to walk his neighbour’s dog on Saturday. Anna accepts his invitation and asks him to bring the blue pencil. The walk is still ahead. The fares belong to Iryna’s old exercise.
+- Anna trusts two tested subclasses → 255 instead of 230 → reversing the bases leaves a growing list of combinations, erasing the fare loses the daytime quote → Maksym remembers the tracing paper → each layer reads and returns a price and description → Decorator → seat, reversed order, photo prints, coffee without extra classes and a fare floor.
+- Taras ordered on the website. Solomiia repeated the order in the bot. She asks why she has an order number but no milk reservation. The cause is still open. The borscht in Facade is a separate exercise.
+
 ## Session queue
 
 - [ ] **01 · news_hub.** Frame the present day after Dmytro’s story. Resolve Maksym’s role, access and schedule. Keep his return out of the 2022 origin scene.
@@ -224,3 +230,4 @@ Start by checking current main and open PRs, then read the scenes on either side
 - 2027-01-01 · audit and first two sessions. The opening scenes have merged. Check the breakfast PRs before closing the continuation.
 
 - 2027-01-01 · [Composite #48](https://github.com/NikoriakViktor/python-architecture-patterns/pull/48). Anna can ask one question of an item or a group. Next, pick up Maksym’s question and the night ride with a pet in Decorator.
+- 2027-01-02 · [Decorator #49](https://github.com/NikoriakViktor/python-architecture-patterns/pull/49). Anna keeps the original quote while adding options. Next, compare checkout paths in Facade. The Saturday walk is pending.
