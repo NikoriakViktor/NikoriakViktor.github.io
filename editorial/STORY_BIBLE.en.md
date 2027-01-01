@@ -49,7 +49,8 @@ Leave diagnosis, injury details, discharge date and relationship status open. Gi
 4. **Saturday.** See the scene at Olena’s and the Sunday invitation below.
 5. **Sunday.** Maksym brings the buns to Anna’s. See the two cinema plans below.
 6. **Monday.** Maksym goes to a matinée alone. See the film and photograph notes below.
-7. **Dispatch.** A few days later Anna catches a mismatch between the agent’s receipt and the courier app. She recognises Strategy. A month later Iryna confirms 102 UAH for five kilometres in the rain at night. Anna had calculated 108. The later 40 and 50% are sample figures.
+7. **Tuesday at Bread Basket.** Solomiia helps Anna see two rules behind one price.
+8. **Dispatch.** On Wednesday Anna catches a mismatch between the agent’s receipt and the courier app. She recognises Strategy. A month later Iryna confirms 102 UAH for five kilometres in the rain at night. Anna had calculated 108. The later 40 and 50% are sample figures.
 
 ## Maieutics · the correction
 
@@ -80,7 +81,8 @@ Leave diagnosis, injury details, discharge date and relationship status open. Gi
 - They pause a mystery 23 minutes in. The spoon belonged to a different old voice message, separate from the eight-second film club question. He asks her to lie beside him. The missing sock is under the sofa. His difficulty with unstructured time continues. Keep this interlude free of lessons.
 - **[Monday](https://nikoriak.dev/python-architecture-patterns/en/monday/).** Stay with Maksym for the whole day. He leaves the auditorium and decides to return. The boy runs behind the camera to appear twice. A cart blocks the sign. Maksym still cannot answer what stood there before Smachno. The film and its people are fictional. Do not attribute the scenes to a real archive.
 - **The photo.** He asks a courier’s permission to photograph him for his own wall. The courier points out Maksym’s smiling reflection. The caption ends “In the window, me.” This is a new character with no established name. No public sharing was agreed. Pain returns at home. No diagnosis, no claim of recovery.
-- **Tuesday is open.** The print shop opens at ten. He set a reminder. The picture has yet to be printed or hung. The bakery opposite the cinema is the one he mentioned on Sunday.
+- **[Tuesday at Bread Basket](https://nikoriak.dev/python-architecture-patterns/en/tuesday/).** Anna tells Solomiia about Sunday’s kiss and Friday’s date. Solomiia read subtitles to Taras on Sunday. Maksym picked up his print and wants a larger one. He invites Anna over before Friday’s film. She offers the spirit level. The photograph is still private. The bakery opposite the cinema is the one mentioned on Sunday.
+- **The question changes hands.** Two receipts, UAH 60 each for 5 km. Solomiia’s 7 km partner receipt breaks Anna’s assumption. Pause before the hint. Dividing by distance gives an average. Dispatch confirms order 41 by distance and 42 at the partner rate, unchanged for Thursday. The dry daytime estimate is UAH 72 + 60 = 132. Ihor confirms the export loses the selected rate. Keep the historical charge distinct from the next quote. The hypothetical 65 is an exercise.
 - **Friday.** Two seats together in row seven for the same mystery. They explicitly call it a date. He may leave early and wait at the bakery opposite. She may stay for the ending. Neither outcome is fixed. Don’t treat staying through the credits as a test of recovery.
 
 ## Session queue
