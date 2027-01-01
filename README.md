@@ -12,6 +12,8 @@
 | Архітектура і патерни на Python | [/python-architecture-patterns/](https://nikoriak.dev/python-architecture-patterns/) | [python-architecture-patterns](https://github.com/NikoriakViktor/python-architecture-patterns) |
 | News Hub — книга про FastAPI | [/news_hub/](https://nikoriak.dev/news_hub/) | [news_hub](https://github.com/NikoriakViktor/news_hub) |
 
+Для роботи над серією · [Сюжетна біблія](editorial/STORY_BIBLE.md) · [Story bible](editorial/STORY_BIBLE.en.md) · [Аудит і джерела / Continuity audit](editorial/AUDIT.md)
+
 Структура: `docs/` + `mkdocs.yml` — українська версія (корінь сайту, тут же `CNAME` і `robots.txt`);
 `docs_en/` + `mkdocs.en.yml` — англійська (`/en/`, успадковує `mkdocs.yml`). Сторінки в обох папках мають однакові
 імена: перемикач мови веде на ту саму сторінку іншою мовою. Фото — `docs/assets/img/` (webp 480/960/1440 + jpg).

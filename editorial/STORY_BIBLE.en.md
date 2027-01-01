@@ -1,0 +1,75 @@
+# Story bible for the five books
+
+[Українська](STORY_BIBLE.md) · [Audit and bilingual sources](AUDIT.md)
+
+Editorial handoff with spoilers. **On the page** means that the audit links to a scene. **Author direction** guides the continuation. **Proposals** remain options until written and merged.
+
+## On the page · two timelines
+
+**Anna.** The manager of Lviv’s Smachno café knows what happened to a receipt even when the program gets it wrong. Iryna, the owner, keeps changing the requirements. Maksym, an experienced developer and friend, helps Anna test her own ideas. Her experience already includes payments, discounts, delivery, failures and rate limits.
+
+1. Maksym shows her a vacancy at Bread Basket. During the interview Anna sees how changing the set of shops distorts the average. She starts work on Monday. Weeks later Maksym tells her he is joining the army. She sees him off for training on Thursday. He goes to the front after training.
+2. On Friday Solomiia calls from the next room. Her note says there was bread at 07:10 and none at 10:00. Anna stops writing halfway through “Keep the last…”. That evening Maksym asks for a long voice message. The pandas opening continues the same sentence. On Monday Solomiia brings her notebook. She was already taking calls before that meeting.
+3. Anna becomes a mentor who can still make mistakes. Solomiia goes from asking where her words went to deliberately leaving Dnipro’s August price blank. Today’s quote of UAH 30.50 per 600 g goes in the call log. Five hundred loaves would cost UAH 15,250, leaving UAH 3. The bulk price needs confirmation. Marta Petrivna hands her the phone. Anna closes her notebook.
+4. Taras asks Solomiia out. Saturday coffee at 11, he promised to arrive at 10:30, she aims for 10:25. The sugar packet and the address on the receipt carry history. That evening table seven is taken. Anna sits by the window. Maksym calls, interrupts and apologises. “Do it again, please” closes their conversation. They have yet to meet in person again.
+5. In Architecture, Anna and Maksym work together again on Smachno + Taxi. Iryna asks for a fourth tariff, then a month later for a night surcharge applicable to any tariff. The return that connects the books still needs a scene.
+
+**Dmytro.** Django in 2021. Scattered notes → shopping with his mother Olena → chat, reminders and permissions → his friend Taras asks for JSON for a mobile app. In late 2021 Dmytro learns FastAPI through the familiar notes. By February 2022 he has a plan for an aggregator. After 24 February the need changes. Dmytro wants fewer repeats at a time he chooses. Olena is the first user of the filter. At the end of the cloud tutorial her regular feed stays on the server. Taras gets a separate temporary copy.
+
+**Open.** How these timelines align before they meet. The Lviv observation dated 2026-08-15 does not date Maksym’s service. Knowledge maps give a learning sequence. They do not establish story chronology.
+
+## What each person knows and wants
+
+| Character | Preserve | Question for the writer |
+|---|---|---|
+| Anna | Owns decisions, teaches others, notices gaps and changes her mind | Which agent mistake could she catch because of her work at the charity? |
+| Maksym | Close to Anna. Waits, offers clues and sometimes needs help | What did he choose today? When did Anna let him finish? |
+| Solomiia | From hearing communities to making her own call and questioning Taras | Can she make a decision without Anna in the room? |
+| Taras at the charity | Drives, collects prices, has a date with Solomiia | Do they talk outside work? |
+| Iryna, Marta Petrivna, Ihor | Café owner, charity director, technical director at delivery partner Smachno | Who can approve a tariff, budget or service change? |
+| Dmytro, Olena, Taras in Django | Service creator, his mother with her own schedule, his mobile developer friend | Will Olena’s morning edition survive a new preference? |
+
+A courier named Taras also appears in Unit of Work. Keep the three roles distinct until a scene establishes a connection. Apply the same care to the customer Olena and names in test data.
+
+## Author direction · after the call
+
+Anna remains the protagonist. Maksym has come home from the front because he was wounded. The stream of news weighs on him. He wants to decide when to read. FastAPI becomes part of his life. Anna learns architecture through Socratic questioning. Agents already write code. The people in the story answer for what the system does to people, data and money.
+
+Leave diagnosis, injury details, discharge date and relationship status open. Give Maksym room to close the laptop, decline a conversation, joke and ask for help. The filter reduces notifications. Recovery continues outside the software story.
+
+## Homecoming · proposed text awaiting merge
+
+[News Hub #75](https://github.com/NikoriakViktor/news_hub/pull/75) · [Architecture #29](https://github.com/NikoriakViktor/python-architecture-patterns/pull/29)
+
+**Author decision.** Dmytro and Maksym are university friends. The scenes put their first meeting in first year. Dmytro created News Hub. Maksym already knows programming and is learning FastAPI.
+
+1. **Table seven.** Several days after his return Maksym arrives at opening for a ten o’clock breakfast. Anna resists offering him a desk at the charity. He makes room on the bench, remembers the five hundred loaves and interrupts her again. They plan breakfast at eight. Leave his recovery open.
+2. **Six and two.** Olena’s cabbage buns give Maksym a way to reply. In the evening he calls Dmytro, agrees to help with a shelf on Saturday and gets tutorial code. A single time fails for two readers. Olena keeps 08:00, Maksym chooses 18:00. Moving to 19:00 is an exercise. Anna asked to see the service and never subscribed. Dmytro has the drill, Maksym has the old disc.
+3. **Dispatch.** A few days later Anna catches a mismatch between the agent’s receipt and the courier app. She recognises Strategy. A month later Iryna confirms 102 UAH for five kilometres in the rain at night. Anna had calculated 108. The later 40 and 50% are sample figures.
+4. **Next scene, still open.** Maksym shows Anna the service. Test corrections to a headline using the sketch below. A future breakfast and Saturday’s visit are promises, not yet scenes.
+
+## Maieutics · working sketch
+
+1. **Conviction.** Anna trusts the agent’s passing tests. “Two identical headlines. One is enough.”
+2. **Contradiction.** The first report says departure at nine. The correction says eight. The reader received only the first.
+3. **Aporia.** “Keep the first and he’ll be late. Send both every time and Maksym will mute the feed again. How did I even decide this was a repeat?” Pause. Give readers both texts before the hint.
+4. **Hint.** “What did you ask Solomiia to show you under the map?”
+5. **Discovery.** Anna lays the versions side by side and underlines the time. “Same event. What the person needs to do has changed.”
+6. **Name.** Separate event identity, message version and delivery policy. Ask whether a function suffices. Avoid forcing a GoF pattern.
+7. **Transfer.** Another outlet has a different headline and the same time. How can we establish event identity? What if the sources disagree?
+
+## Session queue
+
+- [ ] **01 · news_hub.** Frame the present day after Dmytro’s story. Resolve Maksym’s role, access and schedule. Keep his return out of the 2022 origin scene.
+- [ ] **02 · python-architecture-patterns.** Connect the return to dispatch. Revise the introduction and Strategy. Keep the month between requests, explain the tariff changes and let Anna pose the hard question.
+- [ ] **03 · foundations and 23 GoF patterns.** Start with SOLID and the choice between a function and a class. Cover 5 creational, 7 structural and 11 behavioural patterns. Record first attempt, changed requirement, aporia, alternative and cost for each.
+- [ ] **04 · architecture.** Follow one order through the domain, Repository, Unit of Work, events, worker and redelivery. Distinguish rolling back data from recalling a sent message.
+- [ ] **05 · agents.** Keep the UAH 155 and Telegram cases. Anna defines evidence of completion, permission boundaries, a dependency test and a stopping condition. Let Maksym change his mind too.
+- [ ] **06 · site.** Clarify perspective in exams 16–18. Reconcile cast page, maps, practice, exams and descriptions after merging the scenes. Test execution and progress in both languages.
+- [ ] **07 · review.** Read dialogue alone in sequence. Check both romances, timing, voice, prior knowledge and all seven steps. Review code, tests and links separately.
+
+Start by checking current main and open PRs, then read the scenes on either side. Work in both languages across Markdown, notebooks and related exercises where applicable. Preserve URLs and anchors. Record the PR, what the character learned, an outstanding promise and the next scene below. Move proposals into established continuity after merge.
+
+### Log
+
+- 2027-01-01 · audit and first two sessions. Check both merges before ticking the boxes.
