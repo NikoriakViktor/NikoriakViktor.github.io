@@ -48,7 +48,8 @@ Leave diagnosis, injury details, discharge date and relationship status open. Gi
 3. **One minute to eight.** [News Hub #76](https://github.com/NikoriakViktor/news_hub/pull/76). Anna has been inside since 07:30. Maksym arrived ten minutes early and waited outside. Two plates of syrnyky. As they leave he photographs the back of her receipt, Anna keeps the original. The bus is fictional.
 4. **Saturday.** See the scene at Olena’s and the Sunday invitation below.
 5. **Sunday.** Maksym brings the buns to Anna’s. See the two cinema plans below.
-6. **Dispatch.** A few days later Anna catches a mismatch between the agent’s receipt and the courier app. She recognises Strategy. A month later Iryna confirms 102 UAH for five kilometres in the rain at night. Anna had calculated 108. The later 40 and 50% are sample figures.
+6. **Monday.** Maksym goes to a matinée alone. See the film and photograph notes below.
+7. **Dispatch.** A few days later Anna catches a mismatch between the agent’s receipt and the courier app. She recognises Strategy. A month later Iryna confirms 102 UAH for five kilometres in the rain at night. Anna had calculated 108. The later 40 and 50% are sample figures.
 
 ## Maieutics · the correction
 
@@ -77,7 +78,9 @@ Leave diagnosis, injury details, discharge date and relationship status open. Gi
 - Sunday morning in News Hub. Maksym asks Dmytro about warming the buns. The visit itself is in Architecture, between the two bags and the fourth tariff.
 - Both buns arrive. Anna shares one. Maksym chooses to close the drawer. The cupboard hinge stays as it was. Anna brings up the kiss she wanted yesterday. He asks about today. She nods and initiates the second kiss. Leave their relationship label open.
 - They pause a mystery 23 minutes in. The spoon belonged to a different old voice message, separate from the eight-second film club question. He asks her to lie beside him. The missing sock is under the sofa. His difficulty with unstructured time continues. Keep this interlude free of lessons.
-- **Monday.** He bought one ticket to restored footage of Lviv. Anna asks him to look for their street. Whether he goes and what he sees are open.
+- **[Monday](https://nikoriak.dev/python-architecture-patterns/en/monday/).** Stay with Maksym for the whole day. He leaves the auditorium and decides to return. The boy runs behind the camera to appear twice. A cart blocks the sign. Maksym still cannot answer what stood there before Smachno. The film and its people are fictional. Do not attribute the scenes to a real archive.
+- **The photo.** He asks a courier’s permission to photograph him for his own wall. The courier points out Maksym’s smiling reflection. The caption ends “In the window, me.” This is a new character with no established name. No public sharing was agreed. Pain returns at home. No diagnosis, no claim of recovery.
+- **Tuesday is open.** The print shop opens at ten. He set a reminder. The picture has yet to be printed or hung. The bakery opposite the cinema is the one he mentioned on Sunday.
 - **Friday.** Two seats together in row seven for the same mystery. They explicitly call it a date. He may leave early and wait at the bakery opposite. She may stay for the ending. Neither outcome is fixed. Don’t treat staying through the credits as a test of recovery.
 
 ## Session queue
