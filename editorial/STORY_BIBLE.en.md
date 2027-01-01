@@ -201,6 +201,12 @@ The six kits are a paper exercise. No actual issue, reserve policy or warehouse 
 - Anna trusts a class per pair → chat and paper disagree → organising by rows scatters column changes and vice versa → read the same directions aloud and text them → slide the two strips independently → Bridge via composition → add the board and quantity, check nine combinations and try a photo studio, a basin map and a one-off note.
 - The demo uses three internal preview channels only. The time is fictional, nothing is sent. The corridor board is a separate permissions question. No new approval or delivery is implied.
 
+### Friday · structural/composite.md#bookmarks · proposed in [#48](https://github.com/NikoriakViktor/python-architecture-patterns/pull/48)
+
+- Solomiia chooses the longer walk to the café with Taras. Back from coffee, they help Anna count bookmarks for a library reading. This is separate from the kits for B. No delivery or approval is implied.
+- Anna trusts one envelope per book → repacking leaves four on paper and five in her hand → flattening loses the librarian’s box, handling each level requires opening it → Taras only needs a number → a book answers one and a group adds the same answers → Anna recognises Composite in Maksym’s old notes → tasting menu, file sizes, concert transitions and a guest who belongs to two groups.
+- On the reverse of the menu page Anna finds a night fare and a note to ask her about dogs. Maksym asks if he can ask now. Her answer is open.
+
 ## Session queue
 
 - [ ] **01 · news_hub.** Frame the present day after Dmytro’s story. Resolve Maksym’s role, access and schedule. Keep his return out of the 2022 origin scene.
@@ -216,3 +222,5 @@ Start by checking current main and open PRs, then read the scenes on either side
 ### Log
 
 - 2027-01-01 · audit and first two sessions. The opening scenes have merged. Check the breakfast PRs before closing the continuation.
+
+- 2027-01-01 · [Composite #48](https://github.com/NikoriakViktor/python-architecture-patterns/pull/48). Anna can ask one question of an item or a group. Next, pick up Maksym’s question and the night ride with a pet in Decorator.
