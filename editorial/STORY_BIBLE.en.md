@@ -37,11 +37,16 @@ Anna remains the protagonist. Maksym has come home from the front because he was
 
 Leave diagnosis, injury details, discharge date and relationship status open. Give Maksym room to close the laptop, decline a conversation, joke and ask for help. The filter reduces notifications. Recovery continues outside the software story.
 
-## Proposal · three scenes
+## Homecoming · proposed text awaiting merge
 
-1. **By the window.** Anna makes room beside her. Maksym asks to sit by the window. She takes her cup and moves with him. Let them talk about ordinary things. Mention the wound and his return plainly, without a list of symptoms.
-2. **One story.** In a later framing scene Maksym studies Dmytro’s existing News Hub and explains one FastAPI route to Anna. He wants one digest on his schedule. Olena keeps hers. Show how he got access. His precise role as a FastAPI teacher or learner remains open.
-3. **The second report.** An agent suppresses identical headlines. Anna spots a corrected departure time under the same headline. She remembers Solomiia’s note. Anna leads, Maksym asks how to test her rule. End with a repeat, a correction and two readers with different schedules. Return to tariffs by asking which rule changes independently.
+[News Hub #75](https://github.com/NikoriakViktor/news_hub/pull/75) · [Architecture #29](https://github.com/NikoriakViktor/python-architecture-patterns/pull/29)
+
+**Author decision.** Dmytro and Maksym are university friends. The scenes put their first meeting in first year. Dmytro created News Hub. Maksym already knows programming and is learning FastAPI.
+
+1. **Table seven.** Several days after his return Maksym arrives at opening for a ten o’clock breakfast. Anna resists offering him a desk at the charity. He makes room on the bench, remembers the five hundred loaves and interrupts her again. They plan breakfast at eight. Leave his recovery open.
+2. **Six and two.** Olena’s cabbage buns give Maksym a way to reply. In the evening he calls Dmytro, agrees to help with a shelf on Saturday and gets tutorial code. A single time fails for two readers. Olena keeps 08:00, Maksym chooses 18:00. Moving to 19:00 is an exercise. Anna asked to see the service and never subscribed. Dmytro has the drill, Maksym has the old disc.
+3. **Dispatch.** A few days later Anna catches a mismatch between the agent’s receipt and the courier app. She recognises Strategy. A month later Iryna confirms 102 UAH for five kilometres in the rain at night. Anna had calculated 108. The later 40 and 50% are sample figures.
+4. **Next scene, still open.** Maksym shows Anna the service. Test corrections to a headline using the sketch below. A future breakfast and Saturday’s visit are promises, not yet scenes.
 
 ## Maieutics · working sketch
 
@@ -67,4 +72,4 @@ Start by checking current main and open PRs, then read the scenes on either side
 
 ### Log
 
-- 2027-01-01 · baseline audit. Anna and Maksym’s first meeting after the call remains unwritten. No book text changed.
+- 2027-01-01 · audit and first two sessions. Check both merges before ticking the boxes.
