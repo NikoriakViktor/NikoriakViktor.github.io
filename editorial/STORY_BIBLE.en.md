@@ -175,7 +175,13 @@ The six kits are a paper exercise. No actual issue, reserve policy or warehouse 
 
 - The morning’s immutable Route remains intact. Anna and Solomiia work on a test version of the weekly plan with nested lists. No actual route, approval or delivery record changes.
 - Different week numbers prove independence to Anna → C appears in both Fridays → two plans but how many Fridays? → two keys open one storeroom → trace references to the point of mutation → shallow and deep copying, then Prototype → isolate the stop lists, reset approval and test maps, shared captions and ticket reuse.
-- Marta Petrivna never approved next week. The copied tick is the error. Check the signed record before reconstructing the old plan. Maksym has arrived and offers tea. Anna asks for no lemon. Whether they see any of the five films remains open.
+- Marta Petrivna never approved next week. The copied tick is the error. Check the signed record before reconstructing the old plan. Maksym has arrived and offers tea. Anna asks for no lemon. Monday’s opening looks back at the screening.
+
+### Monday · creational/singleton.md#reserve
+
+- On Friday Anna and Maksym watched two of the five shorts. Anna suggested leaving to talk about the second. On Monday Maksym sends two views of a bench to continue their argument. The second photo is taken sitting down. No conclusion about his recovery.
+- At Bread Basket Anna wants one rule for the screen and printout → the regular test sees five instead of six → two identical calls need a history to explain them → Solomiia tares the kitchen scales → the reserve survives the test → Singleton, hidden dependency and shared mutable state → pass a policy explicitly, reverse the tests and transfer to printer, rainfall maps and ticket sales.
+- Both reserve settings are exercises. No kits were issued. The café rates are from an old example. Next possible lesson: compare all five creational patterns on one task.
 
 ## Session queue
 
