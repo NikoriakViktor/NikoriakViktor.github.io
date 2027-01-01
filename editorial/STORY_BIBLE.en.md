@@ -126,6 +126,13 @@ Maksym bought the frame, still empty on Thursday evening. Friday dinner at his p
 - At Bread Basket Solomiia asks Anna what she would say to Petro. The bakery promised to ask him, and he made no promise. Anna calls back, reads her note aloud and agrees on a call by one. At 12:48 the bakery arranges Monday collection. Anna keeps the first note and adds a line. Monday pickup remains to be confirmed after the fact.
 - At 17:30 Anna invites Maksym to a seven o’clock musical she has seen about eight times. Green dress, white shirt with a double crease. He asks her to leave the auditorium with him. She asks him to dance in the foyer. He asks for another dance to her singing. End there. No assumption about the rest of the night, their living arrangements or his recovery.
 
+### Saturday after the musical · saturday.md
+
+- Anna saves Maksym’s reply to her hoarse voice message. He sings two bars and whistles the rest. That afternoon he shows her where he took the courier’s photograph. The original stays private.
+- Maksym recognises Anna by the way she hitches her bag up. She wants to catch the smile she once saw through a tram window. When the pain returns he asks to sit down at Smachno.
+- Anna tells him about following a stranger to the market while Maksym was at the front. The familiar gesture was a thumb under a watch strap. The stranger needed a key cut. Keep the blue kiosk and yellow key in the memory.
+- By the pharmacy she sees the smile and walks towards him, leaving her phone in her bag. She keeps the posed photo. No new arrangements for Sunday. Monday’s crate pickup is still pending.
+
 ## Session queue
 
 - [ ] **01 · news_hub.** Frame the present day after Dmytro’s story. Resolve Maksym’s role, access and schedule. Keep his return out of the 2022 origin scene.
