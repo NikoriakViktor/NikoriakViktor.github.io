@@ -110,6 +110,14 @@ Solomiia and Marta Petrivna reach for B-02. Both screens say “OK”. At the en
 
 **Can she tell how many calls were made?** [Episode 2. I’ve already taken it](https://nikoriak.dev/python-architecture-patterns/en/project/claim/)
 
+Eight kits on the shelf. Anna writes nine and reaches for the eraser.
+
+**“They did ask for nine. Why am I rubbing that out?”** [Episode 3. Nine out of eight](https://nikoriak.dev/python-architecture-patterns/en/project/stock/)
+
+Marta Petrivna settles the box on her lap. “I’ve got a flat tyre. Where are those four in your report?”
+
+**How can Anna tell a second trip from a second photo?** [Episode 4. Who signed for the four kits?](https://nikoriak.dev/python-architecture-patterns/en/project/delivery/)
+
 ## Meet the characters { #heroes }
 
 **Anna** starts out managing a café in Lviv. By the time of [Architecture](https://nikoriak.dev/python-architecture-patterns/en/) she works as an analyst at Bread Basket and mentors Solomiia. The old Smachno notebook still comes in handy when they need a familiar example.
