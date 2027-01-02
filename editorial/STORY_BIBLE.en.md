@@ -420,3 +420,17 @@ End of the same rehearsal, before Thursday. Replay T1 using the separate “Acce
 7. Rejection followed by a late shelving event. Test rollback separately.
 
 Taras has carried the next book for two days. The owl on the bookmark starts as a ring left by a mug. Maksym answers Anna’s request to hold hands. A red mitten, Thursday’s walk still ahead. Next, two evening reports and the question of who changed the count.
+
+### Bread Basket · 6 · [Who changed it? UK/EN #76](https://github.com/NikoriakViktor/python-architecture-patterns/pull/76)
+
+The morning after the wet box. Thursday’s walk is still ahead. Yesterday’s reports show four kits at 17:00 and five at 17:23. Neither the actor nor a link to T1 can be established. The staff IDs belong to a new rehearsal.
+
+1. Anna trusts her memory of who was last at the computer.
+2. Solomiia only printed the report. Two inspection histories produce identical cards even with a last editor field.
+3. Anna cannot fill in yesterday’s fields without guessing. She retracts the suggestion in front of Marta Petrivna and apologises to Solomiia.
+4. The key register retains both entries.
+5. Anna records successful changes separately. Solomiia notices that a refused command left no record among the facts.
+6. Audit log, domain event, Event Sourcing. Replaying a single ticket can reconstruct the return state but cannot establish total stock.
+7. A failed insert, competing updates and a retry. Keep the actor whose operation succeeded.
+
+Under the owl in the new book Taras wrote “For Solomiia”. She added “and Taras”. Two mugs. The receipt is still in the right red mitten. Maksym wants to sit with Anna on the bench opposite the cinema. That evening Solomiia is unsure whether she sent the coordinator a message. Sending remains unconfirmed.

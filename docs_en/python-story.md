@@ -122,6 +122,10 @@ Five kits on the table. Anna says they can take another request. Marta Petrivna 
 
 **“I don’t know how to write down that I have it when I can’t give it to you.”** [Episode 5. The wet box](https://nikoriak.dev/python-architecture-patterns/en/project/returns/)
 
+Four kits on the shelf at 17:00. Five at 17:23. Anna remembers who was last at the computer. Solomiia remembers what she was doing.
+
+**“I was printing the second report for Marta Petrivna.”** [Episode 6. Who changed it?](https://nikoriak.dev/python-architecture-patterns/en/project/audit/)
+
 ## Meet the characters { #heroes }
 
 **Anna** starts out managing a café in Lviv. By the time of [Architecture](https://nikoriak.dev/python-architecture-patterns/en/) she works as an analyst at Bread Basket and mentors Solomiia. The old Smachno notebook still comes in handy when they need a familiar example.
