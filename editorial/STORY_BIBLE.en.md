@@ -291,6 +291,12 @@ The six kits are a paper exercise. No actual issue, reserve policy or warehouse 
 - Both practice receipts are for 300 UAH. Refund 300 before cooking, 150 during cooking, reject cancellation in transit. Solomiia finished page 84 and Taras asked her to start again. Anna keeps the reminder card in her book. Maksym will read at ten on Friday. The meeting is still ahead.
 - Iryna offers two rates for the same new order. Next, Strategy.
 
+### Thursday after the two receipts · behavioral/strategy.en.md#rates · [#63](https://github.com/NikoriakViktor/python-architecture-patterns/pull/63)
+
+- Anna covers New with Partner → cancellation terms disappear and a hardcoded night price of 60 ignores the rise from 40 to 46 → how can the calculator use a formula it has never seen? → Maksym asks her to sort receipts by amount and time → Anna passes the function itself like a key in sorted → Strategy → weekends, different partners, drivers and open routes.
+- Iryna’s exercise adds 50% at night. The charity’s napkin recalls a separate contract. Add 20% to the drive, then 30 UAH for rain, giving 102 instead of 108. State governs allowed actions, Strategy supplies a formula and Decorator adds a surcharge.
+- Taras meant rereading the whole book. Solomiia’s photo shows two owls on page one. On Friday at ten Maksym will read from where Anna stopped. The meeting is still ahead. Iryna brings two different outcomes for empty reports. Next, Template Method.
+
 ## Session queue
 
 - [ ] **01 · news_hub.** Frame the present day after Dmytro’s story. Resolve Maksym’s role, access and schedule. Keep his return out of the 2022 origin scene.
@@ -322,3 +328,4 @@ Start by checking current main and open PRs, then read the scenes on either side
 - 2027-01-02 · [Memento #60](https://github.com/NikoriakViktor/python-architecture-patterns/pull/60). The basket owns its snapshot. Revisit Observer through the stale badge. Friday is still open.
 - 2027-01-02 · [Observer #61](https://github.com/NikoriakViktor/python-architecture-patterns/pull/61). Current listeners see the restored count. Friday is confirmed. Next, State and two receipts.
 - 2027-01-02 · [State #62](https://github.com/NikoriakViktor/python-architecture-patterns/pull/62). Same order, different rules. Next, Strategy and two rates.
+- 2027-01-02 · [Strategy #63](https://github.com/NikoriakViktor/python-architecture-patterns/pull/63). Two rates for one trip. Next, Template Method and empty reports.
