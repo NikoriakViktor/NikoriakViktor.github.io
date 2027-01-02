@@ -273,6 +273,12 @@ The six kits are a paper exercise. No actual issue, reserve policy or warehouse 
 - They rehearse a change in departure time. At ten on Thursday Anna and Maksym share the book on the bench, open at page 83. Taras calls Solomiia himself and waits to hear her read the last line aloud.
 - After the meeting Iryna forwards Olena’s request to restore an earlier version of her basket.
 
+### Thursday after the bench · behavioral/memento.en.md#opening · [#60](https://github.com/NikoriakViktor/python-architecture-patterns/pull/60)
+
+- Anna gives the basket another name → a shallow copy shares the quantity and copying dishes alone brings back LUNCH instead of HOME → how can history restore every detail without becoming a second basket? → Maksym asks about the keys in her coat at the cloakroom → Anna spots the limit of the analogy, the basket stays in use so it packs and reads its own independent copy → Memento → opening checkpoint, three steps back, voice recorder, photo editor and flood map.
+- Anna reconstructs Olena’s account in a test basket. It opens with one bowl of borshch and HOME. The two spoons are a separate note. Solomiia sends Taras the first take with her laughter on page 84. He asks to hear the rest in person. Maksym wants to finish reading with Anna tomorrow. Friday at ten is free, but Anna has yet to answer.
+- After restoration the badge still shows three instead of one. The Observer link revisits the existing Monday scene with the crates.
+
 ## Session queue
 
 - [ ] **01 · news_hub.** Frame the present day after Dmytro’s story. Resolve Maksym’s role, access and schedule. Keep his return out of the 2022 origin scene.
@@ -301,3 +307,4 @@ Start by checking current main and open PRs, then read the scenes on either side
 - 2027-01-02 · [Interpreter #57](https://github.com/NikoriakViktor/python-architecture-patterns/pull/57). Anna separates grouping from evaluation. Tomorrow’s meeting is open. Next, Iterator and drivers by district.
 - 2027-01-02 · [Iterator #58](https://github.com/NikoriakViktor/python-architecture-patterns/pull/58). Anna separates the collection from traversal state. Thursday on the bench is pending. Next, Mediator and dispatch.
 - 2027-01-02 · [Mediator #59](https://github.com/NikoriakViktor/python-architecture-patterns/pull/59). Anna separates coordination from participants. Next, restore Olena’s basket in Memento.
+- 2027-01-02 · [Memento #60](https://github.com/NikoriakViktor/python-architecture-patterns/pull/60). The basket owns its snapshot. Revisit Observer through the stale badge. Friday is still open.
