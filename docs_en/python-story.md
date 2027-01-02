@@ -104,6 +104,12 @@ Solomiia held out both.
 
 In [the first episode of the Bread Basket project](https://nikoriak.dev/python-architecture-patterns/en/project/intake/), Anna builds a request log. The clue is tucked inside the book Solomiia is reading with Taras.
 
+### The blue corner
+
+Solomiia and Marta Petrivna reach for B-02. Both screens say “OK”. At the end of the shift Anna finds just one name beside the request.
+
+**Can she tell how many calls were made?** [Episode 2. I’ve already taken it](https://nikoriak.dev/python-architecture-patterns/en/project/claim/)
+
 ## Meet the characters { #heroes }
 
 **Anna** starts out managing a café in Lviv. By the time of [Architecture](https://nikoriak.dev/python-architecture-patterns/en/) she works as an analyst at Bread Basket and mentors Solomiia. The old Smachno notebook still comes in handy when they need a familiar example.

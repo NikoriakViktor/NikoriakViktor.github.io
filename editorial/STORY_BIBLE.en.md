@@ -330,6 +330,20 @@ The next working day after the Friday packing sheets. Solomiia finds the caller.
 
 Taras likes hearing Solomiia read aloud. The owl is hers to draw. Red mittens recall Sunday’s painting. Maksym works with Dmytro on News Hub. Next, Marta Petrivna and Solomiia both see B-02. Neither has a recorded claim. Keep the distinction between a request, a reservation and a handover.
 
+### Bread Basket · 2 · [I’ve already taken it, UK/EN #71](https://github.com/NikoriakViktor/python-architecture-patterns/pull/71)
+
+Same evening at the charity. The team is still using cards. B-02 is a callback, with no evidence of contact or delivery.
+
+1. Anna trusts a grey button and a last check.
+2. Both operators see OK. Only M remains.
+3. How can two true answers produce two permissions? Even the last check can go stale.
+4. Solomiia asks for the blue corner itself.
+5. Anna moves the condition into the write and counts the changed rows.
+6. Race condition, atomic update, then a transaction for the owner and log entry.
+7. Replay B-02. Break the log for C-03 and retry after rollback.
+
+Solomiia’s hand on Taras’s sleeve explains the owl’s third foot. Maksym buys both red mittens. Anna takes his free hand. The next morning B-02 needs two kits and C-03 seven. Stock is eight. Preserve the requested quantities. Nobody has approved a partial allocation yet.
+
 ## Session queue
 
 - [ ] **01 · news_hub.** Frame the present day after Dmytro’s story. Resolve Maksym’s role, access and schedule. Keep his return out of the 2022 origin scene.
