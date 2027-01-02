@@ -285,6 +285,12 @@ The six kits are a paper exercise. No actual issue, reserve policy or warehouse 
 - Two bowls and a drink make three portions. Restore leaves one. Changing the code leaves the count alone. The Monday crate scene at #crates remains a flashback with a separate entry point from the Bread Basket storyline.
 - Solomiia’s photo shows two cups and an owl. Taras laughed first at the very same spot. Anna confirms Friday at ten on the same bench. Maksym will read. The meeting is still ahead. Iryna brings two receipts for the same amount, with cooking already under way for the second. Next, State and the terms of cancellation.
 
+### Thursday evening · behavioral/state.en.md#receipts · [#62](https://github.com/NikoriakViktor/python-architecture-patterns/pull/62)
+
+- Anna trusts one condition → the courier has the bag yet the button refunds everything → how can the order respond differently while Olena keeps the very same object? → Maksym asks about the headphone button → swap rule cards while holding the receipt → State → two receipts, repeated cancellation, lift and library.
+- Both practice receipts are for 300 UAH. Refund 300 before cooking, 150 during cooking, reject cancellation in transit. Solomiia finished page 84 and Taras asked her to start again. Anna keeps the reminder card in her book. Maksym will read at ten on Friday. The meeting is still ahead.
+- Iryna offers two rates for the same new order. Next, Strategy.
+
 ## Session queue
 
 - [ ] **01 · news_hub.** Frame the present day after Dmytro’s story. Resolve Maksym’s role, access and schedule. Keep his return out of the 2022 origin scene.
@@ -315,3 +321,4 @@ Start by checking current main and open PRs, then read the scenes on either side
 - 2027-01-02 · [Mediator #59](https://github.com/NikoriakViktor/python-architecture-patterns/pull/59). Anna separates coordination from participants. Next, restore Olena’s basket in Memento.
 - 2027-01-02 · [Memento #60](https://github.com/NikoriakViktor/python-architecture-patterns/pull/60). The basket owns its snapshot. Revisit Observer through the stale badge. Friday is still open.
 - 2027-01-02 · [Observer #61](https://github.com/NikoriakViktor/python-architecture-patterns/pull/61). Current listeners see the restored count. Friday is confirmed. Next, State and two receipts.
+- 2027-01-02 · [State #62](https://github.com/NikoriakViktor/python-architecture-patterns/pull/62). Same order, different rules. Next, Strategy and two rates.
