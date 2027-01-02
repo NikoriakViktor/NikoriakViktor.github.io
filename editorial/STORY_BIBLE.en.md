@@ -219,6 +219,12 @@ The six kits are a paper exercise. No actual issue, reserve policy or warehouse 
 - Anna trusts the order number → only Taras has a stock record → appending the missing step comes too late and three checklists drift apart → Maksym collects prints on the promised walk with his neighbour’s dog → Anna writes one customer request on the ticket → Facade → two clients, five subsystems, unavailable stock and declined payment, library, flood map and a lamp that needs no extra class.
 - The 155 UAH borscht and uzvar exercise is separate. Anna kept the blue pencil. Maksym left the third angle on the bench up to her. Their next meeting remains open.
 
+### Sunday and Monday · structural/flyweight.md#one-taxi · [#51](https://github.com/NikoriakViktor/python-architecture-patterns/pull/51)
+
+- On Sunday Anna takes the third view from the bench. Two sleeves and the blue pencil are in the frame. On Monday Solomiia shows the owl Taras stamped on her library card. On their bookmarks he suggests seven and she writes 6:45 because she wants to arrive first. Their meeting is still ahead.
+- Anna shares the entire marker → one click circles three cars → copies and ride IDs lose the savings, coordinates coincide at the pharmacy → the owl on the card → Anna circles the impression and leaves the stamp alone → Flyweight → two styles, full point sets, tickets, glyphs, river gauges and selection per window.
+- The 100,000 points form a synthetic grid. The measurement covers Python. Iryna relays the partner’s complaint about repeated menu requests. The cause remains open.
+
 ## Session queue
 
 - [ ] **01 · news_hub.** Frame the present day after Dmytro’s story. Resolve Maksym’s role, access and schedule. Keep his return out of the 2022 origin scene.
@@ -238,3 +244,4 @@ Start by checking current main and open PRs, then read the scenes on either side
 - 2027-01-01 · [Composite #48](https://github.com/NikoriakViktor/python-architecture-patterns/pull/48). Anna can ask one question of an item or a group. Next, pick up Maksym’s question and the night ride with a pet in Decorator.
 - 2027-01-02 · [Decorator #49](https://github.com/NikoriakViktor/python-architecture-patterns/pull/49). Anna keeps the original quote while adding options. Next, compare checkout paths in Facade. The Saturday walk is pending.
 - 2027-01-02 · [Facade #50](https://github.com/NikoriakViktor/python-architecture-patterns/pull/50). Anna separates the request from the steps behind it. The third angle is open. Next, Flyweight and 100,000 ride markers.
+- 2027-01-02 · [Flyweight #51](https://github.com/NikoriakViktor/python-architecture-patterns/pull/51). Anna separates the shared style from selection. The café meeting remains open. Next, trace menu requests in Proxy.
