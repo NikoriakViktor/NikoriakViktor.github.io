@@ -297,6 +297,18 @@ The six kits are a paper exercise. No actual issue, reserve policy or warehouse 
 - Iryna’s exercise adds 50% at night. The charity’s napkin recalls a separate contract. Add 20% to the drive, then 30 UAH for rain, giving 102 instead of 108. State governs allowed actions, Strategy supplies a formula and Decorator adds a surcharge.
 - Taras meant rereading the whole book. Solomiia’s photo shows two owls on page one. On Friday at ten Maksym will read from where Anna stopped. The meeting is still ahead. Iryna brings two different outcomes for empty reports. Next, Template Method.
 
+### Thursday and Friday at ten · behavioral/template_method.en.md#empty-reports · [#64](https://github.com/NikoriakViktor/python-architecture-patterns/pull/64)
+
+- Copy the check → the drivers’ report crashes and crates would need a third copy → a helper knows how to check, but who keeps the calculation from running too soon? → Maksym offers a crate return form → Iryna’s finger bypasses the calculation and Anna gives one run() control of the sequence → Template Method → two reports, crates, a photo lab and a river gauge.
+- Empty rows, zero rides and a read failure have distinct outcomes. On the bench at ten on Friday Maksym starts one sentence early. Anna holds the page down and asks him to keep reading. Solomiia drew the owl in the margin and Taras added a second cup.
+- Back at Bread Basket, Anna and Solomiia use two old labels sent by Iryna as a teaching example. Marta Petrivna needs two views of donated lunches. Anna is the foundation’s analyst throughout.
+
+### Friday after the bench · behavioral/visitor.en.md#packing · [#65](https://github.com/NikoriakViktor/python-architecture-patterns/pull/65)
+
+- Anna plans two methods on each item → an old exercise missed calories for drinks → how can external reports avoid repeatedly identifying each item? → Solomiia recalls directing visitors to the accountant’s office → each item routes the call and the visitor supplies the operation → Visitor → packing, reporting, timing, museum, map and a new kit type.
+- At Bread Basket, Marta Petrivna gives Anna, the foundation’s analyst, and Solomiia a task. Two portions and one bottle. Future kits count as one package for packing and by contents for reporting. Iryna owns Smachno. Her labels and Anna’s old notebook are teaching material only. Anna no longer works at the café.
+- Taras picks the next book. Anna tells Maksym that Solomiia gave the hint this time. Next, Marta Petrivna asks about changing a calculation, changing a request and announcing a collection.
+
 ## Session queue
 
 - [ ] **01 · news_hub.** Frame the present day after Dmytro’s story. Resolve Maksym’s role, access and schedule. Keep his return out of the 2022 origin scene.
@@ -329,3 +341,5 @@ Start by checking current main and open PRs, then read the scenes on either side
 - 2027-01-02 · [Observer #61](https://github.com/NikoriakViktor/python-architecture-patterns/pull/61). Current listeners see the restored count. Friday is confirmed. Next, State and two receipts.
 - 2027-01-02 · [State #62](https://github.com/NikoriakViktor/python-architecture-patterns/pull/62). Same order, different rules. Next, Strategy and two rates.
 - 2027-01-02 · [Strategy #63](https://github.com/NikoriakViktor/python-architecture-patterns/pull/63). Two rates for one trip. Next, Template Method and empty reports.
+- 2027-01-02 · [Template Method #64](https://github.com/NikoriakViktor/python-architecture-patterns/pull/64). Friday reading on the bench. Next, Visitor and two labels.
+- 2027-01-02 · [Visitor #65](https://github.com/NikoriakViktor/python-architecture-patterns/pull/65). Anna works at Bread Basket. Next, compare the behavioural patterns.
