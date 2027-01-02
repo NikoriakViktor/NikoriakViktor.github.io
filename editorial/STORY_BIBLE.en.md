@@ -406,3 +406,17 @@ After lunch, same rehearsal. Tomorrow’s trip is acted out on the table. Thursd
 7. T1, T1, T2 give 4, 4, 6. A separate card with three accepted out of four exposes a limitation.
 
 Taras draws the branch. Solomiia reads a familiar chapter between two mugs. Anna and Maksym settle on a walk instead of the cinema. She asks him to hold her hand again. Next, a wet box comes back to the warehouse. Can it go out again?
+
+### Bread Basket · 5 · [The wet box, UK/EN #75](https://github.com/NikoriakViktor/python-architecture-patterns/pull/75)
+
+End of the same rehearsal, before Thursday. Replay T1 using the separate “Accepted three” card. No full receipt in this version. T2 has yet to leave. Anna is still the charity’s analyst.
+
+1. Anna adds the returned kit to the four on the shelf.
+2. All four are reserved. The fifth is wet. Marta Petrivna asks for one.
+3. Five promises a wet kit. Four loses the driver’s return. Anna cannot sign both reports.
+4. The clerk asks her to hold the inspection sign. A signature yesterday, a move to the shelf today.
+5. Anna separates the counts, tests direct Enum assignment, draws arrows and labels events.
+6. Finite state machine. A table covers three transitions. Reconsider State classes if behaviour diverges across states.
+7. Rejection followed by a late shelving event. Test rollback separately.
+
+Taras has carried the next book for two days. The owl on the bookmark starts as a ring left by a mug. Maksym answers Anna’s request to hold hands. A red mitten, Thursday’s walk still ahead. Next, two evening reports and the question of who changed the count.
