@@ -316,6 +316,20 @@ The six kits are a paper exercise. No actual issue, reserve policy or warehouse 
 - Tuesday and Wednesday breakfasts take place as guests. After Thursday’s reading Anna returns to the foundation. Iryna visits for a workshop, calls the kitchen about the spoons and uses sample receipts. Maksym joins after working with Dmytro. Friday at ten he reads on the bench. Solomiia and Taras share the book, owl bookmarks and the drawing of a second cup. Keep both couples’ scenes distinct.
 - Preserve the learner’s conviction, contradiction, impasse, hint, discovery, name and application. A change of setting must never answer the question for Anna.
 
+### Bread Basket · 1 · [Request log, UK/EN #69](https://github.com/NikoriakViktor/python-architecture-patterns/pull/69)
+
+The next working day after the Friday packing sheets. Solomiia finds the caller. In the evening the team replays the shift with cards. No one waits while they write code. Anna works as the charity’s analyst. Marta Petrivna sets the task. This is a callback queue, never a decision on eligibility.
+
+1. Anna trusts one chronological list.
+2. The driver is leaving. Changing the shared sort puts a different number under Solomiia’s cursor.
+3. Two copies leave Anna with two threes to correct. She cannot say which sheet owns the quantity.
+4. Solomiia keeps two places in the book she reads with Taras.
+5. Anna moves both bookmarks to one sheet. “First” answers a question.
+6. Only now does she name Strategy. Two functions supply keys. Registration stays a single operation.
+7. A tie, reversed input, a duplicate, a warehouse view and two identical choices after A-01 leaves the waiting list.
+
+Taras likes hearing Solomiia read aloud. The owl is hers to draw. Red mittens recall Sunday’s painting. Maksym works with Dmytro on News Hub. Next, Marta Petrivna and Solomiia both see B-02. Neither has a recorded claim. Keep the distinction between a request, a reservation and a handover.
+
 ## Session queue
 
 - [ ] **01 · news_hub.** Frame the present day after Dmytro’s story. Resolve Maksym’s role, access and schedule. Keep his return out of the 2022 origin scene.

@@ -92,6 +92,18 @@ Change the February price at South to 66. What does each number tell Marta Petri
 
 [The first day at the charity](https://nikoriak.dev/data-science-visualization/en/01_pandas_foundation/) · [Match the markets in pandas](https://nikoriak.dev/data-science-visualization/en/practice/01_pandas/07_merge_concat/) · [Open in Colab](https://colab.research.google.com/github/NikoriakViktor/data-science-visualization/blob/main/docs/practice/01_pandas/07_merge_concat.en.ipynb)
 
+## Two bookmarks { #bread-basket }
+
+Once everyone had heard back from the charity, Solomiia cut up some index cards. On one she wrote “9:10”. On the other, “9:15. Driver leaves in ten minutes.”
+
+“Give me the first one,” Anna said.
+
+Solomiia held out both.
+
+**Which would you give to someone who promised to call the person waiting longest? Which would you take if you had to catch the driver?**
+
+In [the first episode of the Bread Basket project](https://nikoriak.dev/python-architecture-patterns/en/project/intake/), Anna builds a request log. The clue is tucked inside the book Solomiia is reading with Taras.
+
 ## Meet the characters { #heroes }
 
 **Anna** starts out managing a café in Lviv. By the time of [Architecture](https://nikoriak.dev/python-architecture-patterns/en/) she works as an analyst at Bread Basket and mentors Solomiia. The old Smachno notebook still comes in handy when they need a familiar example.
