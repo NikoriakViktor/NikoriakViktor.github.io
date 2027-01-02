@@ -279,6 +279,12 @@ The six kits are a paper exercise. No actual issue, reserve policy or warehouse 
 - Anna reconstructs Olena’s account in a test basket. It opens with one bowl of borshch and HOME. The two spoons are a separate note. Solomiia sends Taras the first take with her laughter on page 84. He asks to hear the rest in person. Maksym wants to finish reading with Anna tomorrow. Friday at ten is free, but Anna has yet to answer.
 - After restoration the badge still shows three instead of one. The Observer link revisits the existing Monday scene with the crates.
 
+### Thursday after restoring the basket · behavioral/observer.en.md#badge · [#61](https://github.com/NikoriakViktor/python-architecture-patterns/pull/61)
+
+- Anna redraws the badge from a button → three Undo steps and a temporary preview bypass the fix, polling means 600 requests in ten minutes → the screen knows what to show, the basket knows when the count changes, how can they connect to windows that do not exist yet? → Maksym recalls the lunch sheet → windows register and remove their own callbacks, the snapshot restores dishes and code while listeners stay current → Observer → badge, one-shot voice callback, preview and station display.
+- Two bowls and a drink make three portions. Restore leaves one. Changing the code leaves the count alone. The Monday crate scene at #crates remains a flashback with a separate entry point from the Bread Basket storyline.
+- Solomiia’s photo shows two cups and an owl. Taras laughed first at the very same spot. Anna confirms Friday at ten on the same bench. Maksym will read. The meeting is still ahead. Iryna brings two receipts for the same amount, with cooking already under way for the second. Next, State and the terms of cancellation.
+
 ## Session queue
 
 - [ ] **01 · news_hub.** Frame the present day after Dmytro’s story. Resolve Maksym’s role, access and schedule. Keep his return out of the 2022 origin scene.
@@ -308,3 +314,4 @@ Start by checking current main and open PRs, then read the scenes on either side
 - 2027-01-02 · [Iterator #58](https://github.com/NikoriakViktor/python-architecture-patterns/pull/58). Anna separates the collection from traversal state. Thursday on the bench is pending. Next, Mediator and dispatch.
 - 2027-01-02 · [Mediator #59](https://github.com/NikoriakViktor/python-architecture-patterns/pull/59). Anna separates coordination from participants. Next, restore Olena’s basket in Memento.
 - 2027-01-02 · [Memento #60](https://github.com/NikoriakViktor/python-architecture-patterns/pull/60). The basket owns its snapshot. Revisit Observer through the stale badge. Friday is still open.
+- 2027-01-02 · [Observer #61](https://github.com/NikoriakViktor/python-architecture-patterns/pull/61). Current listeners see the restored count. Friday is confirmed. Next, State and two receipts.
