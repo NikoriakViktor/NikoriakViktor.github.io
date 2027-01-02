@@ -12,7 +12,7 @@ hide:
 
 <div id="architecture-exam" class="nk-lab book-exam" lang="en">
 <p class="sx-history" role="status"></p>
-<p>The Smachno till confirmed an order. The kitchen was out of milk. Maksym put the operation log in front of Anna.</p>
+<p>At Bread Basket, Anna is preparing an exercise for Solomiia. Maksym opens a sample log from Anna’s old Smachno notebook. The till confirmed an order, but the kitchen was out of milk.</p>
 <pre><code>add(order) → commit() → reserve(order) → ValueError</code></pre>
 <h2>How many committed orders should remain after this failed attempt if there were none to start with?</h2>
 <p>Your prediction does not affect the grade.</p>

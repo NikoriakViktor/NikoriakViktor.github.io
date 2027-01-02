@@ -94,7 +94,7 @@ Change the February price at South to 66. What does each number tell Marta Petri
 
 ## Meet the characters { #heroes }
 
-**Anna** manages a café in Lviv. She knows why orders get cancelled. Now she has to explain that to a program. Later she becomes an analyst and Solomiia’s mentor.
+**Anna** starts out managing a café in Lviv. By the time of [Architecture](https://nikoriak.dev/python-architecture-patterns/en/) she works as an analyst at Bread Basket and mentors Solomiia. The old Smachno notebook still comes in handy when they need a familiar example.
 
 **Maksym** is a developer and Anna’s friend. Sometimes he shows her the first step. Sometimes he brings her tea with lemon and waits.
 

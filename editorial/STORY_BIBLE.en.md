@@ -309,6 +309,13 @@ The six kits are a paper exercise. No actual issue, reserve policy or warehouse 
 - At Bread Basket, Marta Petrivna gives Anna, the foundation’s analyst, and Solomiia a task. Two portions and one bottle. Future kits count as one package for packing and by contents for reporting. Iryna owns Smachno. Her labels and Anna’s old notebook are teaching material only. Anna no longer works at the café.
 - Taras picks the next book. Anna tells Maksym that Solomiia gave the hint this time. Next, Marta Petrivna asks about changing a calculation, changing a request and announcing a collection.
 
+### Architecture continuity · [PR #66](https://github.com/NikoriakViktor/python-architecture-patterns/pull/66)
+
+- Anna works as an analyst at Bread Basket. Marta Petrivna sets the task. Iryna owns Smachno, a partner. Breakfast visits, memories and sample transactions do not put Anna back on staff. In the Unit of Work exercise the courier named Taras is a test record, not a new occupation for Solomiia’s Taras.
+- The first meeting after Maksym’s return opens the book. Follow the weekday links through Dmytro’s offer and the correction, the crates, Monday’s subscriptions and Tuesday’s carts. The table of contents follows topics. The Monday scene in Observer is also a diary entry inside a later Thursday.
+- Tuesday and Wednesday breakfasts take place as guests. After Thursday’s reading Anna returns to the foundation. Iryna visits for a workshop, calls the kitchen about the spoons and uses sample receipts. Maksym joins after working with Dmytro. Friday at ten he reads on the bench. Solomiia and Taras share the book, owl bookmarks and the drawing of a second cup. Keep both couples’ scenes distinct.
+- Preserve the learner’s conviction, contradiction, impasse, hint, discovery, name and application. A change of setting must never answer the question for Anna.
+
 ## Session queue
 
 - [ ] **01 · news_hub.** Frame the present day after Dmytro’s story. Resolve Maksym’s role, access and schedule. Keep his return out of the 2022 origin scene.
