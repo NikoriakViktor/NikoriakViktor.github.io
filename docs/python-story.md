@@ -92,6 +92,18 @@ print(sum(changes) / len(changes) if changes else None)
 
 [Перший день у фонді](https://nikoriak.dev/data-science-visualization/01_pandas_foundation/) · [Зіставити ринки в pandas](https://nikoriak.dev/data-science-visualization/practice/01_pandas/07_merge_concat/) · [Відкрити в Colab](https://colab.research.google.com/github/NikoriakViktor/data-science-visualization/blob/main/docs/practice/01_pandas/07_merge_concat.ipynb)
 
+## Дві закладки { #bread-basket }
+
+Коли у фонді передзвонили всім, Соломія нарізала карток. На одній написала «09:10». На другій — «09:15. Водій виїжджає за десять хвилин».
+
+— Дай мені першу, — попросила Анна.
+
+Соломія простягнула обидві.
+
+**Яку ти даси людині, що обіцяла передзвонити найдавнішому заявникові? А яку візьмеш, якщо треба встигнути до від’їзду водія?**
+
+У [першому епізоді проєкту «Хлібний кошик»](https://nikoriak.dev/python-architecture-patterns/project/intake/) Анна створює журнал заявок. Підказка знайдеться в книжці, яку Соломія читає з Тарасом.
+
 ## Хто є хто { #heroes }
 
 **Анна** на початку історії працює адміністраторкою львівського кафе. В [«Архітектурі»](https://nikoriak.dev/python-architecture-patterns/) вона вже аналітикиня «Хлібного кошика» й наставниця Соломії. Коли їм потрібен знайомий приклад, Анна дістає старий зошит зі «Смачно».
