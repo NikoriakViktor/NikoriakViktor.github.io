@@ -2,6 +2,18 @@
 
 [Сюжетна біблія](STORY_BIBLE.md) · [Story bible](STORY_BIBLE.en.md)
 
+## «Архітектура» / Architecture · 2027-01-02
+
+[Зміни у книзі / Book PR #66](https://github.com/NikoriakViktor/python-architecture-patterns/pull/66) · [Вихідна навігація / Source navigation](https://github.com/NikoriakViktor/python-architecture-patterns/blob/18d4642e71e3e49816a29f23175a656b22800050/mkdocs.yml)
+
+Звірено згадки персонажів, місць і переходів у 80 парах сторінок. У 38 парах уточнено хронологію або контекст прикладу. Анна вже працює у фонді. У четвер Ірина приходить до офісу й телефонує на кухню. Відновлено зв’язок між понеділком із ящиками й четверговим спогадом. Розділено навчальні записи й події обох пар. На сайті уточнено етапи роботи Анни й походження журналу з іспиту. Цей запис оновлює висновок про іспит з архітектури нижче.
+
+Reviewed character, location and timeline references across 80 pairs of pages. Clarified chronology or example context in 38 pairs. Anna works at Bread Basket. On Thursday Iryna comes to the office and phones the kitchen. Monday’s crates reappear in Thursday’s notebook scene. Test records are separate from the two couples’ stories. The cast page now locates Anna’s jobs in their respective books and the architecture exam identifies the log as an exercise. This supersedes the architecture exam finding below.
+
+Перевірка охоплює хронологію. Окремої оцінки повноти семи етапів у кожному уроці не проводили. / This was a continuity pass, not a separate assessment of all seven teaching stages in every lesson.
+
+## Попередня перевірка / Earlier review · 2027-01-01
+
 Перевірено навігацію п’яти книг, ключові сцени та переходи UK/EN, сторінку героїв і три іспити. В архітектурній книзі додатково перевірено згадки героїв і повернення у 74 парах сторінок навігації. Це вибіркова літературна звірка. Суцільне вичитування кожного діалогу й перевірка семи кроків кожного уроку залишаються окремою роботою.
 
 Scope covers the five tables of contents, selected bilingual scenes and transitions, the cast page and three exams. An additional text scan covered character and return references across 74 paired architecture pages. Line editing and a seven-step review of every lesson remain open.
