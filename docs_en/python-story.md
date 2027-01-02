@@ -118,6 +118,10 @@ Marta Petrivna settles the box on her lap. “I’ve got a flat tyre. Where are 
 
 **How can Anna tell a second trip from a second photo?** [Episode 4. Who signed for the four kits?](https://nikoriak.dev/python-architecture-patterns/en/project/delivery/)
 
+Five kits on the table. Anna says they can take another request. Marta Petrivna holds out her hand. Anna can’t pick a kit to give her.
+
+**“I don’t know how to write down that I have it when I can’t give it to you.”** [Episode 5. The wet box](https://nikoriak.dev/python-architecture-patterns/en/project/returns/)
+
 ## Meet the characters { #heroes }
 
 **Anna** starts out managing a café in Lviv. By the time of [Architecture](https://nikoriak.dev/python-architecture-patterns/en/) she works as an analyst at Bread Basket and mentors Solomiia. The old Smachno notebook still comes in handy when they need a familiar example.
