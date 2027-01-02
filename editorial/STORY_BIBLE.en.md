@@ -267,6 +267,12 @@ The six kits are a paper exercise. No actual issue, reserve policy or warehouse 
 - The driver names are illustrative. Solomiia and Taras take turns reading one book. He returned her bookmark on Tuesday. She sends a photo of her warning about page 84. Maksym and Anna arrange to meet on the bench with a book at ten on Thursday. The meeting is still ahead.
 - Iryna sees the drivers again, but the restaurant, driver and customer call each other. Who coordinates a change in departure time remains open.
 
+### Wednesday and Thursday · behavioral/mediator.en.md#departure · [#59](https://github.com/NikoriakViktor/python-architecture-patterns/pull/59)
+
+- Anna trusts direct calls → the former driver gets the update → the chat contains every message, yet how can anyone promise Olena a time when “confirmed” could mean either 12:20 or 12:35? → Maksym loses his driver card and asks who he can play → Anna gives him a desk, numbers proposals and checks the sender → Mediator → driver replacement, two deliveries, theatre cues, an online class and a flood map.
+- They rehearse a change in departure time. At ten on Thursday Anna and Maksym share the book on the bench, open at page 83. Taras calls Solomiia himself and waits to hear her read the last line aloud.
+- After the meeting Iryna forwards Olena’s request to restore an earlier version of her basket.
+
 ## Session queue
 
 - [ ] **01 · news_hub.** Frame the present day after Dmytro’s story. Resolve Maksym’s role, access and schedule. Keep his return out of the 2022 origin scene.
@@ -294,3 +300,4 @@ Start by checking current main and open PRs, then read the scenes on either side
 - 2027-01-02 · [Command #56](https://github.com/NikoriakViktor/python-architecture-patterns/pull/56). Anna separates pending requests from completed actions. Breakfast at ten remains open. Next, Interpreter and night offers.
 - 2027-01-02 · [Interpreter #57](https://github.com/NikoriakViktor/python-architecture-patterns/pull/57). Anna separates grouping from evaluation. Tomorrow’s meeting is open. Next, Iterator and drivers by district.
 - 2027-01-02 · [Iterator #58](https://github.com/NikoriakViktor/python-architecture-patterns/pull/58). Anna separates the collection from traversal state. Thursday on the bench is pending. Next, Mediator and dispatch.
+- 2027-01-02 · [Mediator #59](https://github.com/NikoriakViktor/python-architecture-patterns/pull/59). Anna separates coordination from participants. Next, restore Olena’s basket in Memento.
