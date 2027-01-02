@@ -225,6 +225,12 @@ The six kits are a paper exercise. No actual issue, reserve policy or warehouse 
 - Anna shares the entire marker → one click circles three cars → copies and ride IDs lose the savings, coordinates coincide at the pharmacy → the owl on the card → Anna circles the impression and leaves the stamp alone → Flyweight → two styles, full point sets, tickets, glyphs, river gauges and selection per window.
 - The 100,000 points form a synthetic grid. The measurement covers Python. Iryna relays the partner’s complaint about repeated menu requests. The cause remains open.
 
+### Monday evening · structural/proxy.md#menu-calls · [#52](https://github.com/NikoriakViktor/python-architecture-patterns/pull/52)
+
+- At 6:45 Solomiia sees an empty chair. Taras arrived at 6:30 and went out for flowers. He had already asked the barista about the pie. Maksym sends thumbnails of the three bench photos. Anna asks to print the third with the empty path intact. No print yet.
+- Anna trusts the page cache → one page request plus fifty bot requests → a shared rendering loses a format, two copies can drift → the barista remembers the kitchen’s answer → Anna keeps dishes before formatting, checks the contract before disclosure and defers service creation like fetching the original photo → Proxy → two callers, revoked permission, cake after invalidation, archive, reading room and rainfall tiles.
+- The counters and contract revocation are simulated. In review Anna writes “Decorator” and Maksym asks “Proxy?”
+
 ## Session queue
 
 - [ ] **01 · news_hub.** Frame the present day after Dmytro’s story. Resolve Maksym’s role, access and schedule. Keep his return out of the 2022 origin scene.
@@ -245,3 +251,4 @@ Start by checking current main and open PRs, then read the scenes on either side
 - 2027-01-02 · [Decorator #49](https://github.com/NikoriakViktor/python-architecture-patterns/pull/49). Anna keeps the original quote while adding options. Next, compare checkout paths in Facade. The Saturday walk is pending.
 - 2027-01-02 · [Facade #50](https://github.com/NikoriakViktor/python-architecture-patterns/pull/50). Anna separates the request from the steps behind it. The third angle is open. Next, Flyweight and 100,000 ride markers.
 - 2027-01-02 · [Flyweight #51](https://github.com/NikoriakViktor/python-architecture-patterns/pull/51). Anna separates the shared style from selection. The café meeting remains open. Next, trace menu requests in Proxy.
+- 2027-01-02 · [Proxy #52](https://github.com/NikoriakViktor/python-architecture-patterns/pull/52). Anna controls access without changing either caller. The print is pending. Next, resolve the review by comparing four wrappers.
