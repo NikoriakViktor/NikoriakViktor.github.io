@@ -243,6 +243,12 @@ The six kits are a paper exercise. No actual issue, reserve policy or warehouse 
 - Anna trusts the oven temperature → one oven but coffee is already ground for No. 18 → announcing too early can mislead, changing state silently leaves a second click unable to recover the message → Maksym asks about “print” and “printed” → Anna separates checking, acting and notifying → behavioral patterns, motives for State and Command, a simple Observer → log, listener failure, theatre, library and river gauge.
 - Half the cookie is saved for Taras. A crumb remains on the signed print. Move from cancellation to the checks before accepting an order.
 
+### Tuesday after breakfast · behavioral/chain_of_responsibility.md#first-refusal · [#55](https://github.com/NikoriakViktor/python-architecture-patterns/pull/55)
+
+- Taras comes for his half of the cookie and puts Solomiia’s “For you” in his phone case. Three strips of the bag remain. Maksym holds one down in the draught. Anna keeps the crumb from the photograph in the corner of the envelope.
+- Anna trusts nested checks → no answer at night and different priorities at the counter and payment review by day → one order cannot serve both, copies duplicate rules → Maksym notices that only the ticket moves → Anna moves the strips and leaves the last face down → Chain of Responsibility → traces, pickup, a stop test, full report, cinema, library and river gauge.
+- At 13:00 the address is 18 km away and payment is unconfirmed. Review only reads a flag. The 12 km limit is hypothetical. In the next exercise a dispatcher adds uzvar to the wrong order. Reversing checks does not undo the action.
+
 ## Session queue
 
 - [ ] **01 · news_hub.** Frame the present day after Dmytro’s story. Resolve Maksym’s role, access and schedule. Keep his return out of the 2022 origin scene.
@@ -266,3 +272,4 @@ Start by checking current main and open PRs, then read the scenes on either side
 - 2027-01-02 · [Proxy #52](https://github.com/NikoriakViktor/python-architecture-patterns/pull/52). Anna controls access without changing either caller. The print is pending. Next, resolve the review by comparing four wrappers.
 - 2027-01-02 · [Adapter, Decorator, Proxy, Facade #53](https://github.com/NikoriakViktor/python-architecture-patterns/pull/53). Anna asks for the brief before naming the pattern. Next, who can cancel breakfast and who needs to know?
 - 2027-01-02 · [Behavioral patterns #54](https://github.com/NikoriakViktor/python-architecture-patterns/pull/54). Anna separates cancellation from message delivery. Taras’s half is still in the bag. Next, Chain of Responsibility.
+- 2027-01-02 · [Chain of Responsibility #55](https://github.com/NikoriakViktor/python-architecture-patterns/pull/55). Anna separates rules from order and stops at the first refusal. Next, undo the misplaced uzvar in Command.
