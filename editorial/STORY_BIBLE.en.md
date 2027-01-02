@@ -297,6 +297,12 @@ The six kits are a paper exercise. No actual issue, reserve policy or warehouse 
 - Iryna’s exercise adds 50% at night. The charity’s napkin recalls a separate contract. Add 20% to the drive, then 30 UAH for rain, giving 102 instead of 108. State governs allowed actions, Strategy supplies a formula and Decorator adds a surcharge.
 - Taras meant rereading the whole book. Solomiia’s photo shows two owls on page one. On Friday at ten Maksym will read from where Anna stopped. The meeting is still ahead. Iryna brings two different outcomes for empty reports. Next, Template Method.
 
+### Thursday and Friday at ten · behavioral/template_method.en.md#empty-reports · [#64](https://github.com/NikoriakViktor/python-architecture-patterns/pull/64)
+
+- Copy the check → the drivers’ report crashes and crates would need a third copy → a helper knows how to check, but who keeps the calculation from running too soon? → Maksym offers a closing form → Iryna’s finger bypasses the calculation and Anna gives one run() control of the sequence → Template Method → two reports, crates, a photo lab and a river gauge.
+- Empty rows, zero rides and a read failure have distinct outcomes. On the bench at ten on Friday Maksym starts one sentence early. Anna holds the page down and asks him to keep reading. Solomiia drew the owl in the margin and Taras added a second cup.
+- Back at Smachno, Anna finds labels for a dish and a drink. Next, Visitor and new menu operations.
+
 ## Session queue
 
 - [ ] **01 · news_hub.** Frame the present day after Dmytro’s story. Resolve Maksym’s role, access and schedule. Keep his return out of the 2022 origin scene.
@@ -329,3 +335,4 @@ Start by checking current main and open PRs, then read the scenes on either side
 - 2027-01-02 · [Observer #61](https://github.com/NikoriakViktor/python-architecture-patterns/pull/61). Current listeners see the restored count. Friday is confirmed. Next, State and two receipts.
 - 2027-01-02 · [State #62](https://github.com/NikoriakViktor/python-architecture-patterns/pull/62). Same order, different rules. Next, Strategy and two rates.
 - 2027-01-02 · [Strategy #63](https://github.com/NikoriakViktor/python-architecture-patterns/pull/63). Two rates for one trip. Next, Template Method and empty reports.
+- 2027-01-02 · [Template Method #64](https://github.com/NikoriakViktor/python-architecture-patterns/pull/64). Friday reading on the bench. Next, Visitor and two labels.
