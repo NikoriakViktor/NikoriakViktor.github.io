@@ -255,6 +255,12 @@ The six kits are a paper exercise. No actual issue, reserve policy or warehouse 
 - The order is fictional. Solomiia imagines the first drink already served. History is in memory. Redo remains an exercise. Taras takes “For you” out of his phone case. Maksym writes “Return to Anna” on the envelope. Breakfast is planned for Wednesday at ten. Maksym has the envelope. The meeting is still ahead.
 - Iryna wants to write her own night offers for orders over 500 and for VIPs.
 
+### Wednesday at 10:00 · behavioral/interpreter.md#daytime-vip · [#57](https://github.com/NikoriakViktor/python-architecture-patterns/pull/57)
+
+- Maksym returns the envelope with a tick at breakfast. They finish their syrnyky before Iryna arrives. VIP status and 200 UAH are hypothetical. Anna agrees to meet tomorrow without an errand. Time and place remain open. Solomiia arrives first at the café and sends a photo of two cups and two notes.
+- Anna expects word substitution to suffice → two answers for a daytime VIP → all night examples agree but a spoken pause changes the meaning → Maksym suggests an envelope marked “Open only at night” → Anna moves VIP outside and draws two trees → grammar, parser and Interpreter → threshold, invalid input, cinema, library and river gauge.
+- Iryna chooses “night and (total > 500 or vip)”. Night is required. The report shows district names instead of available drivers.
+
 ## Session queue
 
 - [ ] **01 · news_hub.** Frame the present day after Dmytro’s story. Resolve Maksym’s role, access and schedule. Keep his return out of the 2022 origin scene.
@@ -280,3 +286,4 @@ Start by checking current main and open PRs, then read the scenes on either side
 - 2027-01-02 · [Behavioral patterns #54](https://github.com/NikoriakViktor/python-architecture-patterns/pull/54). Anna separates cancellation from message delivery. Taras’s half is still in the bag. Next, Chain of Responsibility.
 - 2027-01-02 · [Chain of Responsibility #55](https://github.com/NikoriakViktor/python-architecture-patterns/pull/55). Anna separates rules from order and stops at the first refusal. Next, undo the misplaced uzvar in Command.
 - 2027-01-02 · [Command #56](https://github.com/NikoriakViktor/python-architecture-patterns/pull/56). Anna separates pending requests from completed actions. Breakfast at ten remains open. Next, Interpreter and night offers.
+- 2027-01-02 · [Interpreter #57](https://github.com/NikoriakViktor/python-architecture-patterns/pull/57). Anna separates grouping from evaluation. Tomorrow’s meeting is open. Next, Iterator and drivers by district.
