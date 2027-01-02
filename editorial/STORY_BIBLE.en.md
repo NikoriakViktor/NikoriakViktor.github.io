@@ -378,3 +378,31 @@ Start by checking current main and open PRs, then read the scenes on either side
 - 2027-01-02 · [Strategy #63](https://github.com/NikoriakViktor/python-architecture-patterns/pull/63). Two rates for one trip. Next, Template Method and empty reports.
 - 2027-01-02 · [Template Method #64](https://github.com/NikoriakViktor/python-architecture-patterns/pull/64). Friday reading on the bench. Next, Visitor and two labels.
 - 2027-01-02 · [Visitor #65](https://github.com/NikoriakViktor/python-architecture-patterns/pull/65). Anna works at Bread Basket. Next, compare the behavioural patterns.
+
+### Bread Basket · 3 · [Nine out of eight, UK/EN #72](https://github.com/NikoriakViktor/python-architecture-patterns/pull/72)
+
+The next morning. A rehearsal with cards. Anna is the charity’s analyst. The community must agree to a partial allocation.
+
+1. Anna trusts a separate check on each row.
+2. Both requests pass. The shelf holds minus one.
+3. Erasing nine loses demand. Keeping it in the promised column is impossible too.
+4. Follow a single shelf shared by both requests.
+5. Keep demand at 2 + 7 and reserve 2 + 6 after approval.
+6. Stock aggregate and invariant. Total reservations cannot exceed stock on hand.
+7. Reverse the order of the communities. Test concurrent attempts.
+
+Two pens for the tree under the owl. The receipt in the right red mitten suggests Thursday after six. Anna replies “Me too”.
+
+### Bread Basket · 4 · [Who signed for the four kits? UK/EN #74](https://github.com/NikoriakViktor/python-architecture-patterns/pull/74)
+
+After lunch, same rehearsal. Tomorrow’s trip is acted out on the table. Thursday is still ahead.
+
+1. Anna adds the quantity from every confirmation.
+2. A repeated photo doubles the count. Removing matches hides a genuine second trip.
+3. Two envelopes yield identical rows. Anna cannot choose between totals that each fit a different history.
+4. Go back to the originals. Unfolding the corner reveals a number.
+5. Anna numbers each load before departure. The driver relays the community representative’s signature.
+6. Idempotency. The ticket number survives a retry.
+7. T1, T1, T2 give 4, 4, 6. A separate card with three accepted out of four exposes a limitation.
+
+Taras draws the branch. Solomiia reads a familiar chapter between two mugs. Anna and Maksym settle on a walk instead of the cinema. She asks him to hold her hand again. Next, a wet box comes back to the warehouse. Can it go out again?
