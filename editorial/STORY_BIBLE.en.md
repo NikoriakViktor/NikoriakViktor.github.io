@@ -237,6 +237,12 @@ The six kits are a paper exercise. No actual issue, reserve policy or warehouse 
 - Iryna wants retries removable independently of logging. Maksym invented the single representative requirement. These are two readings of the menu exercise.
 - Taras left Solomiia a cookie in a bag marked “Until eleven”. Maksym brought the third print with the empty path intact. Anna wrote “Tuesday” and “Finally in the same frame” in blue pencil. Solomiia asks who tells the barista about cancellation while the oven warms up. No actual cancellation.
 
+### Tuesday after the review · behavioral/index.md#breakfast · [#54](https://github.com/NikoriakViktor/python-architecture-patterns/pull/54)
+
+- Anna raises her hand and the barista stops the grinder. Solomiia was only asking. Her breakfast is still on. Tickets 17–21 are fictional. Iryna’s exercise allows automatic cancellation only while an order is queued.
+- Anna trusts the oven temperature → one oven but coffee is already ground for No. 18 → announcing too early can mislead, changing state silently leaves a second click unable to recover the message → Maksym asks about “print” and “printed” → Anna separates checking, acting and notifying → behavioral patterns, motives for State and Command, a simple Observer → log, listener failure, theatre, library and river gauge.
+- Half the cookie is saved for Taras. A crumb remains on the signed print. Move from cancellation to the checks before accepting an order.
+
 ## Session queue
 
 - [ ] **01 · news_hub.** Frame the present day after Dmytro’s story. Resolve Maksym’s role, access and schedule. Keep his return out of the 2022 origin scene.
@@ -259,3 +265,4 @@ Start by checking current main and open PRs, then read the scenes on either side
 - 2027-01-02 · [Flyweight #51](https://github.com/NikoriakViktor/python-architecture-patterns/pull/51). Anna separates the shared style from selection. The café meeting remains open. Next, trace menu requests in Proxy.
 - 2027-01-02 · [Proxy #52](https://github.com/NikoriakViktor/python-architecture-patterns/pull/52). Anna controls access without changing either caller. The print is pending. Next, resolve the review by comparing four wrappers.
 - 2027-01-02 · [Adapter, Decorator, Proxy, Facade #53](https://github.com/NikoriakViktor/python-architecture-patterns/pull/53). Anna asks for the brief before naming the pattern. Next, who can cancel breakfast and who needs to know?
+- 2027-01-02 · [Behavioral patterns #54](https://github.com/NikoriakViktor/python-architecture-patterns/pull/54). Anna separates cancellation from message delivery. Taras’s half is still in the bag. Next, Chain of Responsibility.
