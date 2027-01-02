@@ -231,6 +231,12 @@ The six kits are a paper exercise. No actual issue, reserve policy or warehouse 
 - Anna trusts the page cache → one page request plus fifty bot requests → a shared rendering loses a format, two copies can drift → the barista remembers the kitchen’s answer → Anna keeps dishes before formatting, checks the contract before disclosure and defers service creation like fetching the original photo → Proxy → two callers, revoked permission, cake after invalidation, archive, reading room and rainfall tiles.
 - The counters and contract revocation are simulated. In review Anna writes “Decorator” and Maksym asks “Proxy?”
 
+### Tuesday · structural/comparison.md#intent · [#53](https://github.com/NikoriakViktor/python-architecture-patterns/pull/53)
+
+- Anna calls retry a Decorator → Maksym points out access control → the same line supports both answers and a counter cannot explain intent → Maksym waits for her to ask for the missing document → Anna requests the original brief and asks what the caller loses without the wrapper → she names patterns by intent → breakfast, two refusal signals, photo lab and four flood map changes.
+- Iryna wants retries removable independently of logging. Maksym invented the single representative requirement. These are two readings of the menu exercise.
+- Taras left Solomiia a cookie in a bag marked “Until eleven”. Maksym brought the third print with the empty path intact. Anna wrote “Tuesday” and “Finally in the same frame” in blue pencil. Solomiia asks who tells the barista about cancellation while the oven warms up. No actual cancellation.
+
 ## Session queue
 
 - [ ] **01 · news_hub.** Frame the present day after Dmytro’s story. Resolve Maksym’s role, access and schedule. Keep his return out of the 2022 origin scene.
@@ -252,3 +258,4 @@ Start by checking current main and open PRs, then read the scenes on either side
 - 2027-01-02 · [Facade #50](https://github.com/NikoriakViktor/python-architecture-patterns/pull/50). Anna separates the request from the steps behind it. The third angle is open. Next, Flyweight and 100,000 ride markers.
 - 2027-01-02 · [Flyweight #51](https://github.com/NikoriakViktor/python-architecture-patterns/pull/51). Anna separates the shared style from selection. The café meeting remains open. Next, trace menu requests in Proxy.
 - 2027-01-02 · [Proxy #52](https://github.com/NikoriakViktor/python-architecture-patterns/pull/52). Anna controls access without changing either caller. The print is pending. Next, resolve the review by comparing four wrappers.
+- 2027-01-02 · [Adapter, Decorator, Proxy, Facade #53](https://github.com/NikoriakViktor/python-architecture-patterns/pull/53). Anna asks for the brief before naming the pattern. Next, who can cancel breakfast and who needs to know?
